@@ -1,18 +1,13 @@
 # Portfolio
-Ela's Portfolio website
 
-## Description
-This is my personal portfolio showcasing my skills, projects, and contact information.
+Personal portfolio of Elaheh (Ela) Beheshti, business intelligence developer and data analyst.
+
+Live site: https://elahehbeheshti.github.io/Portfolio/
 
 ## Files
-- `index.html`: Main structure of the website
-- `style.css`: Styling for the website
-- `script.js`: JavaScript file for interactivity
 
-## How to Run
-Open `index.html` in any modern web browser.
+- `index.html`: all page content
+- `style.css`: layout, colors and type
+- `Assets/`: photos, the Archivo font and resume
 
-## Technologies
-- HTML
-- CSS
-- JavaScript
+Plain HTML and CSS with no build step. Open `index.html` in a browser to preview. GitHub Pages publishes changes pushed to `main`.
