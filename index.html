@@ -1,179 +1,46 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Portfolio</title>
-  <!-- Link to Font Awesome for Social Icons -->
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.1/css/all.min.css">
-  <link rel="stylesheet" href="style.css"> <!-- Link to your CSS file -->
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Elaheh Beheshti — Data Analyst and BI Developer. SQL, Power BI, enterprise data integration, operational analytics and applied AI.">
+<meta name="theme-color" content="#f5f3ed"><title>Elaheh Beheshti | Data & Analytics</title>
+<style>
+:root{--ink:#202b34;--muted:#59676e;--paper:#f5f3ed;--white:#fffefa;--teal:#11695e;--dark:#182e32;--line:#dcded6;--light:#e9f0e9;--shadow:0 14px 40px #283a3510}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:90px}body{margin:0;color:var(--ink);background:var(--paper);font-family:Arial,Helvetica,sans-serif;font-size:16px;line-height:1.65}a{color:inherit;text-decoration:none}button{font:inherit}img{display:block;max-width:100%}h1,h2,h3,p{margin:0}h1,h2{font-family:Georgia,'Times New Roman',serif;letter-spacing:-.045em;font-weight:400;line-height:1.05}h3{font-size:1.22rem;line-height:1.3;letter-spacing:-.02em}p{color:var(--muted)}.wrap{max-width:1160px;margin:auto;padding:0 44px}.skip{position:fixed;top:-120px;left:12px;background:white;padding:12px;z-index:99}.skip:focus{top:12px}a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid #bb743c;outline-offset:5px}header{position:sticky;top:0;background:#f5f3edf2;backdrop-filter:blur(18px);z-index:10;border-bottom:1px solid var(--line)}.header{display:flex;align-items:center;justify-content:space-between;height:76px;gap:24px}.brand{display:flex;align-items:center;gap:11px;font-weight:700;letter-spacing:-.02em}.monogram{width:36px;height:36px;border:1px solid var(--teal);border-radius:50%;display:grid;place-items:center;color:var(--teal);font-family:Georgia,serif;font-size:15px;font-weight:400}nav{display:flex;align-items:center;gap:26px;font-size:14px;color:var(--muted)}nav a:hover,.textlink:hover{color:var(--teal)}.header-contact{border:1px solid var(--teal);color:var(--teal);padding:8px 14px;border-radius:5px;font-weight:700;font-size:14px}section{padding:82px 0}.hero{padding:72px 0 52px}.hero-grid{display:grid;grid-template-columns:1.24fr .76fr;gap:70px;align-items:center}.eyebrow{font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.16em;color:var(--teal);margin-bottom:17px}.hero h1{font-size:clamp(3.5rem,6.7vw,6.1rem);max-width:770px}.hero h1 em{color:var(--teal);font-weight:400}.hero .lead{font-size:1.19rem;max-width:620px;margin:26px 0 29px;line-height:1.7}.actions{display:flex;gap:12px;flex-wrap:wrap}.button{display:inline-flex;align-items:center;justify-content:center;gap:8px;background:var(--teal);color:white;padding:12px 19px;border:1px solid var(--teal);border-radius:5px;font-size:14px;font-weight:700;min-height:48px}.button:hover{background:#0b534a}.button.secondary{background:transparent;color:var(--teal);border-color:#c4d0c6}.button.secondary:hover{background:#e4ece4}.hero-photo{position:relative;isolation:isolate;padding:0 20px 20px 0}.hero-photo:before{content:"";position:absolute;inset:20px 0 0 20px;background:#c9d9cc;border:1px solid #b9cbbc;z-index:-1;border-radius:10px}.portrait{width:100%;aspect-ratio:4/4.7;object-fit:cover;object-position:50% 36%;border-radius:10px;background:#d3ded2}.portrait-fallback{display:none;aspect-ratio:4/4.7;align-items:center;justify-content:center;background:#d3ded2;color:#426056;font:5rem Georgia,serif;border-radius:10px}.photo-caption{margin-top:12px;font-size:13px;color:var(--muted);display:flex;justify-content:space-between;gap:16px}.statline{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--line);border-bottom:1px solid var(--line);margin-top:57px}.stat{padding:23px 20px 23px 0}.stat+.stat{padding-left:28px;border-left:1px solid var(--line)}.stat strong{display:block;font-family:Georgia,serif;font-size:2.45rem;font-weight:400;color:var(--teal);line-height:1.15}.stat span{display:block;color:var(--muted);font-size:.86rem;margin-top:7px}.section-head{display:flex;justify-content:space-between;align-items:end;gap:24px;margin-bottom:29px}.section-head h2{font-size:clamp(2.4rem,4.2vw,3.7rem)}.section-head p{max-width:360px;font-size:.95rem}.about{padding:52px 0 65px}.about-grid{display:grid;grid-template-columns:.82fr 1.18fr;gap:65px}.about h2{font-size:2.8rem}.about .copy p{font-size:1.06rem;margin-bottom:14px}.work{background:var(--white);border-block:1px solid var(--line)}.filters{display:flex;gap:10px;flex-wrap:wrap;margin:0 0 25px}.filter{padding:7px 14px;border:1px solid var(--line);border-radius:22px;background:transparent;color:var(--muted);cursor:pointer;font-size:13px;font-weight:700}.filter[aria-pressed="true"]{background:var(--ink);color:white;border-color:var(--ink)}.cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:19px}.card{border:1px solid var(--line);border-radius:9px;overflow:hidden;background:white;box-shadow:var(--shadow);display:flex;flex-direction:column;min-width:0}.card[hidden]{display:none}.visual{height:174px;background:#e7eee6;border-bottom:1px solid var(--line);position:relative;overflow:hidden}.visual img{width:100%;height:100%;object-fit:cover}.art{height:100%;display:flex;flex-direction:column;justify-content:center;align-items:center;padding:16px;gap:11px}.flowline{display:flex;align-items:center;justify-content:center;gap:7px;width:100%;font-size:12px;color:#355d55}.node{border:1px solid #a9c1b6;border-radius:5px;background:#f6fbf6;padding:8px 10px;text-align:center;font-weight:700;white-space:nowrap;box-shadow:0 3px 5px #3f67600c}.arr{font-size:15px;color:#5e8278}.flow-caption{font-size:10px;color:#577369;text-transform:uppercase;letter-spacing:.12em}.visual.stats{background:#e5ece8}.metricgrid{display:grid;grid-template-columns:1fr 1fr;gap:9px;width:93%}.tile{border:1px solid #b4c8bf;background:#f8fbf7;padding:13px 10px;border-radius:4px;font-size:12px;line-height:1.3;color:#4a665b}.tile b{display:block;font-size:17px;color:#15594e;margin-bottom:4px;font-weight:700}.visual.research{background:#e9eaf0}.visual.research .node{background:#fafafd;border-color:#b9bcd1;color:#414d76}.visual.market{background:#f1ede4}.visual.market .node{background:#fffaf1;border-color:#c9bd9d;color:#6c5c34}.visual.cloud{background:#e5eef3}.visual.cloud .node{background:#f6fcff;border-color:#acc6d6;color:#315b70}.body{padding:22px;display:flex;flex-direction:column;flex:1}.category{font-size:10px;letter-spacing:.12em;color:var(--teal);font-weight:700;text-transform:uppercase;margin-bottom:9px}.body p{font-size:.93rem;margin:12px 0 16px}.tags{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 16px}.tag{background:#f1f3ed;padding:3px 8px;border-radius:3px;color:#52625d;font-size:11px;font-weight:700}.card details{margin-top:auto;border-top:1px solid #e3e7df;padding:12px 0 0}.card summary{cursor:pointer;color:var(--teal);font-size:13px;font-weight:700;list-style-position:inside}.card details p{margin:9px 0;font-size:13px}.textlink{font-weight:700;color:var(--teal);font-size:13px;margin-top:10px;display:inline-block;text-decoration:underline;text-underline-offset:4px}.note{font-size:12px;margin-top:19px;color:var(--muted)}.timeline{display:grid;grid-template-columns:1fr;gap:0;border-top:1px solid var(--line)}.role{display:grid;grid-template-columns:220px 1fr;gap:45px;padding:28px 0;border-bottom:1px solid var(--line)}.date{font-size:13px;color:var(--muted);margin-top:4px}.role h3{margin-bottom:3px}.company{color:var(--teal);font-size:14px;font-weight:700;margin-bottom:8px}.role ul{padding-left:18px;margin:8px 0 0;color:var(--muted)}.role li+li{margin-top:5px}.skills{background:#e8eee5;border-block:1px solid #d4dfd2}.skillgrid{display:grid;grid-template-columns:1fr 1fr;gap:0 24px}.skill{border-top:1px solid #bdcbbb;padding:20px 0}.skill h3{font-size:1.02rem;margin-bottom:11px}.skill p{font-size:14px}.education{display:grid;grid-template-columns:1fr 1fr;gap:19px}.edu{padding:25px;background:white;border:1px solid var(--line);border-radius:7px}.edu p{font-size:14px;margin-top:8px}.research-detail{padding:30px;background:var(--dark);color:white;border-radius:8px;margin-top:30px}.research-detail h3{font-size:1.45rem;font-family:Georgia,serif;font-weight:400;margin-bottom:10px}.research-detail p{color:#d0ded9}.research-detail .eyebrow{color:#b3d5c4}.contact{background:var(--dark);color:white;padding:61px 0}.contact-grid{display:grid;grid-template-columns:1fr auto;gap:35px;align-items:center}.contact h2{font-size:3rem}.contact p{color:#b9ceca;margin-top:12px}.contact .button{background:#c9e1d0;border-color:#c9e1d0;color:#173b35}.contact .button.secondary{background:transparent;color:#e6f0eb;border-color:#617c75}.footer{background:var(--dark);border-top:1px solid #405b56;color:#b8cac4;padding:21px 0;font-size:12px}.footer-inner{display:flex;justify-content:space-between;gap:12px}.footer a{text-decoration:underline;text-underline-offset:3px}.menu{display:none;background:none;border:1px solid var(--line);border-radius:5px;padding:6px 10px;color:var(--ink);cursor:pointer}
+@media(max-width:950px){.wrap{padding:0 28px}.hero-grid{gap:35px}.cards{grid-template-columns:repeat(2,minmax(0,1fr))}.section-head{align-items:start;flex-direction:column;gap:10px}.about-grid{gap:30px}nav{gap:14px}.header-contact{display:none}}
+@media(max-width:640px){html{scroll-padding-top:70px}.wrap{padding:0 20px}.header{height:64px}.menu{display:block}nav{display:none;position:absolute;left:0;right:0;top:64px;background:var(--paper);border-bottom:1px solid var(--line);padding:15px 20px;flex-wrap:wrap;gap:18px}nav.open{display:flex}.hero{padding:42px 0 36px}.hero-grid{grid-template-columns:1fr;gap:24px}.hero h1{font-size:3.6rem}.hero .lead{font-size:1rem;margin:18px 0 20px}.hero-photo{max-width:340px;justify-self:center}.portrait{aspect-ratio:4/4.2}.statline{grid-template-columns:1fr 1fr 1fr;margin-top:31px}.stat{padding:15px 7px 15px 0}.stat+.stat{padding-left:10px}.stat strong{font-size:1.6rem}.stat span{font-size:11px}.about-grid,.cards,.skillgrid,.education,.role,.contact-grid{grid-template-columns:1fr;gap:17px}section{padding:53px 0}.about{padding:35px 0 45px}.about h2{font-size:2.35rem}.role{padding:23px 0;gap:7px}.body{padding:20px}.visual{height:180px}.contact h2{font-size:2.6rem}.contact .actions{gap:9px}.footer-inner{flex-direction:column}.section-head{margin-bottom:22px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
 </head>
 <body>
-  <!-- Header Section -->
-  <header class="header">
-    <!-- Logo -->
-    <a href="#" class="logo">Elaheh Beheshti</a>
-
-    <!-- Navigation Links -->
-    <nav>
-      <ul class="nav-links">
-        <li><a href="#about">About</a></li>
-        <li><a href="#experience">Experience</a></li>
-        <li><a href="#projects">Projects</a></li>
-        <li><a href="#contact">Contact</a></li>
-      </ul>
-    </nav>
-
-    <!-- Visit GitHub Button -->
-    <a href="https://github.com/ElahehBeheshti" target="_blank" class="visit-btn">Visit GitHub</a>
-  </header>
-
-  <!-- Hero Section -->
-  <section class="hero">
-    <div class="hero-content">
-      <h2>Hi,</h2>
-      <h1>Welcome to my portfolio page!</h1>
-      <h3 class="role">Elaheh Beheshti</h3>
-      <div class="hero-buttons">
-        <!-- Resume Download Button -->
-        <a href="Assets/ElahehBeheshti.pdf" download class="btn">Download CV</a>
-        <a href="#contact" class="btn">Contact</a>
-      </div>
-      <div class="social-icons">
-        <a href="https://github.com/ElahehBeheshti" target="_blank"><i class="fab fa-github"></i></a>
-        <a href="https://www.linkedin.com/in/beheshtelaheh" target="_blank"><i class="fab fa-linkedin-in"></i></a>
-      </div>
-    </div>
-    <div class="hero-image">
-      <img src="Assets/images/Ela.jpeg" alt="Elaheh Beheshti">
-    </div>
-  </section>
-
-  <!-- About Section -->
-  <section id="about">
-    <h1>About Elaheh</h1>
-    <p>
-      I am a Data Analyst with expertise in predictive modeling, trend analysis, and ensemble learning, specializing in interpreting complex data from CRM, ERP, and BI systems in finance and supply chain domains. Skilled in data visualization and delivering actionable insights using tools like Python, SQL, and Power BI, I help improve decision-making and operational efficiency. Certified in Google Advanced Data Analytics, I invite you to explore my completed projects below. Thank you for taking the time to review my work!
-    </p>
-  </section>
-
-  <!-- Experience Section -->
-  <section id="experience">
-    <h1>Experience and Skill Sets</h1>
-    <div class="timeline">
-      <!-- Experience 1 -->
-    <div class="timeline-item">
-      <h2>Accounting Analyst</h2>
-      <p>Mar 2012 - Aug 2023</p>
-      <ul>
-        <li>Financial reporting</li>
-        <li>Ledger reconciliation</li>
-        <li>ERP, SAP Systems, Excel, Access, SQL</li>
-        <li>Data Validation and Quality Assurance</li>
-        <li>ERP systems, SQL</li>
-        <li>Cost control & Analysis</li>
-       
-
-
-      </ul>
-    </div>
-    <!-- Experience 2 -->
-    <div class="timeline-item">
-      <h2>Graduate Assistant</h2>
-      <p>Aug 2023 - May 2024</p>
-      <ul>
-        <li>International Students Admission Counseling</li>
-        <li>Cross-Department Collaboration</li>
-        <li>Problem-Solving</li>
-      </ul>
-    </div>
-
-    <!-- Experience 3 -->
-    <div class="timeline-item">
-      <h2>Data Analyst Intern</h2>
-      <p>May 2024 - Aug 2024</p>
-      <ul>
-        <li>KPI dashboards</li>
-        <li>Visualization (Metabase, PowerBI)</li>
-        <li>Data manipulation & analysis (Python,SQL)</li>
-      </ul>
-    </div>
-
-    <!-- Experience 4 -->
-    <div class="timeline-item">
-      <h2>Graduate Assistant</h2>
-      <p>Aug 2024 - May 2025</p>
-      <ul>
-        <li>Data Maintaining and Processing </li>
-        <li>Process Improvement</li>
-        <li>CRM systems (Element 451, Ellucian Banner</li>
-      </ul>
-    </div>
-  </div>
-</section>
-    </div>
-  </section>
-
-  <!-- Projects Section -->
-  <section id="projects">
-    <h1>Projects</h1>
-    <div class="project-container">
-    
-      <!-- Project 1 Card -->
-      <div class="project-card">
-        <img src="Assets/images/XRay.jpg" alt="Chest X-ray Project">
-        <h2>Chest X-ray Images</h2>
-        <p>Chest X-Ray Pneumonia Detection with Machine Learning and Deep Learning Models.</p>
-        <div class="tags">
-          <span>Performance Evaluation</span>
-          <span>Data Augmentation</span>
-          <span>Image Processing (CLAHE, Resizing)</span>
-          <span>Imbalanced Data Handling (SMOTE)</span>
-          <span>XGBoost, SVM, ResNet50</span>
-          <span>Model Optimization</span>
-        </div>
-        <div class="project-buttons">
-          <a href="https://github.com/ElahehBeheshti/ChestXRay.git" target="_blank" class="btn">GitHub Repo</a>
-        </div>
-      </div>
-
-      <!-- Project 2 Card -->
-      <div class="project-card">
-        <img src="Assets/images/PINT.jpg" alt="Python Interpreter Project">
-        <h2>Python Interpreter</h2>
-        <p>A custom Python interpreter that processes a simplified programming language with variable assignments, arithmetic operations, and print statements.</p>
-        <div class="tags">
-          <span>Compiler Design</span>
-          <span>Abstract Syntax Tree (AST)</span>
-          <span>Lexical Analysis</span>
-          <span>Error Handling</span>
-        </div>
-        <div class="project-buttons">
-          <a href="https://github.com/ElahehBeheshti/Python-Interpreter.git" target="_blank" class="btn">GitHub Repo</a>
-        </div>
-      </div>
-
-      <!-- Project 3 Card -->
-      <div class="project-card">
-        <img src="Assets/images/Tableau.jpg" alt="Tableau Project">
-        <h2>Tableau Financial Statements</h2>
-        <p>An interactive dashboard to analyze and visualize financial data for reporting.</p>
-        <div class="tags">
-          <span>Profit and Loss Statements</span>
-          <span>Balance Sheet</span>
-          <span>Key Financial Ratios</span>
-          <span>Cash Flow</span>
-        </div>
-        <div class="project-buttons">
-          <a href="https://github.com/ElahehBeheshti/financial-statements-dashboard.git" target="_blank" class="btn">GitHub Repo</a>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- Footer -->
-  <footer>
-    <p>&copy; 2024 Elaheh Beheshti. All rights reserved.</p>
-  </footer>
-</body>
-</html>
+<a class="skip" href="#main">Skip to content</a>
+<header><div class="wrap header"><a class="brand" href="#main"><span class="monogram" aria-hidden="true">EB</span> Elaheh Beheshti</a><button class="menu" type="button" aria-expanded="false" aria-controls="navigation">Menu</button><nav id="navigation" aria-label="Main navigation"><a href="#about">About</a><a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#skills">Skills</a><a href="#education">Education</a></nav><a class="header-contact" href="#contact">Get in touch ↗</a></div></header>
+<main id="main">
+<section class="hero"><div class="wrap"><div class="hero-grid"><div><p class="eyebrow">Data Analyst · Business Intelligence Developer</p><h1>Turning complex data into <em>clear decisions.</em></h1><p class="lead">I'm Elaheh Beheshti, a data analytics professional with a foundation in accounting and computer science. I build reliable data models, automated pipelines, and analytical solutions that connect business needs with technology.</p><div class="actions"><a class="button" href="#projects">Explore my work ↓</a><a class="button secondary" href="https://www.linkedin.com/in/bhtela/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a><a class="button secondary" href="https://github.com/ElahehBeheshti" target="_blank" rel="noopener noreferrer">GitHub ↗</a></div></div><div><div class="hero-photo"><img class="portrait" src="Assets/images/Ela.jpeg" width="450" height="540" alt="Elaheh Beheshti" fetchpriority="high"><div class="portrait-fallback" aria-hidden="true">EB</div></div><div class="photo-caption"><span>Business & technology</span><span>M.S. Computer Science</span></div></div></div><div class="statline"><div class="stat"><strong>120+</strong><span>Business units supported at Colas</span></div><div class="stat"><strong>7+ years</strong><span>Combined business and analytics experience</span></div><div class="stat"><strong>3.88</strong><span>Master's GPA / 4.00</span></div></div></div></section>
+<section id="about" class="about"><div class="wrap about-grid"><div><p class="eyebrow">About me</p><h2>Where financial insight meets data engineering.</h2></div><div class="copy"><p>My career began in accounting, where I developed a deep understanding of financial processes, reconciliation, and the importance of accurate information. Graduate studies in computer science helped me bring that business knowledge into data analytics and technology.</p><p>At Colas USA, I built end-to-end BI solutions for the construction industry, from SQL transformations and ERP integration to Power BI semantic models, reporting automation, and executive insights. I care about the reliability of the data behind every decision.</p></div></div></section>
+<section class="work" id="projects"><div class="wrap"><div class="section-head"><div><p class="eyebrow">Portfolio</p><h2>Selected work</h2></div><p>Enterprise analytics, data science, financial reporting, and cloud computing.</p></div>
+<div class="filters" role="group" aria-label="Filter projects"><button class="filter" type="button" data-filter="all" aria-pressed="true">All projects</button><button class="filter" type="button" data-filter="enterprise" aria-pressed="false">Enterprise analytics</button><button class="filter" type="button" data-filter="academic" aria-pressed="false">Graduate projects</button><button class="filter" type="button" data-filter="personal" aria-pressed="false">Portfolio projects</button></div>
+<div class="cards">
+<article class="card" data-kind="enterprise"><div class="visual"><div class="art"><div class="flowline"><span class="node">JDE ERP</span><span class="arr">+</span><span class="node">HeavyBid</span></div><div class="arr">↓</div><div class="flowline"><span class="node">SQL model</span><span class="arr">→</span><span class="node">Power BI</span></div><div class="flow-caption">Integration workflow</div></div></div><div class="body"><div class="category">Colas USA · 2025–2026</div><h3>Job Cost & Financial Analytics</h3><p>Integrated ERP actual costs with the latest estimating data to measure project performance and budget variances.</p><div class="tags"><span class="tag">T-SQL</span><span class="tag">JDE</span><span class="tag">HeavyBid</span><span class="tag">DAX</span></div><details><summary>Project approach</summary><p>Used joins, temporary tables, date conversions, window functions and aggregation to align transactions and budget revisions. Developed measures for unit costs, variance and production-adjusted budgets; reconciled outputs against source records.</p></details></div></article>
+<article class="card" data-kind="enterprise"><div class="visual stats"><div class="art"><div class="metricgrid"><div class="tile"><b>Uptime</b>Plant production</div><div class="tile"><b>Utilization</b>Rental assets</div><div class="tile"><b>Maintenance</b>Work orders</div><div class="tile"><b>Safety</b>Inspections</div></div><div class="flow-caption">KPI categories</div></div></div><div class="body"><div class="category">Colas USA · 2025–2026</div><h3>Executive Performance Dashboard</h3><p>Built operational reporting across 120+ business units, giving leaders visibility into plant, equipment, safety and financial KPIs.</p><div class="tags"><span class="tag">Power BI</span><span class="tag">SQL</span><span class="tag">APIs</span><span class="tag">RLS</span></div><details><summary>Project approach</summary><p>Combined multiple enterprise data sources into semantic models with automated reporting and role-based regional access. Developed metrics for equipment downtime, overdue maintenance, inspections, rental utilization and costs.</p></details></div></article>
+<article class="card" data-kind="enterprise"><div class="visual"><div class="art"><div class="flowline"><span class="node">ERP assets</span><span class="node">Telematics</span></div><div class="arr">↓</div><div class="flowline"><span class="node">Reported hours</span><span class="arr">→</span><span class="node">Reconcile</span></div><div class="flow-caption">Fleet data validation</div></div></div><div class="body"><div class="category">Colas USA · 2025–2026</div><h3>Telematics & Fleet Utilization</h3><p>Automated reporting to compare fleet asset records, OEM telematics and reported job hours for owned and rental equipment.</p><div class="tags"><span class="tag">Power Query</span><span class="tag">DAX</span><span class="tag">ERP</span></div><details><summary>Project approach</summary><p>Collaborated with construction domain experts to understand fleet connectivity and utilization. Identified reporting gaps, discrepancies between reported and telematics hours, and potential cost allocation adjustments.</p></details></div></article>
+<article class="card" data-kind="personal"><div class="visual"><img src="Assets/images/Tableau.jpg" loading="lazy" alt="Financial statement analytics project illustration"></div><div class="body"><div class="category">Portfolio project</div><h3>Financial Statements in Tableau</h3><p>Structured a general ledger, chart of accounts, calendar and territory data model for financial statement analysis.</p><div class="tags"><span class="tag">Tableau</span><span class="tag">Financial ratios</span><span class="tag">Data modeling</span></div><details><summary>Project approach</summary><p>Created profit and loss, balance sheet, cash flow and profitability analyses with calculated fields and date filters.</p><a class="textlink" href="https://github.com/ElahehBeheshti/financial-statements-dashboard" target="_blank" rel="noopener noreferrer">View project documentation ↗</a></details></div></article>
+<article class="card" data-kind="academic"><div class="visual"><img src="Assets/images/XRay.jpg" loading="lazy" alt="Chest X-ray classification project illustration"></div><div class="body"><div class="category">Data mining · Dec 2024 · Team project</div><h3>Chest X-Ray Pneumonia Classification</h3><p>Compared classical and deep learning methods using 5,856 chest X-ray images for a graduate coursework project.</p><div class="tags"><span class="tag">XGBoost</span><span class="tag">SVM</span><span class="tag">ResNet50</span></div><details><summary>Methods & results</summary><p>Explored contrast enhancement, features, resampling and model tuning. The best classical model reached 87% accuracy (ROC-AUC 0.90) on a held-out split; ResNet50 reached 79% on the official test set. These are different evaluation splits, not a direct comparison or clinical validation.</p></details></div></article>
+<article class="card" data-kind="academic"><div class="visual research"><div class="art"><div class="flowline"><span class="node">Sensor data</span><span class="arr">→</span><span class="node">1D CNN</span></div><div class="arr">↓</div><div class="flowline"><span class="node">Six activities</span><span class="node">83.1% accuracy</span></div><div class="flow-caption">Held-out participant evaluation</div></div></div><div class="body"><div class="category">Advanced AI · Spring 2024 · Team project</div><h3>Deep Learning & Optimization</h3><p>Classified human activities from smartphone accelerometer data and explored numerical optimization from first principles.</p><div class="tags"><span class="tag">TensorFlow</span><span class="tag">NumPy</span><span class="tag">SGD</span></div><details><summary>Methods & results</summary><p>The 1D CNN achieved 83.1% accuracy on held-out unseen participants from UCI HAR. Implemented batch and mini-batch gradient descent in NumPy to study learning rate, model complexity and convergence.</p></details></div></article>
+<article class="card" data-kind="academic"><div class="visual market"><div class="art"><div class="flowline"><span class="node">79 features</span><span class="arr">→</span><span class="node">10 partitions</span></div><div class="arr">↓</div><div class="flowline"><span class="node">XGBoost</span><span class="arr">vs</span><span class="node">Linear SGD</span></div><div class="flow-caption">Model comparison</div></div></div><div class="body"><div class="category">Machine learning · Dec 2024</div><h3>Jane Street Market Data Forecasting</h3><p>Explored a large partitioned financial dataset and compared predictive modeling approaches.</p><div class="tags"><span class="tag">Polars</span><span class="tag">scikit-learn</span><span class="tag">PCA</span></div><details><summary>Methods & results</summary><p>Applied missing-value handling, feature selection and PCA; processed partitions sequentially for memory efficiency. Compared mean absolute error and investigated the optimism of a single validation split.</p></details></div></article>
+<article class="card" data-kind="academic"><div class="visual cloud"><div class="art"><div class="flowline"><span class="node">EventBridge</span><span class="node">Lambda</span></div><div class="flowline"><span class="node">S3</span><span class="node">SES</span><span class="node">IAM</span></div><div class="flow-caption">AWS services used</div></div></div><div class="body"><div class="category">Cloud computing · Team project</div><h3>Cloud-Based Email Automation</h3><p>Developed a cloud-based email automation service as a graduate team project with practical business applications.</p><div class="tags"><span class="tag">AWS</span><span class="tag">Lambda</span><span class="tag">SES</span><span class="tag">S3</span></div><details><summary>Technologies</summary><p>Used Amazon SES, AWS Lambda, Amazon S3, Amazon EventBridge and IAM to support automated email workflows.</p></details></div></article>
+<article class="card" data-kind="personal"><div class="visual"><img src="Assets/images/PINT.jpg" loading="lazy" alt="Python interpreter project illustration"></div><div class="body"><div class="category">Computer science project</div><h3>Python Interpreter</h3><p>Explored language implementation with a simplified interpreter for assignment, arithmetic and print statements.</p><div class="tags"><span class="tag">Python</span><span class="tag">Parsing</span><span class="tag">AST</span></div><details><summary>Project approach</summary><p>Designed around lexical analysis, abstract syntax trees and error handling for a simplified language.</p><a class="textlink" href="https://github.com/ElahehBeheshti/Python-Interpreter" target="_blank" rel="noopener noreferrer">View repository ↗</a></details></div></article>
+</div><p class="note">Enterprise project summaries describe methods and high-level outcomes only. No proprietary datasets, internal reports or confidential company financial figures are displayed. Workflow graphics are illustrative.</p></div></section>
+<section id="experience"><div class="wrap"><div class="section-head"><div><p class="eyebrow">Career</p><h2>Professional experience</h2></div></div><div class="timeline"><div class="role"><div><div class="company">Colas USA</div><p class="date">Jun 2025 – Nov 2026</p></div><div><h3>Business Intelligence Developer</h3><ul><li>Developed SQL and Power BI analytics solutions across 120+ business units in construction.</li><li>Integrated ERP data, APIs, and telematics to monitor production, equipment performance, costs, and maintenance.</li><li>Validated financial totals and resolved data model, filter-context, and row-level security issues.</li></ul></div></div><div class="role"><div><div class="company">Alan Wire Company</div><p class="date">May – Aug 2024</p></div><div><h3>Data Analyst Intern</h3><ul><li>Developed shipping-cost and operational performance dashboards and data models.</li><li>Collaborated with cross-functional teams to translate business requirements into analytical solutions.</li></ul></div></div><div class="role"><div><div class="company">Southeast Missouri State University</div><p class="date">2023 – 2025</p></div><div><h3>Graduate Assistant</h3><ul><li>Supported student admissions, data maintenance, process improvement and cross-department collaboration.</li></ul></div></div><div class="role"><div><div class="company">Tak Pardazesh Behine Pezhvak</div><p class="date">Jan 2017 – May 2023</p></div><div><h3>Accountant & Business Analyst</h3><ul><li>Analyzed financial performance, reconciled discrepancies, and delivered management reporting.</li><li>Built dashboards and trend analyses to explain cost and revenue changes across periods.</li></ul></div></div></div></div></section>
+<section class="skills" id="skills"><div class="wrap"><div class="section-head"><div><p class="eyebrow">Toolkit</p><h2>Technical capabilities</h2></div></div><div class="skillgrid"><div class="skill"><h3>Business intelligence</h3><p>Power BI · DAX · Power Query · Tableau · Excel · Metabase · semantic modeling · row-level security</p></div><div class="skill"><h3>Data engineering & integration</h3><p>SQL Server · T-SQL · PostgreSQL · ETL/ELT · REST APIs · data modeling · reconciliation and validation</p></div><div class="skill"><h3>Machine learning & analytics</h3><p>Python · NumPy · Polars · scikit-learn · TensorFlow · XGBoost · statistical analysis and model evaluation</p></div><div class="skill"><h3>Cloud & development</h3><p>Azure Databricks · AWS (SES, Lambda, S3, EventBridge, IAM; coursework) · Git · Azure DevOps · Jupyter · VS Code</p></div><div class="skill"><h3>Enterprise systems</h3><p>JD Edwards ERP · HeavyBid · OEM telematics · SafetyCulture · SharePoint</p></div><div class="skill"><h3>Business analysis</h3><p>Financial reporting · budgeting and variance analysis · KPI design · operational planning · root-cause analysis</p></div></div></div></section>
+<section id="education"><div class="wrap"><div class="section-head"><div><p class="eyebrow">Education</p><h2>Learning across disciplines</h2></div></div><div class="education"><div class="edu"><h3>M.S. Computer Science</h3><p>Southeast Missouri State University</p><p>2023–2025 · GPA 3.88/4.00</p></div><div class="edu"><h3>Bachelor of Accounting</h3><p>Raja University</p><p>2007–2012</p></div></div><div class="research-detail"><p class="eyebrow">Research interests</p><h3>Intelligent and reliable data systems</h3><p>Exploring agentic AI and LLM-based multi-agent systems for data validation, SQL generation and repair, silent-error detection in multi-source ETL pipelines, data lineage, schema evolution, and trustworthy analytical outputs.</p></div></div></section>
+<section id="contact" class="contact"><div class="wrap contact-grid"><div><h2>Let's connect.</h2><p>Interested in data analytics, business intelligence, analytics engineering and research collaborations.</p></div><div class="actions"><a class="button" href="mailto:Elahehbht@gmail.com">Email me ↗</a><a class="button secondary" href="https://www.linkedin.com/in/bhtela/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a><a class="button secondary" href="https://github.com/ElahehBeheshti" target="_blank" rel="noopener noreferrer">GitHub ↗</a></div></div></section>
+</main><footer class="footer"><div class="wrap footer-inner"><span>© 2026 Elaheh Beheshti</span><a href="#main">Back to top ↑</a></div></footer>
+<script>
+const menu=document.querySelector('.menu'), nav=document.querySelector('nav');
+menu.addEventListener('click',()=>{const open=nav.classList.toggle('open');menu.setAttribute('aria-expanded',String(open))});
+nav.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{nav.classList.remove('open');menu.setAttribute('aria-expanded','false')}));
+const filters=[...document.querySelectorAll('.filter')],cards=[...document.querySelectorAll('.card')];
+filters.forEach(btn=>btn.addEventListener('click',()=>{filters.forEach(b=>b.setAttribute('aria-pressed',String(b===btn)));cards.forEach(card=>card.hidden=btn.dataset.filter!=='all'&&card.dataset.kind!==btn.dataset.filter)}));
+const photo=document.querySelector('.portrait');function fallback(){photo.style.display='none';document.querySelector('.portrait-fallback').style.display='flex'}photo.addEventListener('error',fallback);if(photo.complete&&!photo.naturalWidth)fallback();
+</script></body></html>
