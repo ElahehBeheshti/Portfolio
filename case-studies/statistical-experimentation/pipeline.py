@@ -28,8 +28,14 @@ def analyze(rows):
     primary=effect(rows,'returned_on_time');guardrail=effect(rows,'support_contact');counts={v:sum(r['variant']==v for r in rows) for v in ['control','reminder']}
     n=sum(counts.values());chi=sum((v-n/2)**2/(n/2) for v in counts.values());srm_p=math.erfc(math.sqrt(chi/2))
     return dict(primary=primary,guardrail=guardrail,regions={r:effect([x for x in rows if x['region']==r],'returned_on_time') for r in REGIONS},decision=decision(primary,guardrail),planned_per_arm=sample_size(),allocation=counts,srm_p=srm_p,alpha=ALPHA,practical=PRACTICAL,guardrail_margin=GUARDRAIL_MARGIN,notes='Synthetic outcomes; region effects descriptive, not separately tested for decisions.')
+def stable(value):
+    """Use 12 significant digits for deterministic cross-platform numeric exports."""
+    if isinstance(value,float):return float(format(value,'.12g'))
+    if isinstance(value,dict):return {k:stable(v) for k,v in value.items()}
+    if isinstance(value,list):return [stable(v) for v in value]
+    return value
 def export():
-    rows=fixture();report=analyze(rows);(ROOT/'data').mkdir(exist_ok=True);(ROOT/'output').mkdir(exist_ok=True)
+    rows=fixture();report=analyze(rows);report=stable(report);(ROOT/'data').mkdir(exist_ok=True);(ROOT/'output').mkdir(exist_ok=True)
     with (ROOT/'data/experiment.csv').open('w',newline='',encoding='utf-8') as f:
         w=csv.DictWriter(f,fieldnames=list(rows[0]),lineterminator='\n');w.writeheader();w.writerows(rows)
     (ROOT/'output/dashboard.json').write_text(json.dumps(report,separators=(',',':'))+'\n')

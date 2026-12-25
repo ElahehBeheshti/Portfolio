@@ -49,8 +49,14 @@ def run():
     scored=[{**r,'risk':round(predict(model,r),6),'alert':int(predict(model,r)>=threshold),'rule_alert':int(r['overdue_days']>=15)} for r in test]
     labels=[r['failed_next_14d'] for r in test];scores=[r['risk'] for r in scored];report={'counts':{'train':len(train),'validation':len(val),'test':len(test)},'threshold':threshold,'auc':round(auc(labels,scores),3),'metrics':{'overdue_rule':metrics(labels,[r['rule_alert'] for r in scored]),'logistic_model':metrics(labels,[r['alert'] for r in scored])},'coefficients':dict(zip(FEATURES,[round(w,4) for w in model['weights'][1:]])),'model':model,'assets':scored}
     return rows,report
+def stable(value):
+    """Use 12 significant digits for deterministic cross-platform numeric exports."""
+    if isinstance(value,float):return float(format(value,'.12g'))
+    if isinstance(value,dict):return {k:stable(v) for k,v in value.items()}
+    if isinstance(value,list):return [stable(v) for v in value]
+    return value
 def export():
-    rows,report=run();(ROOT/'data').mkdir(exist_ok=True);(ROOT/'output').mkdir(exist_ok=True)
+    rows,report=run();report=stable(report);(ROOT/'data').mkdir(exist_ok=True);(ROOT/'output').mkdir(exist_ok=True)
     for path,records in [('data/equipment_snapshots.csv',rows),('output/test_risk_scores.csv',report['assets'])]:
         with (ROOT/path).open('w',newline='',encoding='utf-8') as f:
             w=csv.DictWriter(f,fieldnames=list(records[0]),lineterminator='\n');w.writeheader();w.writerows(records)
