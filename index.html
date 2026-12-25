@@ -172,6 +172,38 @@
 
       <article class="project">
         <div>
+          <h3>Predictive Maintenance and Equipment Analytics</h3>
+          <p>A synthetic fleet case study using operating hours, idle time, vibration, temperature, preventive maintenance and equipment age to prioritize inspections. Trains logistic regression with gradient descent, selects a risk threshold on validation data, and compares the model against a preventive-maintenance rule on held-out assets.</p>
+          <p class="links"><a href="case-studies/predictive-maintenance/">Explore the case study</a> <a href="https://github.com/ElahehBeheshti/Portfolio/tree/main/case-studies/predictive-maintenance">View source code</a></p>
+        </div>
+        <table class="ledger-table">
+          <caption>Synthetic held-out maintenance results</caption>
+          <tbody>
+            <tr><th scope="row">Held-out equipment</th><td>144</td></tr>
+            <tr><th scope="row">Overdue-PM rule recall</th><td>56.76%</td></tr>
+            <tr class="best"><th scope="row">Model recall / AUROC</th><td>81.08% / 0.795</td></tr>
+          </tbody>
+        </table>
+      </article>
+
+      <article class="project">
+        <div>
+          <h3>Statistical Experimentation and Business Decision-Making</h3>
+          <p>A simulated, region-blocked A/B test of automated equipment-return reminders. Evaluates statistical significance, effect size, confidence intervals, sample planning and a support-contact guardrail against a predefined business decision rule.</p>
+          <p class="links"><a href="case-studies/statistical-experimentation/">Explore the case study</a> <a href="https://github.com/ElahehBeheshti/Portfolio/tree/main/case-studies/statistical-experimentation">View source code</a></p>
+        </div>
+        <table class="ledger-table">
+          <caption>Synthetic randomized experiment</caption>
+          <tbody>
+            <tr><th scope="row">Randomized customers</th><td>3,200</td></tr>
+            <tr><th scope="row">On-time return lift</th><td>+7.88 pp</td></tr>
+            <tr><th scope="row">Decision</th><td>Hold: guardrail</td></tr>
+          </tbody>
+        </table>
+      </article>
+
+      <article class="project">
+        <div>
           <h3>Pneumonia detection from chest X-rays</h3>
           <p>I compared classical machine learning with deep learning for telling normal X-rays from pneumonia. The work covered contrast enhancement, class imbalance, feature extraction and tuning. The classical ensemble came out ahead.</p>
           <p class="links"><a href="https://github.com/ElahehBeheshti/ChestXRay">View the notebook</a></p>

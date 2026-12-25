@@ -1,0 +1,29 @@
+name: Maintenance and experimentation case studies
+on:
+  push:
+    paths:
+      - 'case-studies/predictive-maintenance/**'
+      - 'case-studies/statistical-experimentation/**'
+      - '.github/workflows/maintenance-experiment-ci.yml'
+  pull_request:
+    paths:
+      - 'case-studies/predictive-maintenance/**'
+      - 'case-studies/statistical-experimentation/**'
+      - '.github/workflows/maintenance-experiment-ci.yml'
+  workflow_dispatch:
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        case: [predictive-maintenance, statistical-experimentation]
+    defaults:
+      run:
+        working-directory: case-studies/${{ matrix.case }}
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          python3 -m unittest -v
+          python3 pipeline.py
+          node --check dashboard.js
+          git diff --exit-code -- data/ output/
