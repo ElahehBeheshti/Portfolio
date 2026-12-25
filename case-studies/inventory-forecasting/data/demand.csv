@@ -1,0 +1,1201 @@
+sku,product,location,store,month,demand
+BRD,Sourdough bread,S01,Downtown,2022-01,160
+BRD,Sourdough bread,S01,Downtown,2022-02,181
+BRD,Sourdough bread,S01,Downtown,2022-03,172
+BRD,Sourdough bread,S01,Downtown,2022-04,171
+BRD,Sourdough bread,S01,Downtown,2022-05,191
+BRD,Sourdough bread,S01,Downtown,2022-06,195
+BRD,Sourdough bread,S01,Downtown,2022-07,189
+BRD,Sourdough bread,S01,Downtown,2022-08,182
+BRD,Sourdough bread,S01,Downtown,2022-09,187
+BRD,Sourdough bread,S01,Downtown,2022-10,170
+BRD,Sourdough bread,S01,Downtown,2022-11,181
+BRD,Sourdough bread,S01,Downtown,2022-12,188
+BRD,Sourdough bread,S01,Downtown,2023-01,176
+BRD,Sourdough bread,S01,Downtown,2023-02,184
+BRD,Sourdough bread,S01,Downtown,2023-03,187
+BRD,Sourdough bread,S01,Downtown,2023-04,174
+BRD,Sourdough bread,S01,Downtown,2023-05,174
+BRD,Sourdough bread,S01,Downtown,2023-06,184
+BRD,Sourdough bread,S01,Downtown,2023-07,172
+BRD,Sourdough bread,S01,Downtown,2023-08,172
+BRD,Sourdough bread,S01,Downtown,2023-09,186
+BRD,Sourdough bread,S01,Downtown,2023-10,173
+BRD,Sourdough bread,S01,Downtown,2023-11,178
+BRD,Sourdough bread,S01,Downtown,2023-12,179
+BRD,Sourdough bread,S01,Downtown,2024-01,193
+BRD,Sourdough bread,S01,Downtown,2024-02,166
+BRD,Sourdough bread,S01,Downtown,2024-03,166
+BRD,Sourdough bread,S01,Downtown,2024-04,175
+BRD,Sourdough bread,S01,Downtown,2024-05,177
+BRD,Sourdough bread,S01,Downtown,2024-06,171
+BRD,Sourdough bread,S01,Downtown,2024-07,178
+BRD,Sourdough bread,S01,Downtown,2024-08,172
+BRD,Sourdough bread,S01,Downtown,2024-09,189
+BRD,Sourdough bread,S01,Downtown,2024-10,168
+BRD,Sourdough bread,S01,Downtown,2024-11,169
+BRD,Sourdough bread,S01,Downtown,2024-12,178
+BRD,Sourdough bread,S01,Downtown,2025-01,183
+BRD,Sourdough bread,S01,Downtown,2025-02,191
+BRD,Sourdough bread,S01,Downtown,2025-03,173
+BRD,Sourdough bread,S01,Downtown,2025-04,181
+BRD,Sourdough bread,S01,Downtown,2025-05,170
+BRD,Sourdough bread,S01,Downtown,2025-06,177
+BRD,Sourdough bread,S01,Downtown,2025-07,181
+BRD,Sourdough bread,S01,Downtown,2025-08,183
+BRD,Sourdough bread,S01,Downtown,2025-09,178
+BRD,Sourdough bread,S01,Downtown,2025-10,186
+BRD,Sourdough bread,S01,Downtown,2025-11,183
+BRD,Sourdough bread,S01,Downtown,2025-12,192
+BRD,Sourdough bread,S02,North,2022-01,230
+BRD,Sourdough bread,S02,North,2022-02,220
+BRD,Sourdough bread,S02,North,2022-03,225
+BRD,Sourdough bread,S02,North,2022-04,190
+BRD,Sourdough bread,S02,North,2022-05,175
+BRD,Sourdough bread,S02,North,2022-06,180
+BRD,Sourdough bread,S02,North,2022-07,200
+BRD,Sourdough bread,S02,North,2022-08,207
+BRD,Sourdough bread,S02,North,2022-09,223
+BRD,Sourdough bread,S02,North,2022-10,217
+BRD,Sourdough bread,S02,North,2022-11,227
+BRD,Sourdough bread,S02,North,2022-12,245
+BRD,Sourdough bread,S02,North,2023-01,230
+BRD,Sourdough bread,S02,North,2023-02,231
+BRD,Sourdough bread,S02,North,2023-03,234
+BRD,Sourdough bread,S02,North,2023-04,190
+BRD,Sourdough bread,S02,North,2023-05,183
+BRD,Sourdough bread,S02,North,2023-06,180
+BRD,Sourdough bread,S02,North,2023-07,195
+BRD,Sourdough bread,S02,North,2023-08,227
+BRD,Sourdough bread,S02,North,2023-09,217
+BRD,Sourdough bread,S02,North,2023-10,246
+BRD,Sourdough bread,S02,North,2023-11,226
+BRD,Sourdough bread,S02,North,2023-12,244
+BRD,Sourdough bread,S02,North,2024-01,240
+BRD,Sourdough bread,S02,North,2024-02,238
+BRD,Sourdough bread,S02,North,2024-03,237
+BRD,Sourdough bread,S02,North,2024-04,196
+BRD,Sourdough bread,S02,North,2024-05,195
+BRD,Sourdough bread,S02,North,2024-06,194
+BRD,Sourdough bread,S02,North,2024-07,204
+BRD,Sourdough bread,S02,North,2024-08,226
+BRD,Sourdough bread,S02,North,2024-09,248
+BRD,Sourdough bread,S02,North,2024-10,250
+BRD,Sourdough bread,S02,North,2024-11,243
+BRD,Sourdough bread,S02,North,2024-12,247
+BRD,Sourdough bread,S02,North,2025-01,257
+BRD,Sourdough bread,S02,North,2025-02,249
+BRD,Sourdough bread,S02,North,2025-03,245
+BRD,Sourdough bread,S02,North,2025-04,226
+BRD,Sourdough bread,S02,North,2025-05,200
+BRD,Sourdough bread,S02,North,2025-06,195
+BRD,Sourdough bread,S02,North,2025-07,200
+BRD,Sourdough bread,S02,North,2025-08,237
+BRD,Sourdough bread,S02,North,2025-09,235
+BRD,Sourdough bread,S02,North,2025-10,244
+BRD,Sourdough bread,S02,North,2025-11,240
+BRD,Sourdough bread,S02,North,2025-12,244
+BRD,Sourdough bread,S03,West,2022-01,281
+BRD,Sourdough bread,S03,West,2022-02,263
+BRD,Sourdough bread,S03,West,2022-03,236
+BRD,Sourdough bread,S03,West,2022-04,217
+BRD,Sourdough bread,S03,West,2022-05,213
+BRD,Sourdough bread,S03,West,2022-06,206
+BRD,Sourdough bread,S03,West,2022-07,221
+BRD,Sourdough bread,S03,West,2022-08,246
+BRD,Sourdough bread,S03,West,2022-09,254
+BRD,Sourdough bread,S03,West,2022-10,263
+BRD,Sourdough bread,S03,West,2022-11,268
+BRD,Sourdough bread,S03,West,2022-12,271
+BRD,Sourdough bread,S03,West,2023-01,260
+BRD,Sourdough bread,S03,West,2023-02,281
+BRD,Sourdough bread,S03,West,2023-03,266
+BRD,Sourdough bread,S03,West,2023-04,248
+BRD,Sourdough bread,S03,West,2023-05,221
+BRD,Sourdough bread,S03,West,2023-06,214
+BRD,Sourdough bread,S03,West,2023-07,235
+BRD,Sourdough bread,S03,West,2023-08,274
+BRD,Sourdough bread,S03,West,2023-09,276
+BRD,Sourdough bread,S03,West,2023-10,285
+BRD,Sourdough bread,S03,West,2023-11,292
+BRD,Sourdough bread,S03,West,2023-12,293
+BRD,Sourdough bread,S03,West,2024-01,294
+BRD,Sourdough bread,S03,West,2024-02,288
+BRD,Sourdough bread,S03,West,2024-03,273
+BRD,Sourdough bread,S03,West,2024-04,250
+BRD,Sourdough bread,S03,West,2024-05,216
+BRD,Sourdough bread,S03,West,2024-06,235
+BRD,Sourdough bread,S03,West,2024-07,249
+BRD,Sourdough bread,S03,West,2024-08,281
+BRD,Sourdough bread,S03,West,2024-09,292
+BRD,Sourdough bread,S03,West,2024-10,267
+BRD,Sourdough bread,S03,West,2024-11,289
+BRD,Sourdough bread,S03,West,2024-12,292
+BRD,Sourdough bread,S03,West,2025-01,323
+BRD,Sourdough bread,S03,West,2025-02,326
+BRD,Sourdough bread,S03,West,2025-03,285
+BRD,Sourdough bread,S03,West,2025-04,253
+BRD,Sourdough bread,S03,West,2025-05,253
+BRD,Sourdough bread,S03,West,2025-06,232
+BRD,Sourdough bread,S03,West,2025-07,267
+BRD,Sourdough bread,S03,West,2025-08,276
+BRD,Sourdough bread,S03,West,2025-09,316
+BRD,Sourdough bread,S03,West,2025-10,313
+BRD,Sourdough bread,S03,West,2025-11,333
+BRD,Sourdough bread,S03,West,2025-12,331
+BRD,Sourdough bread,S04,Airport,2022-01,302
+BRD,Sourdough bread,S04,Airport,2022-02,320
+BRD,Sourdough bread,S04,Airport,2022-03,318
+BRD,Sourdough bread,S04,Airport,2022-04,230
+BRD,Sourdough bread,S04,Airport,2022-05,233
+BRD,Sourdough bread,S04,Airport,2022-06,225
+BRD,Sourdough bread,S04,Airport,2022-07,250
+BRD,Sourdough bread,S04,Airport,2022-08,248
+BRD,Sourdough bread,S04,Airport,2022-09,287
+BRD,Sourdough bread,S04,Airport,2022-10,322
+BRD,Sourdough bread,S04,Airport,2022-11,295
+BRD,Sourdough bread,S04,Airport,2022-12,347
+BRD,Sourdough bread,S04,Airport,2023-01,330
+BRD,Sourdough bread,S04,Airport,2023-02,308
+BRD,Sourdough bread,S04,Airport,2023-03,323
+BRD,Sourdough bread,S04,Airport,2023-04,277
+BRD,Sourdough bread,S04,Airport,2023-05,246
+BRD,Sourdough bread,S04,Airport,2023-06,253
+BRD,Sourdough bread,S04,Airport,2023-07,275
+BRD,Sourdough bread,S04,Airport,2023-08,282
+BRD,Sourdough bread,S04,Airport,2023-09,315
+BRD,Sourdough bread,S04,Airport,2023-10,316
+BRD,Sourdough bread,S04,Airport,2023-11,318
+BRD,Sourdough bread,S04,Airport,2023-12,338
+BRD,Sourdough bread,S04,Airport,2024-01,333
+BRD,Sourdough bread,S04,Airport,2024-02,333
+BRD,Sourdough bread,S04,Airport,2024-03,338
+BRD,Sourdough bread,S04,Airport,2024-04,299
+BRD,Sourdough bread,S04,Airport,2024-05,274
+BRD,Sourdough bread,S04,Airport,2024-06,271
+BRD,Sourdough bread,S04,Airport,2024-07,295
+BRD,Sourdough bread,S04,Airport,2024-08,307
+BRD,Sourdough bread,S04,Airport,2024-09,362
+BRD,Sourdough bread,S04,Airport,2024-10,352
+BRD,Sourdough bread,S04,Airport,2024-11,328
+BRD,Sourdough bread,S04,Airport,2024-12,338
+BRD,Sourdough bread,S04,Airport,2025-01,364
+BRD,Sourdough bread,S04,Airport,2025-02,372
+BRD,Sourdough bread,S04,Airport,2025-03,352
+BRD,Sourdough bread,S04,Airport,2025-04,329
+BRD,Sourdough bread,S04,Airport,2025-05,285
+BRD,Sourdough bread,S04,Airport,2025-06,262
+BRD,Sourdough bread,S04,Airport,2025-07,312
+BRD,Sourdough bread,S04,Airport,2025-08,358
+BRD,Sourdough bread,S04,Airport,2025-09,341
+BRD,Sourdough bread,S04,Airport,2025-10,360
+BRD,Sourdough bread,S04,Airport,2025-11,399
+BRD,Sourdough bread,S04,Airport,2025-12,366
+BRD,Sourdough bread,S05,University,2022-01,319
+BRD,Sourdough bread,S05,University,2022-02,322
+BRD,Sourdough bread,S05,University,2022-03,293
+BRD,Sourdough bread,S05,University,2022-04,310
+BRD,Sourdough bread,S05,University,2022-05,272
+BRD,Sourdough bread,S05,University,2022-06,259
+BRD,Sourdough bread,S05,University,2022-07,280
+BRD,Sourdough bread,S05,University,2022-08,282
+BRD,Sourdough bread,S05,University,2022-09,315
+BRD,Sourdough bread,S05,University,2022-10,325
+BRD,Sourdough bread,S05,University,2022-11,307
+BRD,Sourdough bread,S05,University,2022-12,299
+BRD,Sourdough bread,S05,University,2023-01,329
+BRD,Sourdough bread,S05,University,2023-02,323
+BRD,Sourdough bread,S05,University,2023-03,298
+BRD,Sourdough bread,S05,University,2023-04,278
+BRD,Sourdough bread,S05,University,2023-05,232
+BRD,Sourdough bread,S05,University,2023-06,264
+BRD,Sourdough bread,S05,University,2023-07,271
+BRD,Sourdough bread,S05,University,2023-08,287
+BRD,Sourdough bread,S05,University,2023-09,313
+BRD,Sourdough bread,S05,University,2023-10,305
+BRD,Sourdough bread,S05,University,2023-11,329
+BRD,Sourdough bread,S05,University,2023-12,297
+BRD,Sourdough bread,S05,University,2024-01,329
+BRD,Sourdough bread,S05,University,2024-02,323
+BRD,Sourdough bread,S05,University,2024-03,312
+BRD,Sourdough bread,S05,University,2024-04,262
+BRD,Sourdough bread,S05,University,2024-05,242
+BRD,Sourdough bread,S05,University,2024-06,265
+BRD,Sourdough bread,S05,University,2024-07,297
+BRD,Sourdough bread,S05,University,2024-08,297
+BRD,Sourdough bread,S05,University,2024-09,314
+BRD,Sourdough bread,S05,University,2024-10,310
+BRD,Sourdough bread,S05,University,2024-11,324
+BRD,Sourdough bread,S05,University,2024-12,316
+BRD,Sourdough bread,S05,University,2025-01,307
+BRD,Sourdough bread,S05,University,2025-02,313
+BRD,Sourdough bread,S05,University,2025-03,304
+BRD,Sourdough bread,S05,University,2025-04,267
+BRD,Sourdough bread,S05,University,2025-05,259
+BRD,Sourdough bread,S05,University,2025-06,248
+BRD,Sourdough bread,S05,University,2025-07,264
+BRD,Sourdough bread,S05,University,2025-08,296
+BRD,Sourdough bread,S05,University,2025-09,305
+BRD,Sourdough bread,S05,University,2025-10,322
+BRD,Sourdough bread,S05,University,2025-11,306
+BRD,Sourdough bread,S05,University,2025-12,342
+CRS,Croissants,S01,Downtown,2022-01,258
+CRS,Croissants,S01,Downtown,2022-02,251
+CRS,Croissants,S01,Downtown,2022-03,235
+CRS,Croissants,S01,Downtown,2022-04,192
+CRS,Croissants,S01,Downtown,2022-05,164
+CRS,Croissants,S01,Downtown,2022-06,186
+CRS,Croissants,S01,Downtown,2022-07,183
+CRS,Croissants,S01,Downtown,2022-08,239
+CRS,Croissants,S01,Downtown,2022-09,237
+CRS,Croissants,S01,Downtown,2022-10,254
+CRS,Croissants,S01,Downtown,2022-11,258
+CRS,Croissants,S01,Downtown,2022-12,264
+CRS,Croissants,S01,Downtown,2023-01,270
+CRS,Croissants,S01,Downtown,2023-02,260
+CRS,Croissants,S01,Downtown,2023-03,248
+CRS,Croissants,S01,Downtown,2023-04,212
+CRS,Croissants,S01,Downtown,2023-05,189
+CRS,Croissants,S01,Downtown,2023-06,217
+CRS,Croissants,S01,Downtown,2023-07,186
+CRS,Croissants,S01,Downtown,2023-08,242
+CRS,Croissants,S01,Downtown,2023-09,252
+CRS,Croissants,S01,Downtown,2023-10,273
+CRS,Croissants,S01,Downtown,2023-11,254
+CRS,Croissants,S01,Downtown,2023-12,288
+CRS,Croissants,S01,Downtown,2024-01,300
+CRS,Croissants,S01,Downtown,2024-02,287
+CRS,Croissants,S01,Downtown,2024-03,246
+CRS,Croissants,S01,Downtown,2024-04,232
+CRS,Croissants,S01,Downtown,2024-05,203
+CRS,Croissants,S01,Downtown,2024-06,206
+CRS,Croissants,S01,Downtown,2024-07,225
+CRS,Croissants,S01,Downtown,2024-08,251
+CRS,Croissants,S01,Downtown,2024-09,274
+CRS,Croissants,S01,Downtown,2024-10,255
+CRS,Croissants,S01,Downtown,2024-11,281
+CRS,Croissants,S01,Downtown,2024-12,285
+CRS,Croissants,S01,Downtown,2025-01,296
+CRS,Croissants,S01,Downtown,2025-02,290
+CRS,Croissants,S01,Downtown,2025-03,283
+CRS,Croissants,S01,Downtown,2025-04,252
+CRS,Croissants,S01,Downtown,2025-05,190
+CRS,Croissants,S01,Downtown,2025-06,222
+CRS,Croissants,S01,Downtown,2025-07,233
+CRS,Croissants,S01,Downtown,2025-08,248
+CRS,Croissants,S01,Downtown,2025-09,279
+CRS,Croissants,S01,Downtown,2025-10,300
+CRS,Croissants,S01,Downtown,2025-11,290
+CRS,Croissants,S01,Downtown,2025-12,320
+CRS,Croissants,S02,North,2022-01,283
+CRS,Croissants,S02,North,2022-02,290
+CRS,Croissants,S02,North,2022-03,276
+CRS,Croissants,S02,North,2022-04,219
+CRS,Croissants,S02,North,2022-05,208
+CRS,Croissants,S02,North,2022-06,215
+CRS,Croissants,S02,North,2022-07,230
+CRS,Croissants,S02,North,2022-08,243
+CRS,Croissants,S02,North,2022-09,293
+CRS,Croissants,S02,North,2022-10,287
+CRS,Croissants,S02,North,2022-11,307
+CRS,Croissants,S02,North,2022-12,308
+CRS,Croissants,S02,North,2023-01,318
+CRS,Croissants,S02,North,2023-02,320
+CRS,Croissants,S02,North,2023-03,286
+CRS,Croissants,S02,North,2023-04,262
+CRS,Croissants,S02,North,2023-05,210
+CRS,Croissants,S02,North,2023-06,232
+CRS,Croissants,S02,North,2023-07,227
+CRS,Croissants,S02,North,2023-08,275
+CRS,Croissants,S02,North,2023-09,318
+CRS,Croissants,S02,North,2023-10,278
+CRS,Croissants,S02,North,2023-11,327
+CRS,Croissants,S02,North,2023-12,321
+CRS,Croissants,S02,North,2024-01,324
+CRS,Croissants,S02,North,2024-02,334
+CRS,Croissants,S02,North,2024-03,334
+CRS,Croissants,S02,North,2024-04,268
+CRS,Croissants,S02,North,2024-05,246
+CRS,Croissants,S02,North,2024-06,234
+CRS,Croissants,S02,North,2024-07,259
+CRS,Croissants,S02,North,2024-08,301
+CRS,Croissants,S02,North,2024-09,330
+CRS,Croissants,S02,North,2024-10,324
+CRS,Croissants,S02,North,2024-11,337
+CRS,Croissants,S02,North,2024-12,337
+CRS,Croissants,S02,North,2025-01,348
+CRS,Croissants,S02,North,2025-02,335
+CRS,Croissants,S02,North,2025-03,340
+CRS,Croissants,S02,North,2025-04,292
+CRS,Croissants,S02,North,2025-05,268
+CRS,Croissants,S02,North,2025-06,256
+CRS,Croissants,S02,North,2025-07,278
+CRS,Croissants,S02,North,2025-08,321
+CRS,Croissants,S02,North,2025-09,352
+CRS,Croissants,S02,North,2025-10,360
+CRS,Croissants,S02,North,2025-11,369
+CRS,Croissants,S02,North,2025-12,356
+CRS,Croissants,S03,West,2022-01,319
+CRS,Croissants,S03,West,2022-02,319
+CRS,Croissants,S03,West,2022-03,309
+CRS,Croissants,S03,West,2022-04,253
+CRS,Croissants,S03,West,2022-05,248
+CRS,Croissants,S03,West,2022-06,223
+CRS,Croissants,S03,West,2022-07,264
+CRS,Croissants,S03,West,2022-08,291
+CRS,Croissants,S03,West,2022-09,313
+CRS,Croissants,S03,West,2022-10,327
+CRS,Croissants,S03,West,2022-11,329
+CRS,Croissants,S03,West,2022-12,340
+CRS,Croissants,S03,West,2023-01,360
+CRS,Croissants,S03,West,2023-02,345
+CRS,Croissants,S03,West,2023-03,322
+CRS,Croissants,S03,West,2023-04,278
+CRS,Croissants,S03,West,2023-05,254
+CRS,Croissants,S03,West,2023-06,257
+CRS,Croissants,S03,West,2023-07,251
+CRS,Croissants,S03,West,2023-08,319
+CRS,Croissants,S03,West,2023-09,363
+CRS,Croissants,S03,West,2023-10,339
+CRS,Croissants,S03,West,2023-11,375
+CRS,Croissants,S03,West,2023-12,374
+CRS,Croissants,S03,West,2024-01,384
+CRS,Croissants,S03,West,2024-02,373
+CRS,Croissants,S03,West,2024-03,373
+CRS,Croissants,S03,West,2024-04,332
+CRS,Croissants,S03,West,2024-05,277
+CRS,Croissants,S03,West,2024-06,276
+CRS,Croissants,S03,West,2024-07,316
+CRS,Croissants,S03,West,2024-08,340
+CRS,Croissants,S03,West,2024-09,389
+CRS,Croissants,S03,West,2024-10,381
+CRS,Croissants,S03,West,2024-11,400
+CRS,Croissants,S03,West,2024-12,400
+CRS,Croissants,S03,West,2025-01,427
+CRS,Croissants,S03,West,2025-02,415
+CRS,Croissants,S03,West,2025-03,409
+CRS,Croissants,S03,West,2025-04,341
+CRS,Croissants,S03,West,2025-05,324
+CRS,Croissants,S03,West,2025-06,312
+CRS,Croissants,S03,West,2025-07,328
+CRS,Croissants,S03,West,2025-08,371
+CRS,Croissants,S03,West,2025-09,392
+CRS,Croissants,S03,West,2025-10,398
+CRS,Croissants,S03,West,2025-11,416
+CRS,Croissants,S03,West,2025-12,432
+CRS,Croissants,S04,Airport,2022-01,336
+CRS,Croissants,S04,Airport,2022-02,343
+CRS,Croissants,S04,Airport,2022-03,303
+CRS,Croissants,S04,Airport,2022-04,277
+CRS,Croissants,S04,Airport,2022-05,256
+CRS,Croissants,S04,Airport,2022-06,231
+CRS,Croissants,S04,Airport,2022-07,281
+CRS,Croissants,S04,Airport,2022-08,286
+CRS,Croissants,S04,Airport,2022-09,313
+CRS,Croissants,S04,Airport,2022-10,330
+CRS,Croissants,S04,Airport,2022-11,338
+CRS,Croissants,S04,Airport,2022-12,346
+CRS,Croissants,S04,Airport,2023-01,363
+CRS,Croissants,S04,Airport,2023-02,343
+CRS,Croissants,S04,Airport,2023-03,322
+CRS,Croissants,S04,Airport,2023-04,280
+CRS,Croissants,S04,Airport,2023-05,263
+CRS,Croissants,S04,Airport,2023-06,248
+CRS,Croissants,S04,Airport,2023-07,262
+CRS,Croissants,S04,Airport,2023-08,294
+CRS,Croissants,S04,Airport,2023-09,325
+CRS,Croissants,S04,Airport,2023-10,321
+CRS,Croissants,S04,Airport,2023-11,332
+CRS,Croissants,S04,Airport,2023-12,347
+CRS,Croissants,S04,Airport,2024-01,358
+CRS,Croissants,S04,Airport,2024-02,361
+CRS,Croissants,S04,Airport,2024-03,323
+CRS,Croissants,S04,Airport,2024-04,263
+CRS,Croissants,S04,Airport,2024-05,258
+CRS,Croissants,S04,Airport,2024-06,223
+CRS,Croissants,S04,Airport,2024-07,274
+CRS,Croissants,S04,Airport,2024-08,308
+CRS,Croissants,S04,Airport,2024-09,305
+CRS,Croissants,S04,Airport,2024-10,360
+CRS,Croissants,S04,Airport,2024-11,357
+CRS,Croissants,S04,Airport,2024-12,343
+CRS,Croissants,S04,Airport,2025-01,362
+CRS,Croissants,S04,Airport,2025-02,352
+CRS,Croissants,S04,Airport,2025-03,337
+CRS,Croissants,S04,Airport,2025-04,284
+CRS,Croissants,S04,Airport,2025-05,231
+CRS,Croissants,S04,Airport,2025-06,250
+CRS,Croissants,S04,Airport,2025-07,266
+CRS,Croissants,S04,Airport,2025-08,307
+CRS,Croissants,S04,Airport,2025-09,323
+CRS,Croissants,S04,Airport,2025-10,344
+CRS,Croissants,S04,Airport,2025-11,341
+CRS,Croissants,S04,Airport,2025-12,353
+CRS,Croissants,S05,University,2022-01,328
+CRS,Croissants,S05,University,2022-02,346
+CRS,Croissants,S05,University,2022-03,337
+CRS,Croissants,S05,University,2022-04,350
+CRS,Croissants,S05,University,2022-05,349
+CRS,Croissants,S05,University,2022-06,357
+CRS,Croissants,S05,University,2022-07,350
+CRS,Croissants,S05,University,2022-08,381
+CRS,Croissants,S05,University,2022-09,383
+CRS,Croissants,S05,University,2022-10,385
+CRS,Croissants,S05,University,2022-11,372
+CRS,Croissants,S05,University,2022-12,402
+CRS,Croissants,S05,University,2023-01,395
+CRS,Croissants,S05,University,2023-02,390
+CRS,Croissants,S05,University,2023-03,394
+CRS,Croissants,S05,University,2023-04,384
+CRS,Croissants,S05,University,2023-05,370
+CRS,Croissants,S05,University,2023-06,403
+CRS,Croissants,S05,University,2023-07,418
+CRS,Croissants,S05,University,2023-08,393
+CRS,Croissants,S05,University,2023-09,437
+CRS,Croissants,S05,University,2023-10,409
+CRS,Croissants,S05,University,2023-11,418
+CRS,Croissants,S05,University,2023-12,414
+CRS,Croissants,S05,University,2024-01,419
+CRS,Croissants,S05,University,2024-02,409
+CRS,Croissants,S05,University,2024-03,445
+CRS,Croissants,S05,University,2024-04,448
+CRS,Croissants,S05,University,2024-05,420
+CRS,Croissants,S05,University,2024-06,463
+CRS,Croissants,S05,University,2024-07,458
+CRS,Croissants,S05,University,2024-08,471
+CRS,Croissants,S05,University,2024-09,465
+CRS,Croissants,S05,University,2024-10,452
+CRS,Croissants,S05,University,2024-11,475
+CRS,Croissants,S05,University,2024-12,472
+CRS,Croissants,S05,University,2025-01,475
+CRS,Croissants,S05,University,2025-02,475
+CRS,Croissants,S05,University,2025-03,464
+CRS,Croissants,S05,University,2025-04,486
+CRS,Croissants,S05,University,2025-05,491
+CRS,Croissants,S05,University,2025-06,512
+CRS,Croissants,S05,University,2025-07,490
+CRS,Croissants,S05,University,2025-08,488
+CRS,Croissants,S05,University,2025-09,474
+CRS,Croissants,S05,University,2025-10,537
+CRS,Croissants,S05,University,2025-11,512
+CRS,Croissants,S05,University,2025-12,534
+CKI,Cookies,S01,Downtown,2022-01,300
+CKI,Cookies,S01,Downtown,2022-02,330
+CKI,Cookies,S01,Downtown,2022-03,286
+CKI,Cookies,S01,Downtown,2022-04,233
+CKI,Cookies,S01,Downtown,2022-05,212
+CKI,Cookies,S01,Downtown,2022-06,231
+CKI,Cookies,S01,Downtown,2022-07,244
+CKI,Cookies,S01,Downtown,2022-08,256
+CKI,Cookies,S01,Downtown,2022-09,288
+CKI,Cookies,S01,Downtown,2022-10,296
+CKI,Cookies,S01,Downtown,2022-11,296
+CKI,Cookies,S01,Downtown,2022-12,322
+CKI,Cookies,S01,Downtown,2023-01,322
+CKI,Cookies,S01,Downtown,2023-02,332
+CKI,Cookies,S01,Downtown,2023-03,305
+CKI,Cookies,S01,Downtown,2023-04,249
+CKI,Cookies,S01,Downtown,2023-05,236
+CKI,Cookies,S01,Downtown,2023-06,258
+CKI,Cookies,S01,Downtown,2023-07,259
+CKI,Cookies,S01,Downtown,2023-08,298
+CKI,Cookies,S01,Downtown,2023-09,317
+CKI,Cookies,S01,Downtown,2023-10,340
+CKI,Cookies,S01,Downtown,2023-11,353
+CKI,Cookies,S01,Downtown,2023-12,346
+CKI,Cookies,S01,Downtown,2024-01,368
+CKI,Cookies,S01,Downtown,2024-02,380
+CKI,Cookies,S01,Downtown,2024-03,339
+CKI,Cookies,S01,Downtown,2024-04,296
+CKI,Cookies,S01,Downtown,2024-05,243
+CKI,Cookies,S01,Downtown,2024-06,239
+CKI,Cookies,S01,Downtown,2024-07,297
+CKI,Cookies,S01,Downtown,2024-08,327
+CKI,Cookies,S01,Downtown,2024-09,352
+CKI,Cookies,S01,Downtown,2024-10,375
+CKI,Cookies,S01,Downtown,2024-11,382
+CKI,Cookies,S01,Downtown,2024-12,393
+CKI,Cookies,S01,Downtown,2025-01,404
+CKI,Cookies,S01,Downtown,2025-02,398
+CKI,Cookies,S01,Downtown,2025-03,370
+CKI,Cookies,S01,Downtown,2025-04,340
+CKI,Cookies,S01,Downtown,2025-05,266
+CKI,Cookies,S01,Downtown,2025-06,261
+CKI,Cookies,S01,Downtown,2025-07,268
+CKI,Cookies,S01,Downtown,2025-08,345
+CKI,Cookies,S01,Downtown,2025-09,358
+CKI,Cookies,S01,Downtown,2025-10,391
+CKI,Cookies,S01,Downtown,2025-11,406
+CKI,Cookies,S01,Downtown,2025-12,411
+CKI,Cookies,S02,North,2022-01,338
+CKI,Cookies,S02,North,2022-02,352
+CKI,Cookies,S02,North,2022-03,321
+CKI,Cookies,S02,North,2022-04,300
+CKI,Cookies,S02,North,2022-05,220
+CKI,Cookies,S02,North,2022-06,235
+CKI,Cookies,S02,North,2022-07,255
+CKI,Cookies,S02,North,2022-08,304
+CKI,Cookies,S02,North,2022-09,356
+CKI,Cookies,S02,North,2022-10,338
+CKI,Cookies,S02,North,2022-11,358
+CKI,Cookies,S02,North,2022-12,345
+CKI,Cookies,S02,North,2023-01,408
+CKI,Cookies,S02,North,2023-02,395
+CKI,Cookies,S02,North,2023-03,385
+CKI,Cookies,S02,North,2023-04,285
+CKI,Cookies,S02,North,2023-05,248
+CKI,Cookies,S02,North,2023-06,264
+CKI,Cookies,S02,North,2023-07,299
+CKI,Cookies,S02,North,2023-08,344
+CKI,Cookies,S02,North,2023-09,377
+CKI,Cookies,S02,North,2023-10,384
+CKI,Cookies,S02,North,2023-11,410
+CKI,Cookies,S02,North,2023-12,403
+CKI,Cookies,S02,North,2024-01,416
+CKI,Cookies,S02,North,2024-02,407
+CKI,Cookies,S02,North,2024-03,373
+CKI,Cookies,S02,North,2024-04,335
+CKI,Cookies,S02,North,2024-05,306
+CKI,Cookies,S02,North,2024-06,287
+CKI,Cookies,S02,North,2024-07,324
+CKI,Cookies,S02,North,2024-08,359
+CKI,Cookies,S02,North,2024-09,429
+CKI,Cookies,S02,North,2024-10,431
+CKI,Cookies,S02,North,2024-11,447
+CKI,Cookies,S02,North,2024-12,438
+CKI,Cookies,S02,North,2025-01,488
+CKI,Cookies,S02,North,2025-02,466
+CKI,Cookies,S02,North,2025-03,441
+CKI,Cookies,S02,North,2025-04,359
+CKI,Cookies,S02,North,2025-05,328
+CKI,Cookies,S02,North,2025-06,323
+CKI,Cookies,S02,North,2025-07,349
+CKI,Cookies,S02,North,2025-08,392
+CKI,Cookies,S02,North,2025-09,461
+CKI,Cookies,S02,North,2025-10,493
+CKI,Cookies,S02,North,2025-11,471
+CKI,Cookies,S02,North,2025-12,470
+CKI,Cookies,S03,West,2022-01,349
+CKI,Cookies,S03,West,2022-02,373
+CKI,Cookies,S03,West,2022-03,346
+CKI,Cookies,S03,West,2022-04,310
+CKI,Cookies,S03,West,2022-05,256
+CKI,Cookies,S03,West,2022-06,235
+CKI,Cookies,S03,West,2022-07,270
+CKI,Cookies,S03,West,2022-08,301
+CKI,Cookies,S03,West,2022-09,362
+CKI,Cookies,S03,West,2022-10,376
+CKI,Cookies,S03,West,2022-11,361
+CKI,Cookies,S03,West,2022-12,373
+CKI,Cookies,S03,West,2023-01,367
+CKI,Cookies,S03,West,2023-02,391
+CKI,Cookies,S03,West,2023-03,341
+CKI,Cookies,S03,West,2023-04,307
+CKI,Cookies,S03,West,2023-05,235
+CKI,Cookies,S03,West,2023-06,237
+CKI,Cookies,S03,West,2023-07,299
+CKI,Cookies,S03,West,2023-08,311
+CKI,Cookies,S03,West,2023-09,339
+CKI,Cookies,S03,West,2023-10,344
+CKI,Cookies,S03,West,2023-11,379
+CKI,Cookies,S03,West,2023-12,375
+CKI,Cookies,S03,West,2024-01,364
+CKI,Cookies,S03,West,2024-02,368
+CKI,Cookies,S03,West,2024-03,326
+CKI,Cookies,S03,West,2024-04,276
+CKI,Cookies,S03,West,2024-05,218
+CKI,Cookies,S03,West,2024-06,247
+CKI,Cookies,S03,West,2024-07,255
+CKI,Cookies,S03,West,2024-08,327
+CKI,Cookies,S03,West,2024-09,340
+CKI,Cookies,S03,West,2024-10,391
+CKI,Cookies,S03,West,2024-11,369
+CKI,Cookies,S03,West,2024-12,370
+CKI,Cookies,S03,West,2025-01,362
+CKI,Cookies,S03,West,2025-02,366
+CKI,Cookies,S03,West,2025-03,331
+CKI,Cookies,S03,West,2025-04,287
+CKI,Cookies,S03,West,2025-05,282
+CKI,Cookies,S03,West,2025-06,248
+CKI,Cookies,S03,West,2025-07,258
+CKI,Cookies,S03,West,2025-08,284
+CKI,Cookies,S03,West,2025-09,329
+CKI,Cookies,S03,West,2025-10,340
+CKI,Cookies,S03,West,2025-11,366
+CKI,Cookies,S03,West,2025-12,351
+CKI,Cookies,S04,Airport,2022-01,353
+CKI,Cookies,S04,Airport,2022-02,358
+CKI,Cookies,S04,Airport,2022-03,361
+CKI,Cookies,S04,Airport,2022-04,380
+CKI,Cookies,S04,Airport,2022-05,357
+CKI,Cookies,S04,Airport,2022-06,385
+CKI,Cookies,S04,Airport,2022-07,416
+CKI,Cookies,S04,Airport,2022-08,386
+CKI,Cookies,S04,Airport,2022-09,397
+CKI,Cookies,S04,Airport,2022-10,399
+CKI,Cookies,S04,Airport,2022-11,398
+CKI,Cookies,S04,Airport,2022-12,399
+CKI,Cookies,S04,Airport,2023-01,432
+CKI,Cookies,S04,Airport,2023-02,417
+CKI,Cookies,S04,Airport,2023-03,421
+CKI,Cookies,S04,Airport,2023-04,424
+CKI,Cookies,S04,Airport,2023-05,415
+CKI,Cookies,S04,Airport,2023-06,427
+CKI,Cookies,S04,Airport,2023-07,451
+CKI,Cookies,S04,Airport,2023-08,433
+CKI,Cookies,S04,Airport,2023-09,430
+CKI,Cookies,S04,Airport,2023-10,418
+CKI,Cookies,S04,Airport,2023-11,427
+CKI,Cookies,S04,Airport,2023-12,456
+CKI,Cookies,S04,Airport,2024-01,449
+CKI,Cookies,S04,Airport,2024-02,456
+CKI,Cookies,S04,Airport,2024-03,477
+CKI,Cookies,S04,Airport,2024-04,452
+CKI,Cookies,S04,Airport,2024-05,499
+CKI,Cookies,S04,Airport,2024-06,488
+CKI,Cookies,S04,Airport,2024-07,469
+CKI,Cookies,S04,Airport,2024-08,489
+CKI,Cookies,S04,Airport,2024-09,492
+CKI,Cookies,S04,Airport,2024-10,487
+CKI,Cookies,S04,Airport,2024-11,525
+CKI,Cookies,S04,Airport,2024-12,518
+CKI,Cookies,S04,Airport,2025-01,479
+CKI,Cookies,S04,Airport,2025-02,533
+CKI,Cookies,S04,Airport,2025-03,505
+CKI,Cookies,S04,Airport,2025-04,525
+CKI,Cookies,S04,Airport,2025-05,526
+CKI,Cookies,S04,Airport,2025-06,509
+CKI,Cookies,S04,Airport,2025-07,505
+CKI,Cookies,S04,Airport,2025-08,556
+CKI,Cookies,S04,Airport,2025-09,558
+CKI,Cookies,S04,Airport,2025-10,551
+CKI,Cookies,S04,Airport,2025-11,556
+CKI,Cookies,S04,Airport,2025-12,551
+CKI,Cookies,S05,University,2022-01,486
+CKI,Cookies,S05,University,2022-02,453
+CKI,Cookies,S05,University,2022-03,424
+CKI,Cookies,S05,University,2022-04,408
+CKI,Cookies,S05,University,2022-05,327
+CKI,Cookies,S05,University,2022-06,280
+CKI,Cookies,S05,University,2022-07,355
+CKI,Cookies,S05,University,2022-08,382
+CKI,Cookies,S05,University,2022-09,452
+CKI,Cookies,S05,University,2022-10,479
+CKI,Cookies,S05,University,2022-11,476
+CKI,Cookies,S05,University,2022-12,512
+CKI,Cookies,S05,University,2023-01,550
+CKI,Cookies,S05,University,2023-02,501
+CKI,Cookies,S05,University,2023-03,467
+CKI,Cookies,S05,University,2023-04,427
+CKI,Cookies,S05,University,2023-05,352
+CKI,Cookies,S05,University,2023-06,331
+CKI,Cookies,S05,University,2023-07,409
+CKI,Cookies,S05,University,2023-08,466
+CKI,Cookies,S05,University,2023-09,503
+CKI,Cookies,S05,University,2023-10,558
+CKI,Cookies,S05,University,2023-11,553
+CKI,Cookies,S05,University,2023-12,557
+CKI,Cookies,S05,University,2024-01,590
+CKI,Cookies,S05,University,2024-02,609
+CKI,Cookies,S05,University,2024-03,539
+CKI,Cookies,S05,University,2024-04,470
+CKI,Cookies,S05,University,2024-05,411
+CKI,Cookies,S05,University,2024-06,376
+CKI,Cookies,S05,University,2024-07,455
+CKI,Cookies,S05,University,2024-08,507
+CKI,Cookies,S05,University,2024-09,602
+CKI,Cookies,S05,University,2024-10,597
+CKI,Cookies,S05,University,2024-11,609
+CKI,Cookies,S05,University,2024-12,632
+CKI,Cookies,S05,University,2025-01,664
+CKI,Cookies,S05,University,2025-02,686
+CKI,Cookies,S05,University,2025-03,633
+CKI,Cookies,S05,University,2025-04,495
+CKI,Cookies,S05,University,2025-05,440
+CKI,Cookies,S05,University,2025-06,445
+CKI,Cookies,S05,University,2025-07,491
+CKI,Cookies,S05,University,2025-08,558
+CKI,Cookies,S05,University,2025-09,635
+CKI,Cookies,S05,University,2025-10,660
+CKI,Cookies,S05,University,2025-11,662
+CKI,Cookies,S05,University,2025-12,675
+MUF,Muffins,S01,Downtown,2022-01,353
+MUF,Muffins,S01,Downtown,2022-02,397
+MUF,Muffins,S01,Downtown,2022-03,320
+MUF,Muffins,S01,Downtown,2022-04,276
+MUF,Muffins,S01,Downtown,2022-05,259
+MUF,Muffins,S01,Downtown,2022-06,238
+MUF,Muffins,S01,Downtown,2022-07,278
+MUF,Muffins,S01,Downtown,2022-08,331
+MUF,Muffins,S01,Downtown,2022-09,372
+MUF,Muffins,S01,Downtown,2022-10,373
+MUF,Muffins,S01,Downtown,2022-11,380
+MUF,Muffins,S01,Downtown,2022-12,374
+MUF,Muffins,S01,Downtown,2023-01,401
+MUF,Muffins,S01,Downtown,2023-02,405
+MUF,Muffins,S01,Downtown,2023-03,384
+MUF,Muffins,S01,Downtown,2023-04,335
+MUF,Muffins,S01,Downtown,2023-05,284
+MUF,Muffins,S01,Downtown,2023-06,273
+MUF,Muffins,S01,Downtown,2023-07,329
+MUF,Muffins,S01,Downtown,2023-08,355
+MUF,Muffins,S01,Downtown,2023-09,400
+MUF,Muffins,S01,Downtown,2023-10,366
+MUF,Muffins,S01,Downtown,2023-11,439
+MUF,Muffins,S01,Downtown,2023-12,460
+MUF,Muffins,S01,Downtown,2024-01,444
+MUF,Muffins,S01,Downtown,2024-02,465
+MUF,Muffins,S01,Downtown,2024-03,440
+MUF,Muffins,S01,Downtown,2024-04,352
+MUF,Muffins,S01,Downtown,2024-05,322
+MUF,Muffins,S01,Downtown,2024-06,297
+MUF,Muffins,S01,Downtown,2024-07,347
+MUF,Muffins,S01,Downtown,2024-08,380
+MUF,Muffins,S01,Downtown,2024-09,418
+MUF,Muffins,S01,Downtown,2024-10,481
+MUF,Muffins,S01,Downtown,2024-11,452
+MUF,Muffins,S01,Downtown,2024-12,500
+MUF,Muffins,S01,Downtown,2025-01,516
+MUF,Muffins,S01,Downtown,2025-02,487
+MUF,Muffins,S01,Downtown,2025-03,483
+MUF,Muffins,S01,Downtown,2025-04,399
+MUF,Muffins,S01,Downtown,2025-05,332
+MUF,Muffins,S01,Downtown,2025-06,337
+MUF,Muffins,S01,Downtown,2025-07,401
+MUF,Muffins,S01,Downtown,2025-08,435
+MUF,Muffins,S01,Downtown,2025-09,486
+MUF,Muffins,S01,Downtown,2025-10,479
+MUF,Muffins,S01,Downtown,2025-11,511
+MUF,Muffins,S01,Downtown,2025-12,516
+MUF,Muffins,S02,North,2022-01,349
+MUF,Muffins,S02,North,2022-02,353
+MUF,Muffins,S02,North,2022-03,349
+MUF,Muffins,S02,North,2022-04,297
+MUF,Muffins,S02,North,2022-05,251
+MUF,Muffins,S02,North,2022-06,228
+MUF,Muffins,S02,North,2022-07,288
+MUF,Muffins,S02,North,2022-08,340
+MUF,Muffins,S02,North,2022-09,362
+MUF,Muffins,S02,North,2022-10,381
+MUF,Muffins,S02,North,2022-11,372
+MUF,Muffins,S02,North,2022-12,373
+MUF,Muffins,S02,North,2023-01,365
+MUF,Muffins,S02,North,2023-02,361
+MUF,Muffins,S02,North,2023-03,355
+MUF,Muffins,S02,North,2023-04,318
+MUF,Muffins,S02,North,2023-05,258
+MUF,Muffins,S02,North,2023-06,239
+MUF,Muffins,S02,North,2023-07,271
+MUF,Muffins,S02,North,2023-08,322
+MUF,Muffins,S02,North,2023-09,372
+MUF,Muffins,S02,North,2023-10,365
+MUF,Muffins,S02,North,2023-11,357
+MUF,Muffins,S02,North,2023-12,377
+MUF,Muffins,S02,North,2024-01,400
+MUF,Muffins,S02,North,2024-02,385
+MUF,Muffins,S02,North,2024-03,334
+MUF,Muffins,S02,North,2024-04,319
+MUF,Muffins,S02,North,2024-05,260
+MUF,Muffins,S02,North,2024-06,243
+MUF,Muffins,S02,North,2024-07,298
+MUF,Muffins,S02,North,2024-08,320
+MUF,Muffins,S02,North,2024-09,362
+MUF,Muffins,S02,North,2024-10,358
+MUF,Muffins,S02,North,2024-11,387
+MUF,Muffins,S02,North,2024-12,355
+MUF,Muffins,S02,North,2025-01,416
+MUF,Muffins,S02,North,2025-02,399
+MUF,Muffins,S02,North,2025-03,370
+MUF,Muffins,S02,North,2025-04,302
+MUF,Muffins,S02,North,2025-05,276
+MUF,Muffins,S02,North,2025-06,238
+MUF,Muffins,S02,North,2025-07,267
+MUF,Muffins,S02,North,2025-08,336
+MUF,Muffins,S02,North,2025-09,358
+MUF,Muffins,S02,North,2025-10,343
+MUF,Muffins,S02,North,2025-11,376
+MUF,Muffins,S02,North,2025-12,373
+MUF,Muffins,S03,West,2022-01,357
+MUF,Muffins,S03,West,2022-02,390
+MUF,Muffins,S03,West,2022-03,397
+MUF,Muffins,S03,West,2022-04,387
+MUF,Muffins,S03,West,2022-05,390
+MUF,Muffins,S03,West,2022-06,388
+MUF,Muffins,S03,West,2022-07,370
+MUF,Muffins,S03,West,2022-08,382
+MUF,Muffins,S03,West,2022-09,425
+MUF,Muffins,S03,West,2022-10,404
+MUF,Muffins,S03,West,2022-11,425
+MUF,Muffins,S03,West,2022-12,428
+MUF,Muffins,S03,West,2023-01,440
+MUF,Muffins,S03,West,2023-02,444
+MUF,Muffins,S03,West,2023-03,424
+MUF,Muffins,S03,West,2023-04,433
+MUF,Muffins,S03,West,2023-05,456
+MUF,Muffins,S03,West,2023-06,444
+MUF,Muffins,S03,West,2023-07,449
+MUF,Muffins,S03,West,2023-08,502
+MUF,Muffins,S03,West,2023-09,476
+MUF,Muffins,S03,West,2023-10,479
+MUF,Muffins,S03,West,2023-11,492
+MUF,Muffins,S03,West,2023-12,477
+MUF,Muffins,S03,West,2024-01,471
+MUF,Muffins,S03,West,2024-02,502
+MUF,Muffins,S03,West,2024-03,470
+MUF,Muffins,S03,West,2024-04,532
+MUF,Muffins,S03,West,2024-05,497
+MUF,Muffins,S03,West,2024-06,521
+MUF,Muffins,S03,West,2024-07,508
+MUF,Muffins,S03,West,2024-08,535
+MUF,Muffins,S03,West,2024-09,494
+MUF,Muffins,S03,West,2024-10,518
+MUF,Muffins,S03,West,2024-11,524
+MUF,Muffins,S03,West,2024-12,541
+MUF,Muffins,S03,West,2025-01,514
+MUF,Muffins,S03,West,2025-02,518
+MUF,Muffins,S03,West,2025-03,537
+MUF,Muffins,S03,West,2025-04,582
+MUF,Muffins,S03,West,2025-05,546
+MUF,Muffins,S03,West,2025-06,578
+MUF,Muffins,S03,West,2025-07,564
+MUF,Muffins,S03,West,2025-08,552
+MUF,Muffins,S03,West,2025-09,615
+MUF,Muffins,S03,West,2025-10,566
+MUF,Muffins,S03,West,2025-11,572
+MUF,Muffins,S03,West,2025-12,551
+MUF,Muffins,S04,Airport,2022-01,483
+MUF,Muffins,S04,Airport,2022-02,450
+MUF,Muffins,S04,Airport,2022-03,416
+MUF,Muffins,S04,Airport,2022-04,388
+MUF,Muffins,S04,Airport,2022-05,344
+MUF,Muffins,S04,Airport,2022-06,307
+MUF,Muffins,S04,Airport,2022-07,384
+MUF,Muffins,S04,Airport,2022-08,414
+MUF,Muffins,S04,Airport,2022-09,480
+MUF,Muffins,S04,Airport,2022-10,485
+MUF,Muffins,S04,Airport,2022-11,500
+MUF,Muffins,S04,Airport,2022-12,462
+MUF,Muffins,S04,Airport,2023-01,502
+MUF,Muffins,S04,Airport,2023-02,541
+MUF,Muffins,S04,Airport,2023-03,492
+MUF,Muffins,S04,Airport,2023-04,452
+MUF,Muffins,S04,Airport,2023-05,379
+MUF,Muffins,S04,Airport,2023-06,377
+MUF,Muffins,S04,Airport,2023-07,427
+MUF,Muffins,S04,Airport,2023-08,472
+MUF,Muffins,S04,Airport,2023-09,546
+MUF,Muffins,S04,Airport,2023-10,553
+MUF,Muffins,S04,Airport,2023-11,572
+MUF,Muffins,S04,Airport,2023-12,572
+MUF,Muffins,S04,Airport,2024-01,604
+MUF,Muffins,S04,Airport,2024-02,607
+MUF,Muffins,S04,Airport,2024-03,567
+MUF,Muffins,S04,Airport,2024-04,519
+MUF,Muffins,S04,Airport,2024-05,426
+MUF,Muffins,S04,Airport,2024-06,418
+MUF,Muffins,S04,Airport,2024-07,498
+MUF,Muffins,S04,Airport,2024-08,539
+MUF,Muffins,S04,Airport,2024-09,603
+MUF,Muffins,S04,Airport,2024-10,611
+MUF,Muffins,S04,Airport,2024-11,643
+MUF,Muffins,S04,Airport,2024-12,672
+MUF,Muffins,S04,Airport,2025-01,667
+MUF,Muffins,S04,Airport,2025-02,677
+MUF,Muffins,S04,Airport,2025-03,640
+MUF,Muffins,S04,Airport,2025-04,579
+MUF,Muffins,S04,Airport,2025-05,474
+MUF,Muffins,S04,Airport,2025-06,466
+MUF,Muffins,S04,Airport,2025-07,524
+MUF,Muffins,S04,Airport,2025-08,646
+MUF,Muffins,S04,Airport,2025-09,668
+MUF,Muffins,S04,Airport,2025-10,717
+MUF,Muffins,S04,Airport,2025-11,727
+MUF,Muffins,S04,Airport,2025-12,748
+MUF,Muffins,S05,University,2022-01,490
+MUF,Muffins,S05,University,2022-02,526
+MUF,Muffins,S05,University,2022-03,471
+MUF,Muffins,S05,University,2022-04,399
+MUF,Muffins,S05,University,2022-05,354
+MUF,Muffins,S05,University,2022-06,300
+MUF,Muffins,S05,University,2022-07,374
+MUF,Muffins,S05,University,2022-08,435
+MUF,Muffins,S05,University,2022-09,497
+MUF,Muffins,S05,University,2022-10,534
+MUF,Muffins,S05,University,2022-11,529
+MUF,Muffins,S05,University,2022-12,541
+MUF,Muffins,S05,University,2023-01,536
+MUF,Muffins,S05,University,2023-02,597
+MUF,Muffins,S05,University,2023-03,546
+MUF,Muffins,S05,University,2023-04,467
+MUF,Muffins,S05,University,2023-05,442
+MUF,Muffins,S05,University,2023-06,377
+MUF,Muffins,S05,University,2023-07,450
+MUF,Muffins,S05,University,2023-08,515
+MUF,Muffins,S05,University,2023-09,603
+MUF,Muffins,S05,University,2023-10,592
+MUF,Muffins,S05,University,2023-11,619
+MUF,Muffins,S05,University,2023-12,614
+MUF,Muffins,S05,University,2024-01,670
+MUF,Muffins,S05,University,2024-02,651
+MUF,Muffins,S05,University,2024-03,606
+MUF,Muffins,S05,University,2024-04,488
+MUF,Muffins,S05,University,2024-05,464
+MUF,Muffins,S05,University,2024-06,471
+MUF,Muffins,S05,University,2024-07,524
+MUF,Muffins,S05,University,2024-08,597
+MUF,Muffins,S05,University,2024-09,665
+MUF,Muffins,S05,University,2024-10,686
+MUF,Muffins,S05,University,2024-11,705
+MUF,Muffins,S05,University,2024-12,731
+MUF,Muffins,S05,University,2025-01,735
+MUF,Muffins,S05,University,2025-02,733
+MUF,Muffins,S05,University,2025-03,684
+MUF,Muffins,S05,University,2025-04,570
+MUF,Muffins,S05,University,2025-05,550
+MUF,Muffins,S05,University,2025-06,507
+MUF,Muffins,S05,University,2025-07,591
+MUF,Muffins,S05,University,2025-08,641
+MUF,Muffins,S05,University,2025-09,757
+MUF,Muffins,S05,University,2025-10,743
+MUF,Muffins,S05,University,2025-11,800
+MUF,Muffins,S05,University,2025-12,835
+CAK,Mini cakes,S01,Downtown,2022-01,428
+CAK,Mini cakes,S01,Downtown,2022-02,412
+CAK,Mini cakes,S01,Downtown,2022-03,366
+CAK,Mini cakes,S01,Downtown,2022-04,315
+CAK,Mini cakes,S01,Downtown,2022-05,237
+CAK,Mini cakes,S01,Downtown,2022-06,263
+CAK,Mini cakes,S01,Downtown,2022-07,284
+CAK,Mini cakes,S01,Downtown,2022-08,329
+CAK,Mini cakes,S01,Downtown,2022-09,389
+CAK,Mini cakes,S01,Downtown,2022-10,379
+CAK,Mini cakes,S01,Downtown,2022-11,370
+CAK,Mini cakes,S01,Downtown,2022-12,414
+CAK,Mini cakes,S01,Downtown,2023-01,420
+CAK,Mini cakes,S01,Downtown,2023-02,447
+CAK,Mini cakes,S01,Downtown,2023-03,350
+CAK,Mini cakes,S01,Downtown,2023-04,315
+CAK,Mini cakes,S01,Downtown,2023-05,261
+CAK,Mini cakes,S01,Downtown,2023-06,244
+CAK,Mini cakes,S01,Downtown,2023-07,267
+CAK,Mini cakes,S01,Downtown,2023-08,332
+CAK,Mini cakes,S01,Downtown,2023-09,368
+CAK,Mini cakes,S01,Downtown,2023-10,372
+CAK,Mini cakes,S01,Downtown,2023-11,394
+CAK,Mini cakes,S01,Downtown,2023-12,414
+CAK,Mini cakes,S01,Downtown,2024-01,433
+CAK,Mini cakes,S01,Downtown,2024-02,388
+CAK,Mini cakes,S01,Downtown,2024-03,373
+CAK,Mini cakes,S01,Downtown,2024-04,322
+CAK,Mini cakes,S01,Downtown,2024-05,260
+CAK,Mini cakes,S01,Downtown,2024-06,246
+CAK,Mini cakes,S01,Downtown,2024-07,314
+CAK,Mini cakes,S01,Downtown,2024-08,345
+CAK,Mini cakes,S01,Downtown,2024-09,386
+CAK,Mini cakes,S01,Downtown,2024-10,378
+CAK,Mini cakes,S01,Downtown,2024-11,390
+CAK,Mini cakes,S01,Downtown,2024-12,422
+CAK,Mini cakes,S01,Downtown,2025-01,408
+CAK,Mini cakes,S01,Downtown,2025-02,413
+CAK,Mini cakes,S01,Downtown,2025-03,369
+CAK,Mini cakes,S01,Downtown,2025-04,305
+CAK,Mini cakes,S01,Downtown,2025-05,262
+CAK,Mini cakes,S01,Downtown,2025-06,239
+CAK,Mini cakes,S01,Downtown,2025-07,287
+CAK,Mini cakes,S01,Downtown,2025-08,354
+CAK,Mini cakes,S01,Downtown,2025-09,356
+CAK,Mini cakes,S01,Downtown,2025-10,386
+CAK,Mini cakes,S01,Downtown,2025-11,403
+CAK,Mini cakes,S01,Downtown,2025-12,424
+CAK,Mini cakes,S02,North,2022-01,365
+CAK,Mini cakes,S02,North,2022-02,408
+CAK,Mini cakes,S02,North,2022-03,379
+CAK,Mini cakes,S02,North,2022-04,401
+CAK,Mini cakes,S02,North,2022-05,400
+CAK,Mini cakes,S02,North,2022-06,442
+CAK,Mini cakes,S02,North,2022-07,399
+CAK,Mini cakes,S02,North,2022-08,400
+CAK,Mini cakes,S02,North,2022-09,411
+CAK,Mini cakes,S02,North,2022-10,441
+CAK,Mini cakes,S02,North,2022-11,434
+CAK,Mini cakes,S02,North,2022-12,445
+CAK,Mini cakes,S02,North,2023-01,452
+CAK,Mini cakes,S02,North,2023-02,464
+CAK,Mini cakes,S02,North,2023-03,479
+CAK,Mini cakes,S02,North,2023-04,451
+CAK,Mini cakes,S02,North,2023-05,475
+CAK,Mini cakes,S02,North,2023-06,466
+CAK,Mini cakes,S02,North,2023-07,452
+CAK,Mini cakes,S02,North,2023-08,457
+CAK,Mini cakes,S02,North,2023-09,485
+CAK,Mini cakes,S02,North,2023-10,494
+CAK,Mini cakes,S02,North,2023-11,487
+CAK,Mini cakes,S02,North,2023-12,533
+CAK,Mini cakes,S02,North,2024-01,527
+CAK,Mini cakes,S02,North,2024-02,535
+CAK,Mini cakes,S02,North,2024-03,524
+CAK,Mini cakes,S02,North,2024-04,531
+CAK,Mini cakes,S02,North,2024-05,529
+CAK,Mini cakes,S02,North,2024-06,531
+CAK,Mini cakes,S02,North,2024-07,535
+CAK,Mini cakes,S02,North,2024-08,537
+CAK,Mini cakes,S02,North,2024-09,537
+CAK,Mini cakes,S02,North,2024-10,573
+CAK,Mini cakes,S02,North,2024-11,546
+CAK,Mini cakes,S02,North,2024-12,545
+CAK,Mini cakes,S02,North,2025-01,561
+CAK,Mini cakes,S02,North,2025-02,595
+CAK,Mini cakes,S02,North,2025-03,570
+CAK,Mini cakes,S02,North,2025-04,608
+CAK,Mini cakes,S02,North,2025-05,621
+CAK,Mini cakes,S02,North,2025-06,577
+CAK,Mini cakes,S02,North,2025-07,609
+CAK,Mini cakes,S02,North,2025-08,603
+CAK,Mini cakes,S02,North,2025-09,626
+CAK,Mini cakes,S02,North,2025-10,623
+CAK,Mini cakes,S02,North,2025-11,620
+CAK,Mini cakes,S02,North,2025-12,633
+CAK,Mini cakes,S03,West,2022-01,480
+CAK,Mini cakes,S03,West,2022-02,481
+CAK,Mini cakes,S03,West,2022-03,417
+CAK,Mini cakes,S03,West,2022-04,359
+CAK,Mini cakes,S03,West,2022-05,270
+CAK,Mini cakes,S03,West,2022-06,320
+CAK,Mini cakes,S03,West,2022-07,318
+CAK,Mini cakes,S03,West,2022-08,462
+CAK,Mini cakes,S03,West,2022-09,478
+CAK,Mini cakes,S03,West,2022-10,512
+CAK,Mini cakes,S03,West,2022-11,524
+CAK,Mini cakes,S03,West,2022-12,557
+CAK,Mini cakes,S03,West,2023-01,598
+CAK,Mini cakes,S03,West,2023-02,577
+CAK,Mini cakes,S03,West,2023-03,556
+CAK,Mini cakes,S03,West,2023-04,418
+CAK,Mini cakes,S03,West,2023-05,343
+CAK,Mini cakes,S03,West,2023-06,364
+CAK,Mini cakes,S03,West,2023-07,396
+CAK,Mini cakes,S03,West,2023-08,533
+CAK,Mini cakes,S03,West,2023-09,563
+CAK,Mini cakes,S03,West,2023-10,566
+CAK,Mini cakes,S03,West,2023-11,609
+CAK,Mini cakes,S03,West,2023-12,613
+CAK,Mini cakes,S03,West,2024-01,643
+CAK,Mini cakes,S03,West,2024-02,679
+CAK,Mini cakes,S03,West,2024-03,632
+CAK,Mini cakes,S03,West,2024-04,505
+CAK,Mini cakes,S03,West,2024-05,403
+CAK,Mini cakes,S03,West,2024-06,404
+CAK,Mini cakes,S03,West,2024-07,462
+CAK,Mini cakes,S03,West,2024-08,599
+CAK,Mini cakes,S03,West,2024-09,643
+CAK,Mini cakes,S03,West,2024-10,680
+CAK,Mini cakes,S03,West,2024-11,671
+CAK,Mini cakes,S03,West,2024-12,727
+CAK,Mini cakes,S03,West,2025-01,743
+CAK,Mini cakes,S03,West,2025-02,762
+CAK,Mini cakes,S03,West,2025-03,706
+CAK,Mini cakes,S03,West,2025-04,564
+CAK,Mini cakes,S03,West,2025-05,460
+CAK,Mini cakes,S03,West,2025-06,431
+CAK,Mini cakes,S03,West,2025-07,525
+CAK,Mini cakes,S03,West,2025-08,650
+CAK,Mini cakes,S03,West,2025-09,737
+CAK,Mini cakes,S03,West,2025-10,758
+CAK,Mini cakes,S03,West,2025-11,758
+CAK,Mini cakes,S03,West,2025-12,813
+CAK,Mini cakes,S04,Airport,2022-01,518
+CAK,Mini cakes,S04,Airport,2022-02,552
+CAK,Mini cakes,S04,Airport,2022-03,471
+CAK,Mini cakes,S04,Airport,2022-04,382
+CAK,Mini cakes,S04,Airport,2022-05,341
+CAK,Mini cakes,S04,Airport,2022-06,341
+CAK,Mini cakes,S04,Airport,2022-07,376
+CAK,Mini cakes,S04,Airport,2022-08,460
+CAK,Mini cakes,S04,Airport,2022-09,537
+CAK,Mini cakes,S04,Airport,2022-10,535
+CAK,Mini cakes,S04,Airport,2022-11,571
+CAK,Mini cakes,S04,Airport,2022-12,611
+CAK,Mini cakes,S04,Airport,2023-01,633
+CAK,Mini cakes,S04,Airport,2023-02,609
+CAK,Mini cakes,S04,Airport,2023-03,579
+CAK,Mini cakes,S04,Airport,2023-04,416
+CAK,Mini cakes,S04,Airport,2023-05,418
+CAK,Mini cakes,S04,Airport,2023-06,408
+CAK,Mini cakes,S04,Airport,2023-07,428
+CAK,Mini cakes,S04,Airport,2023-08,546
+CAK,Mini cakes,S04,Airport,2023-09,631
+CAK,Mini cakes,S04,Airport,2023-10,629
+CAK,Mini cakes,S04,Airport,2023-11,637
+CAK,Mini cakes,S04,Airport,2023-12,694
+CAK,Mini cakes,S04,Airport,2024-01,735
+CAK,Mini cakes,S04,Airport,2024-02,712
+CAK,Mini cakes,S04,Airport,2024-03,646
+CAK,Mini cakes,S04,Airport,2024-04,590
+CAK,Mini cakes,S04,Airport,2024-05,479
+CAK,Mini cakes,S04,Airport,2024-06,462
+CAK,Mini cakes,S04,Airport,2024-07,517
+CAK,Mini cakes,S04,Airport,2024-08,598
+CAK,Mini cakes,S04,Airport,2024-09,729
+CAK,Mini cakes,S04,Airport,2024-10,731
+CAK,Mini cakes,S04,Airport,2024-11,733
+CAK,Mini cakes,S04,Airport,2024-12,801
+CAK,Mini cakes,S04,Airport,2025-01,820
+CAK,Mini cakes,S04,Airport,2025-02,796
+CAK,Mini cakes,S04,Airport,2025-03,755
+CAK,Mini cakes,S04,Airport,2025-04,623
+CAK,Mini cakes,S04,Airport,2025-05,540
+CAK,Mini cakes,S04,Airport,2025-06,492
+CAK,Mini cakes,S04,Airport,2025-07,566
+CAK,Mini cakes,S04,Airport,2025-08,677
+CAK,Mini cakes,S04,Airport,2025-09,811
+CAK,Mini cakes,S04,Airport,2025-10,823
+CAK,Mini cakes,S04,Airport,2025-11,834
+CAK,Mini cakes,S04,Airport,2025-12,876
+CAK,Mini cakes,S05,University,2022-01,551
+CAK,Mini cakes,S05,University,2022-02,539
+CAK,Mini cakes,S05,University,2022-03,523
+CAK,Mini cakes,S05,University,2022-04,429
+CAK,Mini cakes,S05,University,2022-05,363
+CAK,Mini cakes,S05,University,2022-06,324
+CAK,Mini cakes,S05,University,2022-07,367
+CAK,Mini cakes,S05,University,2022-08,440
+CAK,Mini cakes,S05,University,2022-09,508
+CAK,Mini cakes,S05,University,2022-10,560
+CAK,Mini cakes,S05,University,2022-11,490
+CAK,Mini cakes,S05,University,2022-12,517
+CAK,Mini cakes,S05,University,2023-01,571
+CAK,Mini cakes,S05,University,2023-02,578
+CAK,Mini cakes,S05,University,2023-03,504
+CAK,Mini cakes,S05,University,2023-04,437
+CAK,Mini cakes,S05,University,2023-05,343
+CAK,Mini cakes,S05,University,2023-06,318
+CAK,Mini cakes,S05,University,2023-07,336
+CAK,Mini cakes,S05,University,2023-08,448
+CAK,Mini cakes,S05,University,2023-09,523
+CAK,Mini cakes,S05,University,2023-10,523
+CAK,Mini cakes,S05,University,2023-11,508
+CAK,Mini cakes,S05,University,2023-12,510
+CAK,Mini cakes,S05,University,2024-01,535
+CAK,Mini cakes,S05,University,2024-02,588
+CAK,Mini cakes,S05,University,2024-03,498
+CAK,Mini cakes,S05,University,2024-04,451
+CAK,Mini cakes,S05,University,2024-05,380
+CAK,Mini cakes,S05,University,2024-06,350
+CAK,Mini cakes,S05,University,2024-07,372
+CAK,Mini cakes,S05,University,2024-08,484
+CAK,Mini cakes,S05,University,2024-09,470
+CAK,Mini cakes,S05,University,2024-10,495
+CAK,Mini cakes,S05,University,2024-11,541
+CAK,Mini cakes,S05,University,2024-12,518
+CAK,Mini cakes,S05,University,2025-01,547
+CAK,Mini cakes,S05,University,2025-02,578
+CAK,Mini cakes,S05,University,2025-03,502
+CAK,Mini cakes,S05,University,2025-04,407
+CAK,Mini cakes,S05,University,2025-05,343
+CAK,Mini cakes,S05,University,2025-06,351
+CAK,Mini cakes,S05,University,2025-07,411
+CAK,Mini cakes,S05,University,2025-08,442
+CAK,Mini cakes,S05,University,2025-09,508
+CAK,Mini cakes,S05,University,2025-10,539
+CAK,Mini cakes,S05,University,2025-11,511
+CAK,Mini cakes,S05,University,2025-12,535

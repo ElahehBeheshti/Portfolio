@@ -140,11 +140,34 @@
 
       <article class="project">
         <div>
-          <h3>Financial statements in Tableau</h3>
-          <p>A set of linked statements built from general ledger data: profit and loss, balance sheet, cash flow and the ratios that connect them, with charts for margin, EBITDA and marketing spend.</p>
-          <p class="links"><a href="https://public.tableau.com/views/FinancilaReportingandanalysis/CashFlowStatement">Open on Tableau Public</a> <a href="https://github.com/ElahehBeheshti/financial-statements-dashboard">Read the method</a></p>
+          <h3>Inventory and Demand Forecasting</h3>
+          <p>A time-series forecasting and replenishment case study across five products and five locations. Compare three models using chronological validation and held-out evaluation, then turn demand forecasts, lead times and inventory positions into order recommendations.</p>
+          <p class="links"><a href="case-studies/inventory-forecasting/">Explore the case study</a> <a href="https://github.com/ElahehBeheshti/Portfolio/tree/main/case-studies/inventory-forecasting">View source code</a></p>
         </div>
-        <img src="Assets/images/financial-dashboard.jpg" width="1554" height="928" loading="lazy" alt="Four Tableau charts showing sales with profit margins, gross and net profit, marketing expense, and EBITDA over time">
+        <table class="ledger-table">
+          <caption>Synthetic forecasting results</caption>
+          <tbody>
+            <tr><th scope="row">SKU-location combinations</th><td>25</td></tr>
+            <tr><th scope="row">Moving-average holdout WAPE</th><td>19.01%</td></tr>
+            <tr class="best"><th scope="row">Validation-selected WAPE</th><td>4.19%</td></tr>
+          </tbody>
+        </table>
+      </article>
+
+      <article class="project">
+        <div>
+          <h3>Multi-Agent AI for Data Quality Assurance</h3>
+          <p>A research-oriented prototype combining schema, integrity and reconciliation agents with learned statistical anomaly detection. A coordinator produces auditable quarantine, review or pass decisions; a held-out synthetic experiment compares detection against a rule-only baseline.</p>
+          <p class="links"><a href="case-studies/multi-agent-data-quality/">Explore the case study</a> <a href="https://github.com/ElahehBeheshti/Portfolio/tree/main/case-studies/multi-agent-data-quality">View source code</a></p>
+        </div>
+        <table class="ledger-table">
+          <caption>Synthetic data-quality evaluation</caption>
+          <tbody>
+            <tr><th scope="row">Evaluation records</th><td>180</td></tr>
+            <tr><th scope="row">Rules-only recall</th><td>75%</td></tr>
+            <tr class="best"><th scope="row">Combined recall / precision</th><td>100% / 85.71%</td></tr>
+          </tbody>
+        </table>
       </article>
 
       <article class="project">

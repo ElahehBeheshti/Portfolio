@@ -1,0 +1,29 @@
+name: Forecasting and data quality case studies
+on:
+  push:
+    paths:
+      - 'case-studies/inventory-forecasting/**'
+      - 'case-studies/multi-agent-data-quality/**'
+      - '.github/workflows/portfolio-case-studies-ci.yml'
+  pull_request:
+    paths:
+      - 'case-studies/inventory-forecasting/**'
+      - 'case-studies/multi-agent-data-quality/**'
+      - '.github/workflows/portfolio-case-studies-ci.yml'
+  workflow_dispatch:
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        case: [inventory-forecasting, multi-agent-data-quality]
+    defaults:
+      run:
+        working-directory: case-studies/${{ matrix.case }}
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          python3 -m unittest -v
+          python3 pipeline.py
+          node --check dashboard.js
+          git diff --exit-code -- data/ output/

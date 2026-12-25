@@ -1,0 +1,26 @@
+sku,location,on_hand,on_order,backorders,lead_months,unit_cost,product,store,model,holdout_wape,inventory_position,safety_stock,reorder_point,target_stock,recommended_order,estimated_order_cost
+BRD,S01,397,85,10,1,3.5,Sourdough bread,Downtown,moving_average,4.26,472,16,203,390,0,0.0
+BRD,S02,523,23,0,2,3.5,Sourdough bread,North,seasonal_trend,6.11,546,26,541,791,0,0.0
+BRD,S03,729,89,8,1,3.5,Sourdough bread,West,seasonal_trend,7.21,810,32,379,728,0,0.0
+BRD,S04,805,116,1,2,3.5,Sourdough bread,Airport,seasonal_trend,6.84,920,49,830,1205,0,0.0
+BRD,S05,460,45,10,1,3.5,Sourdough bread,University,seasonal_naive,5.4,495,25,332,645,0,0.0
+CRS,S01,176,112,2,1,2.2,Croissants,Downtown,seasonal_trend,5.0,286,31,341,644,358,787.6
+CRS,S02,221,108,18,2,2.2,Croissants,North,seasonal_trend,1.57,311,33,758,1118,807,1775.4
+CRS,S03,1126,134,9,1,2.2,Croissants,West,seasonal_trend,4.19,1251,27,481,923,0,0.0
+CRS,S04,671,1,10,2,2.2,Croissants,Airport,seasonal_trend,4.4,662,45,762,1101,439,965.8
+CRS,S05,1242,106,5,1,2.2,Croissants,University,seasonal_trend,5.02,1343,37,558,1078,0,0.0
+CKI,S01,553,79,18,1,1.8,Cookies,Downtown,seasonal_trend,6.45,614,34,457,874,0,0.0
+CKI,S02,907,130,17,2,1.8,Cookies,North,seasonal_trend,3.03,1020,52,1088,1570,550,990.0
+CKI,S03,705,16,12,1,1.8,Cookies,West,seasonal_naive,6.74,709,43,405,771,0,0.0
+CKI,S04,1166,38,15,2,1.8,Cookies,Airport,moving_average,5.71,1189,43,1149,1702,0,0.0
+CKI,S05,1466,52,13,1,1.8,Cookies,University,seasonal_trend,2.4,1505,40,758,1498,0,0.0
+MUF,S01,380,120,6,1,2.5,Muffins,Downtown,seasonal_trend,5.12,494,45,602,1129,635,1587.5
+MUF,S02,789,23,17,2,2.5,Muffins,North,seasonal_trend,5.24,795,48,869,1242,447,1117.5
+MUF,S03,1719,19,14,1,2.5,Muffins,West,seasonal_trend,4.62,1724,45,608,1174,0,0.0
+MUF,S04,2077,140,2,2,2.5,Muffins,Airport,seasonal_trend,3.75,2215,50,1532,2241,0,0.0
+MUF,S05,881,45,2,1,2.5,Muffins,University,seasonal_trend,2.82,924,50,859,1666,0,0.0
+CAK,S01,676,57,4,1,5.0,Mini cakes,Downtown,seasonal_naive,4.03,729,36,444,857,0,0.0
+CAK,S02,360,119,12,2,5.0,Mini cakes,North,seasonal_trend,2.72,467,50,1339,1975,1508,7540.0
+CAK,S03,733,72,8,1,5.0,Mini cakes,West,seasonal_trend,1.9,797,40,855,1689,892,4460.0
+CAK,S04,653,18,5,2,5.0,Mini cakes,Airport,seasonal_trend,1.58,666,75,1838,2666,2000,10000.0
+CAK,S05,1016,93,13,1,5.0,Mini cakes,University,seasonal_naive,7.13,1096,52,599,1177,0,0.0
