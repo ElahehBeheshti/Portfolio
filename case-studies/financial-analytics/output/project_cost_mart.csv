@@ -1,0 +1,18 @@
+project_id,project_name,division,cost_code,cost_category,budget_revision,actual_cents,budget_cents,variance_cents,match_status,transaction_count
+P100,Highway resurfacing,Roads,EQU,Equipment,2,15300000,16000000,700000,matched,13
+P100,Highway resurfacing,Roads,LAB,Labor,2,21500000,22000000,500000,matched,13
+P100,Highway resurfacing,Roads,MAT,Materials,2,48200000,46500000,-1700000,matched,13
+P100,Highway resurfacing,Roads,OTH,Other,,1250000,0,-1250000,actual_only,13
+P100,Highway resurfacing,Roads,SUB,Subcontractors,2,6650000,9500000,2850000,matched,13
+P200,Bridge rehabilitation,Structures,EQU,Equipment,2,12500000,11000000,-1500000,matched,13
+P200,Bridge rehabilitation,Structures,LAB,Labor,2,21300000,20000000,-1300000,matched,13
+P200,Bridge rehabilitation,Structures,MAT,Materials,2,28300000,26000000,-2300000,matched,13
+P200,Bridge rehabilitation,Structures,SUB,Subcontractors,2,34000000,32000000,-2000000,matched,13
+P300,Asphalt plant upgrade,Materials,EQU,Equipment,2,16200000,18000000,1800000,matched,13
+P300,Asphalt plant upgrade,Materials,LAB,Labor,2,8300000,9000000,700000,matched,13
+P300,Asphalt plant upgrade,Materials,MAT,Materials,2,21300000,24000000,2700000,matched,13
+P300,Asphalt plant upgrade,Materials,SUB,Subcontractors,2,0,6500000,6500000,budget_only,0
+P400,Quarry expansion,Aggregates,EQU,Equipment,2,8800000,9500000,700000,matched,13
+P400,Quarry expansion,Aggregates,LAB,Labor,2,11300000,12000000,700000,matched,13
+P400,Quarry expansion,Aggregates,MAT,Materials,2,19800000,20500000,700000,matched,13
+P400,Quarry expansion,Aggregates,SUB,Subcontractors,2,7300000,8000000,700000,matched,13

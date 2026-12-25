@@ -1,0 +1,25 @@
+name: Financial analytics pipeline
+on:
+  push:
+    paths:
+      - 'case-studies/financial-analytics/**'
+      - '.github/workflows/financial-analytics-ci.yml'
+  pull_request:
+    paths:
+      - 'case-studies/financial-analytics/**'
+      - '.github/workflows/financial-analytics-ci.yml'
+  workflow_dispatch:
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: case-studies/financial-analytics
+    steps:
+      - uses: actions/checkout@v4
+      - name: Regenerate, test and reconcile
+        run: |
+          python3 generate_data.py
+          python3 -m unittest -v
+          python3 build.py
+          git diff --exit-code -- data/ output/

@@ -1,0 +1,1002 @@
+{
+  "cutoff": "2026-04-30",
+  "source_transaction_count": 208,
+  "source_budget_lines": 48,
+  "mart": [
+    {
+      "project_id": "P100",
+      "project_name": "Highway resurfacing",
+      "division": "Roads",
+      "cost_code": "EQU",
+      "cost_category": "Equipment",
+      "budget_revision": 2,
+      "actual_cents": 15300000,
+      "budget_cents": 16000000,
+      "variance_cents": 700000,
+      "match_status": "matched",
+      "transaction_count": 13
+    },
+    {
+      "project_id": "P100",
+      "project_name": "Highway resurfacing",
+      "division": "Roads",
+      "cost_code": "LAB",
+      "cost_category": "Labor",
+      "budget_revision": 2,
+      "actual_cents": 21500000,
+      "budget_cents": 22000000,
+      "variance_cents": 500000,
+      "match_status": "matched",
+      "transaction_count": 13
+    },
+    {
+      "project_id": "P100",
+      "project_name": "Highway resurfacing",
+      "division": "Roads",
+      "cost_code": "MAT",
+      "cost_category": "Materials",
+      "budget_revision": 2,
+      "actual_cents": 48200000,
+      "budget_cents": 46500000,
+      "variance_cents": -1700000,
+      "match_status": "matched",
+      "transaction_count": 13
+    },
+    {
+      "project_id": "P100",
+      "project_name": "Highway resurfacing",
+      "division": "Roads",
+      "cost_code": "OTH",
+      "cost_category": "Other",
+      "budget_revision": null,
+      "actual_cents": 1250000,
+      "budget_cents": 0,
+      "variance_cents": -1250000,
+      "match_status": "actual_only",
+      "transaction_count": 13
+    },
+    {
+      "project_id": "P100",
+      "project_name": "Highway resurfacing",
+      "division": "Roads",
+      "cost_code": "SUB",
+      "cost_category": "Subcontractors",
+      "budget_revision": 2,
+      "actual_cents": 6650000,
+      "budget_cents": 9500000,
+      "variance_cents": 2850000,
+      "match_status": "matched",
+      "transaction_count": 13
+    },
+    {
+      "project_id": "P200",
+      "project_name": "Bridge rehabilitation",
+      "division": "Structures",
+      "cost_code": "EQU",
+      "cost_category": "Equipment",
+      "budget_revision": 2,
+      "actual_cents": 12500000,
+      "budget_cents": 11000000,
+      "variance_cents": -1500000,
+      "match_status": "matched",
+      "transaction_count": 13
+    },
+    {
+      "project_id": "P200",
+      "project_name": "Bridge rehabilitation",
+      "division": "Structures",
+      "cost_code": "LAB",
+      "cost_category": "Labor",
+      "budget_revision": 2,
+      "actual_cents": 21300000,
+      "budget_cents": 20000000,
+      "variance_cents": -1300000,
+      "match_status": "matched",
+      "transaction_count": 13
+    },
+    {
+      "project_id": "P200",
+      "project_name": "Bridge rehabilitation",
+      "division": "Structures",
+      "cost_code": "MAT",
+      "cost_category": "Materials",
+      "budget_revision": 2,
+      "actual_cents": 28300000,
+      "budget_cents": 26000000,
+      "variance_cents": -2300000,
+      "match_status": "matched",
+      "transaction_count": 13
+    },
+    {
+      "project_id": "P200",
+      "project_name": "Bridge rehabilitation",
+      "division": "Structures",
+      "cost_code": "SUB",
+      "cost_category": "Subcontractors",
+      "budget_revision": 2,
+      "actual_cents": 34000000,
+      "budget_cents": 32000000,
+      "variance_cents": -2000000,
+      "match_status": "matched",
+      "transaction_count": 13
+    },
+    {
+      "project_id": "P300",
+      "project_name": "Asphalt plant upgrade",
+      "division": "Materials",
+      "cost_code": "EQU",
+      "cost_category": "Equipment",
+      "budget_revision": 2,
+      "actual_cents": 16200000,
+      "budget_cents": 18000000,
+      "variance_cents": 1800000,
+      "match_status": "matched",
+      "transaction_count": 13
+    },
+    {
+      "project_id": "P300",
+      "project_name": "Asphalt plant upgrade",
+      "division": "Materials",
+      "cost_code": "LAB",
+      "cost_category": "Labor",
+      "budget_revision": 2,
+      "actual_cents": 8300000,
+      "budget_cents": 9000000,
+      "variance_cents": 700000,
+      "match_status": "matched",
+      "transaction_count": 13
+    },
+    {
+      "project_id": "P300",
+      "project_name": "Asphalt plant upgrade",
+      "division": "Materials",
+      "cost_code": "MAT",
+      "cost_category": "Materials",
+      "budget_revision": 2,
+      "actual_cents": 21300000,
+      "budget_cents": 24000000,
+      "variance_cents": 2700000,
+      "match_status": "matched",
+      "transaction_count": 13
+    },
+    {
+      "project_id": "P300",
+      "project_name": "Asphalt plant upgrade",
+      "division": "Materials",
+      "cost_code": "SUB",
+      "cost_category": "Subcontractors",
+      "budget_revision": 2,
+      "actual_cents": 0,
+      "budget_cents": 6500000,
+      "variance_cents": 6500000,
+      "match_status": "budget_only",
+      "transaction_count": 0
+    },
+    {
+      "project_id": "P400",
+      "project_name": "Quarry expansion",
+      "division": "Aggregates",
+      "cost_code": "EQU",
+      "cost_category": "Equipment",
+      "budget_revision": 2,
+      "actual_cents": 8800000,
+      "budget_cents": 9500000,
+      "variance_cents": 700000,
+      "match_status": "matched",
+      "transaction_count": 13
+    },
+    {
+      "project_id": "P400",
+      "project_name": "Quarry expansion",
+      "division": "Aggregates",
+      "cost_code": "LAB",
+      "cost_category": "Labor",
+      "budget_revision": 2,
+      "actual_cents": 11300000,
+      "budget_cents": 12000000,
+      "variance_cents": 700000,
+      "match_status": "matched",
+      "transaction_count": 13
+    },
+    {
+      "project_id": "P400",
+      "project_name": "Quarry expansion",
+      "division": "Aggregates",
+      "cost_code": "MAT",
+      "cost_category": "Materials",
+      "budget_revision": 2,
+      "actual_cents": 19800000,
+      "budget_cents": 20500000,
+      "variance_cents": 700000,
+      "match_status": "matched",
+      "transaction_count": 13
+    },
+    {
+      "project_id": "P400",
+      "project_name": "Quarry expansion",
+      "division": "Aggregates",
+      "cost_code": "SUB",
+      "cost_category": "Subcontractors",
+      "budget_revision": 2,
+      "actual_cents": 7300000,
+      "budget_cents": 8000000,
+      "variance_cents": 700000,
+      "match_status": "matched",
+      "transaction_count": 13
+    }
+  ],
+  "daily": [
+    {
+      "project_id": "P100",
+      "cost_code": "EQU",
+      "transaction_date": "2026-01-05",
+      "transaction_count": 2,
+      "actual_cents": 1613156
+    },
+    {
+      "project_id": "P100",
+      "cost_code": "LAB",
+      "transaction_date": "2026-01-05",
+      "transaction_count": 2,
+      "actual_cents": 2002325
+    },
+    {
+      "project_id": "P100",
+      "cost_code": "MAT",
+      "transaction_date": "2026-01-05",
+      "transaction_count": 2,
+      "actual_cents": 6651723
+    },
+    {
+      "project_id": "P100",
+      "cost_code": "OTH",
+      "transaction_date": "2026-01-05",
+      "transaction_count": 2,
+      "actual_cents": 318750
+    },
+    {
+      "project_id": "P100",
+      "cost_code": "SUB",
+      "transaction_date": "2026-01-05",
+      "transaction_count": 2,
+      "actual_cents": 1472425
+    },
+    {
+      "project_id": "P200",
+      "cost_code": "EQU",
+      "transaction_date": "2026-01-05",
+      "transaction_count": 2,
+      "actual_cents": 1544177
+    },
+    {
+      "project_id": "P200",
+      "cost_code": "LAB",
+      "transaction_date": "2026-01-05",
+      "transaction_count": 2,
+      "actual_cents": 2429429
+    },
+    {
+      "project_id": "P200",
+      "cost_code": "MAT",
+      "transaction_date": "2026-01-05",
+      "transaction_count": 2,
+      "actual_cents": 5217762
+    },
+    {
+      "project_id": "P200",
+      "cost_code": "SUB",
+      "transaction_date": "2026-01-05",
+      "transaction_count": 2,
+      "actual_cents": 3218580
+    },
+    {
+      "project_id": "P300",
+      "cost_code": "EQU",
+      "transaction_date": "2026-01-05",
+      "transaction_count": 2,
+      "actual_cents": 1298000
+    },
+    {
+      "project_id": "P300",
+      "cost_code": "LAB",
+      "transaction_date": "2026-01-05",
+      "transaction_count": 2,
+      "actual_cents": 1691014
+    },
+    {
+      "project_id": "P300",
+      "cost_code": "MAT",
+      "transaction_date": "2026-01-05",
+      "transaction_count": 2,
+      "actual_cents": 4083509
+    },
+    {
+      "project_id": "P400",
+      "cost_code": "EQU",
+      "transaction_date": "2026-01-05",
+      "transaction_count": 2,
+      "actual_cents": 1450684
+    },
+    {
+      "project_id": "P400",
+      "cost_code": "LAB",
+      "transaction_date": "2026-01-05",
+      "transaction_count": 2,
+      "actual_cents": 1386734
+    },
+    {
+      "project_id": "P400",
+      "cost_code": "MAT",
+      "transaction_date": "2026-01-05",
+      "transaction_count": 2,
+      "actual_cents": 1486874
+    },
+    {
+      "project_id": "P400",
+      "cost_code": "SUB",
+      "transaction_date": "2026-01-05",
+      "transaction_count": 2,
+      "actual_cents": 1690384
+    },
+    {
+      "project_id": "P100",
+      "cost_code": "EQU",
+      "transaction_date": "2026-01-19",
+      "transaction_count": 2,
+      "actual_cents": 3629604
+    },
+    {
+      "project_id": "P100",
+      "cost_code": "LAB",
+      "transaction_date": "2026-01-19",
+      "transaction_count": 2,
+      "actual_cents": 4004650
+    },
+    {
+      "project_id": "P100",
+      "cost_code": "MAT",
+      "transaction_date": "2026-01-19",
+      "transaction_count": 2,
+      "actual_cents": 2494396
+    },
+    {
+      "project_id": "P100",
+      "cost_code": "OTH",
+      "transaction_date": "2026-01-19",
+      "transaction_count": 2,
+      "actual_cents": 123957
+    },
+    {
+      "project_id": "P100",
+      "cost_code": "SUB",
+      "transaction_date": "2026-01-19",
+      "transaction_count": 2,
+      "actual_cents": 1374264
+    },
+    {
+      "project_id": "P200",
+      "cost_code": "EQU",
+      "transaction_date": "2026-01-19",
+      "transaction_count": 2,
+      "actual_cents": 2058904
+    },
+    {
+      "project_id": "P200",
+      "cost_code": "LAB",
+      "transaction_date": "2026-01-19",
+      "transaction_count": 2,
+      "actual_cents": 3779113
+    },
+    {
+      "project_id": "P200",
+      "cost_code": "MAT",
+      "transaction_date": "2026-01-19",
+      "transaction_count": 2,
+      "actual_cents": 5217762
+    },
+    {
+      "project_id": "P200",
+      "cost_code": "SUB",
+      "transaction_date": "2026-01-19",
+      "transaction_count": 2,
+      "actual_cents": 6896958
+    },
+    {
+      "project_id": "P300",
+      "cost_code": "EQU",
+      "transaction_date": "2026-01-19",
+      "transaction_count": 2,
+      "actual_cents": 3677666
+    },
+    {
+      "project_id": "P300",
+      "cost_code": "LAB",
+      "transaction_date": "2026-01-19",
+      "transaction_count": 2,
+      "actual_cents": 780468
+    },
+    {
+      "project_id": "P300",
+      "cost_code": "MAT",
+      "transaction_date": "2026-01-19",
+      "transaction_count": 2,
+      "actual_cents": 5898404
+    },
+    {
+      "project_id": "P400",
+      "cost_code": "EQU",
+      "transaction_date": "2026-01-19",
+      "transaction_count": 2,
+      "actual_cents": 2176027
+    },
+    {
+      "project_id": "P400",
+      "cost_code": "LAB",
+      "transaction_date": "2026-01-19",
+      "transaction_count": 2,
+      "actual_cents": 3466836
+    },
+    {
+      "project_id": "P400",
+      "cost_code": "MAT",
+      "transaction_date": "2026-01-19",
+      "transaction_count": 2,
+      "actual_cents": 3469374
+    },
+    {
+      "project_id": "P400",
+      "cost_code": "SUB",
+      "transaction_date": "2026-01-19",
+      "transaction_count": 2,
+      "actual_cents": 1220832
+    },
+    {
+      "project_id": "P100",
+      "cost_code": "EQU",
+      "transaction_date": "2026-02-02",
+      "transaction_count": 2,
+      "actual_cents": 2823025
+    },
+    {
+      "project_id": "P100",
+      "cost_code": "LAB",
+      "transaction_date": "2026-02-02",
+      "transaction_count": 2,
+      "actual_cents": 4505231
+    },
+    {
+      "project_id": "P100",
+      "cost_code": "MAT",
+      "transaction_date": "2026-02-02",
+      "transaction_count": 2,
+      "actual_cents": 4988792
+    },
+    {
+      "project_id": "P100",
+      "cost_code": "OTH",
+      "transaction_date": "2026-02-02",
+      "transaction_count": 2,
+      "actual_cents": 177083
+    },
+    {
+      "project_id": "P100",
+      "cost_code": "SUB",
+      "transaction_date": "2026-02-02",
+      "transaction_count": 2,
+      "actual_cents": 490808
+    },
+    {
+      "project_id": "P200",
+      "cost_code": "EQU",
+      "transaction_date": "2026-02-02",
+      "transaction_count": 2,
+      "actual_cents": 686300
+    },
+    {
+      "project_id": "P200",
+      "cost_code": "LAB",
+      "transaction_date": "2026-02-02",
+      "transaction_count": 2,
+      "actual_cents": 4049050
+    },
+    {
+      "project_id": "P200",
+      "cost_code": "MAT",
+      "transaction_date": "2026-02-02",
+      "transaction_count": 2,
+      "actual_cents": 2236183
+    },
+    {
+      "project_id": "P200",
+      "cost_code": "SUB",
+      "transaction_date": "2026-02-02",
+      "transaction_count": 2,
+      "actual_cents": 8736147
+    },
+    {
+      "project_id": "P300",
+      "cost_code": "EQU",
+      "transaction_date": "2026-02-02",
+      "transaction_count": 2,
+      "actual_cents": 2595999
+    },
+    {
+      "project_id": "P300",
+      "cost_code": "LAB",
+      "transaction_date": "2026-02-02",
+      "transaction_count": 2,
+      "actual_cents": 1560937
+    },
+    {
+      "project_id": "P300",
+      "cost_code": "MAT",
+      "transaction_date": "2026-02-02",
+      "transaction_count": 2,
+      "actual_cents": 1361169
+    },
+    {
+      "project_id": "P400",
+      "cost_code": "EQU",
+      "transaction_date": "2026-02-02",
+      "transaction_count": 2,
+      "actual_cents": 1813355
+    },
+    {
+      "project_id": "P400",
+      "cost_code": "LAB",
+      "transaction_date": "2026-02-02",
+      "transaction_count": 2,
+      "actual_cents": 2542346
+    },
+    {
+      "project_id": "P400",
+      "cost_code": "MAT",
+      "transaction_date": "2026-02-02",
+      "transaction_count": 2,
+      "actual_cents": 3469375
+    },
+    {
+      "project_id": "P400",
+      "cost_code": "SUB",
+      "transaction_date": "2026-02-02",
+      "transaction_count": 2,
+      "actual_cents": 1033012
+    },
+    {
+      "project_id": "P100",
+      "cost_code": "EQU",
+      "transaction_date": "2026-02-16",
+      "transaction_count": 2,
+      "actual_cents": 1008222
+    },
+    {
+      "project_id": "P100",
+      "cost_code": "LAB",
+      "transaction_date": "2026-02-16",
+      "transaction_count": 2,
+      "actual_cents": 2753197
+    },
+    {
+      "project_id": "P100",
+      "cost_code": "MAT",
+      "transaction_date": "2026-02-16",
+      "transaction_count": 2,
+      "actual_cents": 14134913
+    },
+    {
+      "project_id": "P100",
+      "cost_code": "OTH",
+      "transaction_date": "2026-02-16",
+      "transaction_count": 2,
+      "actual_cents": 212499
+    },
+    {
+      "project_id": "P100",
+      "cost_code": "SUB",
+      "transaction_date": "2026-02-16",
+      "transaction_count": 2,
+      "actual_cents": 883455
+    },
+    {
+      "project_id": "P200",
+      "cost_code": "EQU",
+      "transaction_date": "2026-02-16",
+      "transaction_count": 2,
+      "actual_cents": 2402054
+    },
+    {
+      "project_id": "P200",
+      "cost_code": "LAB",
+      "transaction_date": "2026-02-16",
+      "transaction_count": 2,
+      "actual_cents": 2969303
+    },
+    {
+      "project_id": "P200",
+      "cost_code": "MAT",
+      "transaction_date": "2026-02-16",
+      "transaction_count": 2,
+      "actual_cents": 5590459
+    },
+    {
+      "project_id": "P200",
+      "cost_code": "SUB",
+      "transaction_date": "2026-02-16",
+      "transaction_count": 2,
+      "actual_cents": 6437161
+    },
+    {
+      "project_id": "P300",
+      "cost_code": "EQU",
+      "transaction_date": "2026-02-16",
+      "transaction_count": 2,
+      "actual_cents": 3677666
+    },
+    {
+      "project_id": "P300",
+      "cost_code": "LAB",
+      "transaction_date": "2026-02-16",
+      "transaction_count": 2,
+      "actual_cents": 650390
+    },
+    {
+      "project_id": "P300",
+      "cost_code": "MAT",
+      "transaction_date": "2026-02-16",
+      "transaction_count": 2,
+      "actual_cents": 4083509
+    },
+    {
+      "project_id": "P400",
+      "cost_code": "EQU",
+      "transaction_date": "2026-02-16",
+      "transaction_count": 2,
+      "actual_cents": 362670
+    },
+    {
+      "project_id": "P400",
+      "cost_code": "LAB",
+      "transaction_date": "2026-02-16",
+      "transaction_count": 2,
+      "actual_cents": 1155611
+    },
+    {
+      "project_id": "P400",
+      "cost_code": "MAT",
+      "transaction_date": "2026-02-16",
+      "transaction_count": 2,
+      "actual_cents": 2973749
+    },
+    {
+      "project_id": "P400",
+      "cost_code": "SUB",
+      "transaction_date": "2026-02-16",
+      "transaction_count": 2,
+      "actual_cents": 939102
+    },
+    {
+      "project_id": "P100",
+      "cost_code": "EQU",
+      "transaction_date": "2026-03-02",
+      "transaction_count": 2,
+      "actual_cents": 3024670
+    },
+    {
+      "project_id": "P100",
+      "cost_code": "LAB",
+      "transaction_date": "2026-03-02",
+      "transaction_count": 2,
+      "actual_cents": 4004650
+    },
+    {
+      "project_id": "P100",
+      "cost_code": "MAT",
+      "transaction_date": "2026-03-02",
+      "transaction_count": 2,
+      "actual_cents": 5820258
+    },
+    {
+      "project_id": "P100",
+      "cost_code": "OTH",
+      "transaction_date": "2026-03-02",
+      "transaction_count": 2,
+      "actual_cents": 159374
+    },
+    {
+      "project_id": "P100",
+      "cost_code": "SUB",
+      "transaction_date": "2026-03-02",
+      "transaction_count": 2,
+      "actual_cents": 785293
+    },
+    {
+      "project_id": "P200",
+      "cost_code": "EQU",
+      "transaction_date": "2026-03-02",
+      "transaction_count": 2,
+      "actual_cents": 3259931
+    },
+    {
+      "project_id": "P200",
+      "cost_code": "LAB",
+      "transaction_date": "2026-03-02",
+      "transaction_count": 2,
+      "actual_cents": 3509176
+    },
+    {
+      "project_id": "P200",
+      "cost_code": "MAT",
+      "transaction_date": "2026-03-02",
+      "transaction_count": 2,
+      "actual_cents": 5590459
+    },
+    {
+      "project_id": "P200",
+      "cost_code": "SUB",
+      "transaction_date": "2026-03-02",
+      "transaction_count": 2,
+      "actual_cents": 5057769
+    },
+    {
+      "project_id": "P300",
+      "cost_code": "EQU",
+      "transaction_date": "2026-03-02",
+      "transaction_count": 2,
+      "actual_cents": 4326666
+    },
+    {
+      "project_id": "P300",
+      "cost_code": "LAB",
+      "transaction_date": "2026-03-02",
+      "transaction_count": 2,
+      "actual_cents": 1691015
+    },
+    {
+      "project_id": "P300",
+      "cost_code": "MAT",
+      "transaction_date": "2026-03-02",
+      "transaction_count": 2,
+      "actual_cents": 3176063
+    },
+    {
+      "project_id": "P400",
+      "cost_code": "EQU",
+      "transaction_date": "2026-03-02",
+      "transaction_count": 2,
+      "actual_cents": 1692464
+    },
+    {
+      "project_id": "P400",
+      "cost_code": "LAB",
+      "transaction_date": "2026-03-02",
+      "transaction_count": 2,
+      "actual_cents": 2080101
+    },
+    {
+      "project_id": "P400",
+      "cost_code": "MAT",
+      "transaction_date": "2026-03-02",
+      "transaction_count": 2,
+      "actual_cents": 4708437
+    },
+    {
+      "project_id": "P400",
+      "cost_code": "SUB",
+      "transaction_date": "2026-03-02",
+      "transaction_count": 2,
+      "actual_cents": 845192
+    },
+    {
+      "project_id": "P100",
+      "cost_code": "EQU",
+      "transaction_date": "2026-03-16",
+      "transaction_count": 3,
+      "actual_cents": 3201323
+    },
+    {
+      "project_id": "P100",
+      "cost_code": "LAB",
+      "transaction_date": "2026-03-16",
+      "transaction_count": 3,
+      "actual_cents": 4229947
+    },
+    {
+      "project_id": "P100",
+      "cost_code": "MAT",
+      "transaction_date": "2026-03-16",
+      "transaction_count": 3,
+      "actual_cents": 14109918
+    },
+    {
+      "project_id": "P100",
+      "cost_code": "OTH",
+      "transaction_date": "2026-03-16",
+      "transaction_count": 3,
+      "actual_cents": 258337
+    },
+    {
+      "project_id": "P100",
+      "cost_code": "SUB",
+      "transaction_date": "2026-03-16",
+      "transaction_count": 3,
+      "actual_cents": 1643755
+    },
+    {
+      "project_id": "P200",
+      "cost_code": "EQU",
+      "transaction_date": "2026-03-16",
+      "transaction_count": 3,
+      "actual_cents": 2548634
+    },
+    {
+      "project_id": "P200",
+      "cost_code": "LAB",
+      "transaction_date": "2026-03-16",
+      "transaction_count": 3,
+      "actual_cents": 4563929
+    },
+    {
+      "project_id": "P200",
+      "cost_code": "MAT",
+      "transaction_date": "2026-03-16",
+      "transaction_count": 3,
+      "actual_cents": 4447375
+    },
+    {
+      "project_id": "P200",
+      "cost_code": "SUB",
+      "transaction_date": "2026-03-16",
+      "transaction_count": 3,
+      "actual_cents": 3653385
+    },
+    {
+      "project_id": "P300",
+      "cost_code": "EQU",
+      "transaction_date": "2026-03-16",
+      "transaction_count": 3,
+      "actual_cents": 624003
+    },
+    {
+      "project_id": "P300",
+      "cost_code": "LAB",
+      "transaction_date": "2026-03-16",
+      "transaction_count": 3,
+      "actual_cents": 1926176
+    },
+    {
+      "project_id": "P300",
+      "cost_code": "MAT",
+      "transaction_date": "2026-03-16",
+      "transaction_count": 3,
+      "actual_cents": 2697346
+    },
+    {
+      "project_id": "P400",
+      "cost_code": "EQU",
+      "transaction_date": "2026-03-16",
+      "transaction_count": 3,
+      "actual_cents": 1304800
+    },
+    {
+      "project_id": "P400",
+      "cost_code": "LAB",
+      "transaction_date": "2026-03-16",
+      "transaction_count": 3,
+      "actual_cents": 668372
+    },
+    {
+      "project_id": "P400",
+      "cost_code": "MAT",
+      "transaction_date": "2026-03-16",
+      "transaction_count": 3,
+      "actual_cents": 3692191
+    },
+    {
+      "project_id": "P400",
+      "cost_code": "SUB",
+      "transaction_date": "2026-03-16",
+      "transaction_count": 3,
+      "actual_cents": 1571478
+    }
+  ],
+  "revisions": [
+    {
+      "project_id": "P100",
+      "revision": 2,
+      "submitted_on": "2026-02-15"
+    },
+    {
+      "project_id": "P200",
+      "revision": 2,
+      "submitted_on": "2026-02-15"
+    },
+    {
+      "project_id": "P300",
+      "revision": 2,
+      "submitted_on": "2026-02-15"
+    },
+    {
+      "project_id": "P400",
+      "revision": 2,
+      "submitted_on": "2026-02-15"
+    }
+  ],
+  "checks": [
+    {
+      "name": "Source actuals reconcile to mart (cents)",
+      "actual": 282000000,
+      "expected": 282000000,
+      "passed": true
+    },
+    {
+      "name": "Daily fact reconciles to source (cents)",
+      "actual": 282000000,
+      "expected": 282000000,
+      "passed": true
+    },
+    {
+      "name": "Approved snapshot reconciles (cents)",
+      "actual": 290500000,
+      "expected": 290500000,
+      "passed": true
+    },
+    {
+      "name": "Unique mart grain",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "No foreign-key violations",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "Draft or rejected revisions excluded",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "All project revisions equal independent reference",
+      "actual": {
+        "P100": 2,
+        "P200": 2,
+        "P300": 2,
+        "P400": 2
+      },
+      "expected": {
+        "P100": 2,
+        "P200": 2,
+        "P300": 2,
+        "P400": 2
+      },
+      "passed": true
+    },
+    {
+      "name": "Actual-only keys retained",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "Budget-only keys retained",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "Transaction counts reconcile",
+      "actual": 208,
+      "expected": 208,
+      "passed": true
+    },
+    {
+      "name": "Every SQL-converted date matches Python reference",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    }
+  ]
+}
