@@ -1,0 +1,27 @@
+name: Portfolio visualization checks
+on:
+  push:
+    paths:
+      - 'index.html'
+      - 'project-viz.js'
+      - 'project-viz.css'
+      - 'tests/project-viz.test.js'
+      - 'case-studies/**/output/dashboard.json'
+      - '.github/workflows/portfolio-visualizations-ci.yml'
+  pull_request:
+    paths:
+      - 'index.html'
+      - 'project-viz.js'
+      - 'project-viz.css'
+      - 'tests/project-viz.test.js'
+      - 'case-studies/**/output/dashboard.json'
+      - '.github/workflows/portfolio-visualizations-ci.yml'
+  workflow_dispatch:
+jobs:
+  data-checks:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          node --check project-viz.js
+          node --test tests/project-viz.test.js
