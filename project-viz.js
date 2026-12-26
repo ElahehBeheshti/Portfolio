@@ -48,12 +48,21 @@ function paired(root,groups,labels,max,format){
     });root.append(section);}
 }
 function finance(root,d){
-  title(root,'Actual costs vs. approved budgets','Synthetic ERP data · '+d.cutoff);
-  let controls=el('div',undefined,'viz-controls'),m=el('div',undefined,'viz-metrics'),chart=el('div',undefined,'viz-chart');
-  root.append(controls,m);legend(root,[['Actual costs','primary'],['Approved budget','secondary']]);root.append(chart);
+  title(root,'Project cost control','Synthetic ERP data · USD · As of '+d.cutoff);
+  let controls=el('div',undefined,'viz-controls'),m=el('div',undefined,'viz-metrics'),util=el('div',undefined,'finance-util'),chart=el('div',undefined,'viz-chart'),note=el('p',undefined,'finance-insight');
+  root.append(controls,m,util);root.append(el('h5','Actual vs. approved budget','finance-chart-title'));legend(root,[['Actual costs','primary'],['Approved budget','secondary']]);root.append(chart,note);
   let project=filter(controls,'Construction project',[['all','All projects'],...unique(d.mart,'project_name').map(x=>[x,x])],'all',render);
-  function render(){let rows=d.mart.filter(r=>project.value==='all'||r.project_name===project.value),a=sum(rows,'actual_cents'),b=sum(rows,'budget_cents');metrics(m,[['Actual',money(a)],['Budget',money(b)],['Remaining budget',money(b-a),b-a<0?'viz-alert':'']]);let g=financeSummary(rows,project.value==='all'?'project_name':'cost_category');paired(chart,g.map(x=>({name:x.name,values:[x.actual,x.budget]})),['Actual','Budget'],Math.max(1,...g.flatMap(x=>[x.actual,x.budget])),money);}
-  render();
+  function render(){
+    let rows=d.mart.filter(r=>project.value==='all'||r.project_name===project.value),a=sum(rows,'actual_cents'),b=sum(rows,'budget_cents'),v=b-a;
+    metrics(m,[['Actual costs',money(a)],['Approved budget',money(b)],['Remaining budget',money(v),v<0?'viz-alert':''],['Budget consumed',b?percent(100*a/b):'—']]);
+    util.replaceChildren();let track=el('div',undefined,'finance-progress'),fill=el('span',undefined,'finance-progress-fill'+(v<0?' is-over':''));
+    fill.style.width=(b?Math.min(100,Math.max(0,100*a/b)):0)+'%';track.append(fill);util.append(track,el('span',b?(v<0?'Posted costs exceed budget':'Full-project budget consumed'):'No approved budget','finance-progress-note'));
+    let groups=financeSummary(rows,project.value==='all'?'project_name':'cost_category').sort((x,y)=>y.budget-x.budget),max=Math.max(1,...groups.flatMap(x=>[x.actual,x.budget]));
+    paired(chart,groups.map(x=>({name:x.name,values:[x.actual,x.budget]})),['Actual','Budget'],max,money);
+    let biggest=[...groups].filter(x=>x.actual>x.budget).sort((x,y)=>(y.actual-y.budget)-(x.actual-x.budget))[0];
+    note.textContent=biggest?biggest.name+' exceeds budget by '+money(biggest.actual-biggest.budget)+'.':'No selected group exceeds its approved budget.';
+    note.classList.toggle('is-over',!!biggest);
+  }render();
 }
 function inventory(root,d){
   title(root,'Demand history & forecast','Synthetic historical simulation · monthly units');

@@ -1,0 +1,56 @@
+/* Self-contained executive dashboard; aligned with the portfolio's editorial shell. */
+.finance-section{--dash-ink:#153b4b;--dash-muted:#566c77;--dash-line:#dce5e8;--dash-actual:#265c74;--dash-budget:#a7b9c0;--dash-positive:#247d77;--dash-negative:#b64b35}
+.dashboard-head{display:flex;align-items:flex-end;justify-content:space-between;gap:16px;margin-bottom:18px}
+.dashboard-head h2{margin:0 0 3px}.dashboard-sub{font-size:.86rem;color:var(--muted);margin:0}
+.download-link{white-space:nowrap;border:1px solid #c5d4d7;padding:7px 12px;border-radius:5px;color:var(--dash-ink);text-decoration:none;font-size:.82rem;font-weight:650}
+.finance-section .report{background:#f1f5f6;border:1px solid #d0dde1;border-radius:12px;padding:18px;box-shadow:0 6px 25px #233a4210;color:var(--dash-ink)}
+.report-top{display:flex;justify-content:space-between;align-items:center;gap:12px;padding-bottom:15px;border-bottom:1px solid var(--dash-line)}
+.report-top strong{display:block;font-size:1rem;line-height:1.45}.report-label{display:block;letter-spacing:.06em;font-size:.65rem;font-weight:750;color:var(--dash-muted)}
+.data-badge{display:inline-flex;gap:6px;align-items:center;background:#e3eeec;color:#325b58;font-size:.72rem;font-weight:650;border-radius:20px;padding:5px 10px;white-space:nowrap}
+.data-badge i{width:7px;height:7px;border-radius:50%;background:#39836c}
+.finance-section .filters{margin:14px 0;align-items:flex-end;gap:10px}
+.finance-section .filters label{font-size:.75rem;color:var(--dash-muted);min-width:135px}
+.finance-section .filters select{margin:4px 0 0;border:1px solid #ccdbe0;border-radius:5px;padding:8px;font-size:.88rem;width:100%;color:var(--dash-ink)}
+.reset{border:1px solid #ccdbe0;background:white;border-radius:5px;padding:8px 13px;color:var(--dash-ink);font:inherit;font-size:.8rem;font-weight:650;cursor:pointer}
+.finance-section :is(select,button,a):focus-visible{outline:3px solid #25807e;outline-offset:3px}
+.finance-section .kpis{margin:0 0 12px;gap:12px}
+.finance-section .kpi{border:1px solid var(--dash-line);border-radius:8px;background:#fff;padding:14px 14px 12px;box-shadow:0 2px 6px #23495806}
+.finance-section .kpi small{font-size:.78rem;color:var(--dash-muted);font-weight:650;line-height:1.35}
+.finance-section .kpi strong{font-family:system-ui,sans-serif;font-weight:760;letter-spacing:-.04em;font-size:clamp(1.27rem,2.5vw,1.8rem);white-space:nowrap;margin:8px 0 6px}
+.finance-section .kpi span{display:block;color:var(--dash-muted);font-size:.7rem;line-height:1.35}
+.finance-section .good{color:#176a62}.finance-section .bad{color:#aa3d2c}
+.progress{height:6px;background:#e5edef;border-radius:4px;overflow:hidden;margin:5px 0}.progress i{display:block;height:100%;background:var(--dash-positive);border-radius:4px}.progress i.over{background:var(--dash-negative)}
+.dashboard-grid{display:grid;grid-template-columns:minmax(0,1.28fr) minmax(0,1fr);gap:12px}
+.panel{min-width:0;background:#fff;border:1px solid var(--dash-line);border-radius:8px;padding:17px;box-shadow:0 2px 6px #23495806}
+.panel-head{display:flex;align-items:flex-start;justify-content:space-between;gap:8px;margin-bottom:10px}
+.panel-head h3{font:700 1rem/1.35 system-ui,sans-serif;margin:0;color:var(--dash-ink)}
+.panel-head p,.chart-foot{font-size:.75rem;line-height:1.45;color:var(--dash-muted);margin:3px 0 0}
+.finance-section .legend{font-size:.73rem;gap:12px;flex-wrap:wrap;margin-bottom:10px;color:var(--dash-muted)}
+.finance-section .swatch{width:10px;height:10px;border-radius:2px;vertical-align:-1px;background:var(--dash-actual)}
+.finance-section .swatch.budget{background:var(--dash-budget)}.finance-section .swatch.negative{background:var(--dash-negative)}.finance-section .swatch.positive{background:var(--dash-positive)}
+.finance-section .chart{margin:0;display:grid;gap:11px}.finance-section .chart-row{display:block;margin:0}
+.finance-section .chart-name{font-size:.77rem;font-weight:650;margin:0 0 3px;color:var(--dash-ink)}
+.finance-section .bars{gap:3px}.finance-section .barline{gap:7px;font-size:.72rem}
+.finance-section .track{height:9px;background:repeating-linear-gradient(to right,#edf2f4 0%,#edf2f4 calc(25% - 1px),#dce5e8 calc(25% - 1px),#dce5e8 25%);border-radius:2px;overflow:hidden}
+.finance-section .bar{background:var(--dash-actual);border-radius:2px}.finance-section .bar.budget{background:var(--dash-budget)}
+.finance-section .barval{width:5.5rem;white-space:nowrap;font-weight:650;font-variant-numeric:tabular-nums}
+.axis-row{display:flex;justify-content:space-between;font-size:.66rem;color:var(--dash-muted);padding-right:5.95rem;margin:2px 0 0}
+.variance-chart{display:grid;gap:11px}
+.variance-row{min-width:0}.variance-row .var-head{display:flex;justify-content:space-between;align-items:center;gap:5px;font-size:.773rem;font-weight:650;line-height:1.35;margin-bottom:5px}.var-head strong{white-space:nowrap;font-variant-numeric:tabular-nums}
+.var-track{height:13px;background:#edf2f4;border-radius:3px;position:relative}.var-track::after{position:absolute;content:"";width:1px;top:-3px;bottom:-3px;left:50%;background:#738892}
+.var-bar{position:absolute;top:1px;height:11px;border-radius:2px;background:var(--dash-positive)}.var-bar.negative{background:var(--dash-negative)}
+.var-axis{display:flex;justify-content:space-between;font-size:.65rem;color:var(--dash-muted)}
+.month-chart{height:175px;display:flex;align-items:stretch;gap:10px;margin-top:12px}
+.month-col{flex:1;min-width:0;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;gap:5px}.month-label{font-size:.7rem;color:var(--dash-muted);white-space:nowrap}.month-amount{font-size:.72rem;font-weight:650;white-space:nowrap;font-variant-numeric:tabular-nums}
+.month-plot{width:100%;flex:1;min-height:0;display:flex;align-items:flex-end;justify-content:center;background:repeating-linear-gradient(to top,#edf2f4 0%,#edf2f4 calc(25% - 1px),#dce5e8 calc(25% - 1px),#dce5e8 25%);border-bottom:1px solid #9eb0b7;border-radius:2px}
+.month-bar{background:var(--dash-actual);width:60%;max-width:40px;min-height:0;border-radius:3px 3px 0 0}.month-bar.credit{background:var(--dash-negative)}.month-baseline{position:absolute;background:#738892;height:1px;width:100%;left:0}
+.exception-stat{padding:12px;background:#fff3ee;border:1px solid #f0d9ce;border-radius:6px;margin:10px 0;display:grid;grid-template-columns:1fr auto;gap:2px 8px;align-items:center}
+.exception-stat.second{background:#f2f5f6;border-color:#d9e4e7}.exception-stat span{font-size:.78rem;font-weight:650;color:#654b42}.exception-stat.second span{color:var(--dash-muted)}
+.exception-stat strong{font-size:1.18rem;font-weight:750;letter-spacing:-.025em;color:#9f3c2b;white-space:nowrap}.exception-stat.second strong{color:var(--dash-ink)}.exception-stat small{grid-column:1/-1;color:var(--dash-muted);font-size:.7rem}
+.detail-panel{margin-top:12px}.finance-section table{font-size:.76rem;white-space:nowrap}
+.finance-section th{background:#edf3f5;color:#425c69;font-weight:700;padding:11px 8px}.finance-section td{border-bottom:1px solid #edf1f2;padding:10px 8px}.finance-section tbody tr:nth-child(even){background:#f7fafb}.finance-section tbody tr:hover{background:#eaf2f6}
+.status-pill{display:inline-block;border-radius:12px;padding:3px 7px;background:#e6f1ed;color:#2d6b5d;font-weight:650;font-size:.69rem}.status-pill.actual_only{background:#fce9df;color:#9a3b2a}.status-pill.budget_only{background:#e9eef8;color:#385a85}
+.report-disclaimer{font-size:.72rem;color:var(--dash-muted);line-height:1.45;margin:12px 0 0}
+.empty-chart{color:var(--dash-muted);font-size:.8rem;padding:12px 0}
+@media(max-width:850px){.dashboard-grid{grid-template-columns:1fr 1fr}.finance-section .kpis{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:650px){.dashboard-grid{grid-template-columns:1fr}.finance-section .report{padding:10px}.panel{padding:12px}.dashboard-head{align-items:flex-start}.dashboard-head h2{font-size:1.85rem}.download-link{font-size:.7rem}.finance-section .kpi{padding:10px}.finance-section .kpi strong{font-size:clamp(1.04rem,4vw,1.35rem)}.finance-section .filters label{min-width:115px}.month-chart{gap:5px}}

@@ -27,3 +27,22 @@ test('experiment: regional summaries preserve actual counts and overall decision
  assert.equal(Object.keys(d.regions).reduce((n,r)=>n+experimentSlice(d,r).n_control,0),1600);
  assert.equal(d.decision,'hold_and_investigate');assert.ok(d.guardrail.upper_one_sided>d.guardrail_margin);
 });
+
+const financialDashboard=require('../case-studies/financial-analytics/dashboard.js');
+test('financial dashboard: filters reconcile to monthly postings, group totals and exceptions',()=>{
+ const d=load('financial-analytics'),m=financialDashboard;
+ const s=m.stats(m.selectRows(d));
+ assert.equal(s.actual,282000000);assert.equal(s.budget,290500000);assert.equal(s.remaining,8500000);
+ assert.equal(s.actualOnly,1250000);assert.equal(s.budgetOnly,6500000);assert.equal(s.transactions,208);
+ assert.equal(m.stats(m.selectRows(d,'P200')).remaining,-7100000);
+ assert.equal(m.stats(m.selectRows(d,'','','actual_only')).consumed,null);
+ for(const p of ['',...new Set(d.mart.map(r=>r.project_id))])
+ for(const c of ['',...new Set(d.mart.map(r=>r.cost_category))])
+ for(const status of ['','matched','actual_only','budget_only']){
+   const rows=m.selectRows(d,p,c,status),s=m.stats(rows),groups=m.groupRows(rows,p?'cost_category':'project_name');
+   assert.equal(m.monthlyActuals(d,rows).reduce((n,r)=>n+r.actual,0),s.actual);
+   assert.equal(groups.reduce((n,g)=>n+g.actual,0),s.actual);
+   assert.equal(groups.reduce((n,g)=>n+g.budget,0),s.budget);
+ }
+});
+

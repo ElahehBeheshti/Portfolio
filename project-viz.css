@@ -37,3 +37,22 @@
 @media(max-width:520px){.project-viz{padding:1rem .8rem}.project-viz .viz-bar-line{grid-template-columns:minmax(0,1fr) 5rem}.project-viz .viz-metric strong{font-size:.93rem}.project-viz .viz-hist{gap:.18rem}.project-viz .viz-hist-label{font-size:.66rem}.project-viz .viz-node{padding:.4rem}.project-viz .viz-node strong{font-size:.75rem}}
 
 .project-category{font-size:1.3rem;margin:2.5rem 0 .75rem;padding-top:.7rem;border-top:1px solid #d6d9d6;color:inherit}.project-viz .ledger-table{width:100%;font-size:.88rem}.project-viz .viz-metric strong{overflow-wrap:anywhere}
+
+/* Executive financial preview, only for the financial case. */
+.project-viz.finance-preview{background:#f8fafb;border:1px solid #d7e1e5;border-top:4px solid #234958;border-radius:10px;padding:1.15rem;box-shadow:0 5px 18px #163b4910;gap:.75rem}
+.finance-preview .viz-title{color:#173b4a;font-size:1.08rem;font-weight:750}
+.finance-preview .viz-metrics{grid-template-columns:repeat(2,minmax(0,1fr));gap:7px}
+.finance-preview .viz-metric{background:white;border:1px solid #dce5e8;border-radius:6px;padding:.65rem .7rem}
+.finance-preview .viz-metric span{color:#4c626c}.finance-preview .viz-metric strong{font-size:clamp(1rem,1.6vw,1.32rem);color:#173b4a;white-space:normal}
+.finance-preview .viz-metric .viz-alert{color:#a13528}
+.finance-preview .primary{background:#25576b}.finance-preview .secondary{background:#a9b9bf}
+.finance-preview .viz-track{background:#e8eef0;height:.55rem}
+.finance-preview .viz-chart{gap:.65rem}
+.finance-preview .viz-group-name{color:#173b4a;font-weight:650}
+.finance-preview .viz-bar-line{grid-template-columns:minmax(0,1fr) 5.2rem}
+.finance-chart-title{font-size:.83rem;margin:0;color:#193e4c}
+.finance-util{display:flex;flex-direction:column;gap:.2rem}.finance-progress{height:7px;border-radius:6px;background:#e0e9ec;overflow:hidden}
+.finance-progress-fill{display:block;height:100%;background:#247d77;border-radius:6px}.finance-progress-fill.is-over{background:#a13528}
+.finance-progress-note{font-size:.7rem;color:#49616a}
+.project-viz .finance-insight{font-size:.78rem;padding:.7rem .8rem;background:#eaf4f2;border-left:3px solid #247d77;color:#24594e;border-radius:3px;line-height:1.4}
+.project-viz .finance-insight.is-over{background:#fff1e9;border-left-color:#b05f27;color:#7e341e}
