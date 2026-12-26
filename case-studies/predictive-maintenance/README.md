@@ -13,7 +13,7 @@ Chronological, disjoint asset cohorts: Jan 31 2025 (432 train), Mar 31 (144 vali
 Evaluate on the same 144 test assets, including 37 simulated failures:
 - Rule: recall 56.76%, precision 36.21%, 16 missed failures, weighted error 101.
 - Logistic model at validation-selected 0.20: recall 81.08%, precision 46.15%, 7 missed failures, weighted error 63; AUROC 0.795. These are held-out synthetic results, not measured real-world reliability.
-- Model prioritizes 65/144 assets; inspect rather than diagnose. Risk scores are not calibrated real-world probabilities. Feature coefficients are standardized model associations, not causal effects.
+- Model prioritizes 65/144 assets: 30 true positives and 35 false positives (53.85% of alerts); inspect rather than diagnose. Risk scores are not calibrated real-world probabilities. Feature coefficients are standardized model associations, not causal effects.
 
 ## Reproduce
 Python 3.10+ standard library: `python -m unittest -v`, `python pipeline.py`, then `python -m http.server 8000`. Eight automated tests verify grain, chronology, feature/label separation, metrics, threshold trade-off and score range. Dashboard reads generated JSON. CSVs provide source observations and scored held-out results.

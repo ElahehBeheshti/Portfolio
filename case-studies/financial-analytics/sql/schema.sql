@@ -13,6 +13,8 @@ CREATE TABLE raw_revision(
   revision INTEGER NOT NULL CHECK(revision>0),
   status TEXT NOT NULL CHECK(status IN ('approved','draft','rejected')),
   submitted_on TEXT NOT NULL CHECK(length(submitted_on)=10),
+  approved_on TEXT CHECK(approved_on IS NULL OR (length(approved_on)=10 AND approved_on>=submitted_on)),
+  CHECK((status='approved' AND approved_on IS NOT NULL) OR (status<>'approved' AND approved_on IS NULL)),
   PRIMARY KEY(project_id,revision)
 );
 CREATE TABLE raw_budget(

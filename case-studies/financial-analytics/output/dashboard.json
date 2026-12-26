@@ -903,22 +903,26 @@
     {
       "project_id": "P100",
       "revision": 2,
-      "submitted_on": "2026-02-15"
+      "submitted_on": "2026-02-15",
+      "approved_on": "2026-02-18"
     },
     {
       "project_id": "P200",
       "revision": 2,
-      "submitted_on": "2026-02-15"
+      "submitted_on": "2026-02-15",
+      "approved_on": "2026-02-18"
     },
     {
       "project_id": "P300",
       "revision": 2,
-      "submitted_on": "2026-02-15"
+      "submitted_on": "2026-02-15",
+      "approved_on": "2026-02-18"
     },
     {
       "project_id": "P400",
       "revision": 2,
-      "submitted_on": "2026-02-15"
+      "submitted_on": "2026-02-15",
+      "approved_on": "2026-02-18"
     }
   ],
   "checks": [
@@ -953,7 +957,7 @@
       "passed": true
     },
     {
-      "name": "Draft or rejected revisions excluded",
+      "name": "Draft, rejected and post-cutoff approvals excluded",
       "actual": 0,
       "expected": 0,
       "passed": true

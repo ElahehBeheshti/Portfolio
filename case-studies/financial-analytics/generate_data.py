@@ -39,7 +39,8 @@ def main():
     rng = random.Random(47); n=0
     for p, _, _ in PROJECTS:
         for revision, status, submitted, factor in [(1,"approved","2026-01-02",90),(2,"approved","2026-02-15",100),(3,"draft","2026-04-01",112)]:
-            revisions.append((p,revision,status,submitted))
+            approved = (date.fromisoformat(submitted)+timedelta(days=3)).isoformat() if status=="approved" else ""
+            revisions.append((p,revision,status,submitted,approved))
             for code, dollars in BUDGETS[p].items():
                 budgets.append((p,revision,code,dollars*factor))
         # Split target integer cents into dated transaction installments. Two per day
@@ -52,7 +53,7 @@ def main():
             for i, amount in enumerate(parts+[credit]):
                 d=date(2026,1,5)+timedelta(days=min(i,11)//2*14 + (i%2)*0)
                 n+=1; actuals.append((f"TX{n:05}",p,code,jde(d),amount))
-    write("budget_revisions.csv",["project_id","revision","status","submitted_on"], revisions)
+    write("budget_revisions.csv",["project_id","revision","status","submitted_on","approved_on"], revisions)
     write("budget_lines.csv",["project_id","revision","cost_code","budget_cents"],budgets)
     write("erp_transactions.csv",["transaction_id","project_id","cost_code","jde_date","amount_cents"],actuals)
 if __name__ == "__main__": main()

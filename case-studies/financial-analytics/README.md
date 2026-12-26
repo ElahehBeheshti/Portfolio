@@ -16,12 +16,12 @@ Project and cost code dimensions ---------------------------------------------+
 | Source | Grain |
 | --- | --- |
 | ERP transactions | One transaction ID, project, cost code, JDE CYYDDD date, signed cents |
-| Budget revision headers | One revision per project |
+| Budget revision headers | One revision per project, submission and approval dates |
 | Budget lines | One project/revision/cost code |
 | Daily actual fact | Project/cost code/date |
 | Reporting mart | Project/cost code as of 2026-04-30 |
 
-The loader validates keys and dates, SQLite converts CYYDDD to calendar dates, and SQL aggregates transactions BEFORE joining. ROW_NUMBER selects a complete approved revision per project, excluding drafts and future approvals. A union of actual and budget keys preserves unmatched rows. Integer cents avoid floating point errors during accounting aggregation.
+The loader validates keys and dates, SQLite converts CYYDDD to calendar dates, and SQL aggregates transactions BEFORE joining. ROW_NUMBER selects a complete approved revision per project, excluding drafts and approvals after the reporting cutoff; ranks eligible revisions by submission date and revision number. A union of actual and budget keys preserves unmatched rows. Integer cents avoid floating point errors during accounting aggregation.
 
 **Variance = approved budget minus posted actuals.** Positive means remaining budget, negative means posted costs exceed budget. The budget is full-project, not time-phased; remaining budget is neither savings nor an estimate at completion. A zero on one side of an unmatched row means no source record, not necessarily a genuine zero estimate.
 

@@ -25,13 +25,16 @@ def load():
     for table,file,cols in [
         ("dim_project","projects.csv",("project_id","project_name","division")),
         ("dim_cost_code","cost_codes.csv",("cost_code","cost_category")),
-        ("raw_revision","budget_revisions.csv",("project_id","revision","status","submitted_on")),
+        ("raw_revision","budget_revisions.csv",("project_id","revision","status","submitted_on","approved_on")),
         ("raw_budget","budget_lines.csv",("project_id","revision","cost_code","budget_cents")),
         ("raw_erp","erp_transactions.csv",("transaction_id","project_id","cost_code","jde_date","amount_cents"))]:
         batch=[]
         for row in rows(file):
             if table=="raw_erp": jde_to_date(int(row["jde_date"]))
-            if table=="raw_revision": date.fromisoformat(row["submitted_on"])
+            if table=="raw_revision":
+                date.fromisoformat(row["submitted_on"])
+                if row["approved_on"]: date.fromisoformat(row["approved_on"])
+                else: row["approved_on"]=None
             batch.append(tuple(row[c] for c in cols))
         con.executemany(f"INSERT INTO {table}({','.join(cols)}) VALUES ({','.join('?' for _ in cols)})",batch)
     con.executescript((ROOT/"sql"/"models.sql").read_text())
@@ -45,7 +48,7 @@ def validate(con):
     check("Source actuals reconcile to mart (cents)",scalar(con,"SELECT SUM(actual_cents) FROM mart_project_cost"),raw)
     check("Daily fact reconciles to source (cents)",scalar(con,"SELECT SUM(actual_cents) FROM fact_actual_daily WHERE transaction_date<='2026-04-30'"),raw)
     # Independent Python reference for revision selection and approved snapshot total.
-    approved=[r for r in rows("budget_revisions.csv") if r["status"]=="approved" and r["submitted_on"]<=REPORT_CUTOFF]
+    approved=[r for r in rows("budget_revisions.csv") if r["status"]=="approved" and r["approved_on"] and r["approved_on"]<=REPORT_CUTOFF]
     latest={}
     for r in approved:
         key=(r["submitted_on"],int(r["revision"]))
@@ -54,7 +57,7 @@ def validate(con):
     check("Approved snapshot reconciles (cents)",scalar(con,"SELECT SUM(budget_cents) FROM mart_project_cost"),expected_budget)
     check("Unique mart grain",scalar(con,"SELECT COUNT(*)-COUNT(DISTINCT project_id||'|'||cost_code) FROM mart_project_cost"),0)
     check("No foreign-key violations",len(con.execute("PRAGMA foreign_key_check").fetchall()),0)
-    check("Draft or rejected revisions excluded",scalar(con,"SELECT COUNT(*) FROM latest_approved_revision l JOIN raw_revision r USING(project_id,revision) WHERE r.status<>'approved'"),0)
+    check("Draft, rejected and post-cutoff approvals excluded",scalar(con,"SELECT COUNT(*) FROM latest_approved_revision l JOIN raw_revision r USING(project_id,revision) WHERE r.status<>'approved' OR r.approved_on > '2026-04-30'"),0)
     check("All project revisions equal independent reference",dict(con.execute("SELECT project_id,revision FROM latest_approved_revision").fetchall()),{p:v[1] for p,v in latest.items()})
     check("Actual-only keys retained",scalar(con,"SELECT COUNT(*) FROM mart_project_cost WHERE match_status='actual_only'"),1)
     check("Budget-only keys retained",scalar(con,"SELECT COUNT(*) FROM mart_project_cost WHERE match_status='budget_only'"),1)

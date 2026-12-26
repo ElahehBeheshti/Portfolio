@@ -52,11 +52,11 @@ function finance(root,d){
   let controls=el('div',undefined,'viz-controls'),m=el('div',undefined,'viz-metrics'),chart=el('div',undefined,'viz-chart');
   root.append(controls,m);legend(root,[['Actual costs','primary'],['Approved budget','secondary']]);root.append(chart);
   let project=filter(controls,'Construction project',[['all','All projects'],...unique(d.mart,'project_name').map(x=>[x,x])],'all',render);
-  function render(){let rows=d.mart.filter(r=>project.value==='all'||r.project_name===project.value),a=sum(rows,'actual_cents'),b=sum(rows,'budget_cents');metrics(m,[['Actual',money(a)],['Budget',money(b)],['Remaining',money(b-a),b-a<0?'viz-alert':'']]);let g=financeSummary(rows,project.value==='all'?'project_name':'cost_category');paired(chart,g.map(x=>({name:x.name,values:[x.actual,x.budget]})),['Actual','Budget'],Math.max(1,...g.flatMap(x=>[x.actual,x.budget])),money);}
+  function render(){let rows=d.mart.filter(r=>project.value==='all'||r.project_name===project.value),a=sum(rows,'actual_cents'),b=sum(rows,'budget_cents');metrics(m,[['Actual',money(a)],['Budget',money(b)],['Remaining budget',money(b-a),b-a<0?'viz-alert':'']]);let g=financeSummary(rows,project.value==='all'?'project_name':'cost_category');paired(chart,g.map(x=>({name:x.name,values:[x.actual,x.budget]})),['Actual','Budget'],Math.max(1,...g.flatMap(x=>[x.actual,x.budget])),money);}
   render();
 }
 function inventory(root,d){
-  title(root,'Demand history & forecast','Synthetic bakery network · monthly units');
+  title(root,'Demand history & forecast','Synthetic historical simulation · monthly units');
   let controls=el('div',undefined,'viz-controls'),m=el('div',undefined,'viz-metrics'),canvas=el('canvas',undefined,'viz-canvas');canvas.setAttribute('role','img');
   let summary=el('p',undefined,'viz-note');summary.setAttribute('aria-live','polite');root.append(controls,m);legend(root,[['Observed','primary'],['Forecast','secondary']]);root.append(canvas,summary);
   let sku=filter(controls,'Product',[...new Map(d.results.map(r=>[r.sku,r.product]))],'BRD',render),location=filter(controls,'Location',[...new Map(d.results.map(r=>[r.location,r.store]))],'S01',render);
@@ -69,7 +69,7 @@ function inventory(root,d){
     line(actual,0,'#b8103c',false);line([actual[11],...future],11,'#1f6660',true);
     canvas.setAttribute('aria-label',r.product+' at '+r.store+': last 12 actual months '+actual.join(', ')+'; next three forecast months '+future.join(', '));
   }
-  function render(){let r=inventorySlice(d,sku.value,location.value);metrics(m,[['Holdout WAPE',percent(r.holdout_wape)],['Inventory position',num(r.inventory_position)+' units'],['Suggested order',num(r.recommended_order)+' units']]);summary.textContent='Forecast '+d.months.slice(-3).join(' / ')+': '+r.forecast.map(num).join(' · ')+' units. '+(r.recommended_order?'Replenishment recommended.':'No replenishment recommended.');draw();}
+  function render(){let r=inventorySlice(d,sku.value,location.value);metrics(m,[['Selected SKU/location WAPE',percent(r.holdout_wape)],['Inventory position',num(r.inventory_position)+' units'],['Suggested order',num(r.recommended_order)+' units']]);summary.textContent='Historical forecast '+d.months.slice(-3).join(' / ')+': '+r.forecast.map(num).join(' · ')+' units. '+(r.recommended_order?'Replenishment recommended.':'No replenishment recommended.');draw();}
   render();if(typeof ResizeObserver!=='undefined')new ResizeObserver(draw).observe(canvas);else window.addEventListener('resize',draw);
 }
 function agents(root,d){
@@ -77,7 +77,7 @@ function agents(root,d){
   let controls=el('div',undefined,'viz-controls'),m=el('div',undefined,'viz-metrics'),chart=el('div',undefined,'viz-chart'),note=el('p',undefined,'viz-note');
   root.append(controls,m);legend(root,[['Rules only','primary'],['Combined agents','secondary']]);root.append(chart,note);
   let mode=filter(controls,'Evaluation view',[['scores','Precision, recall & F1'],['counts','Detection counts']],'scores',render);
-  function render(){let g=agentRows(d,mode.value),score=mode.value==='scores';metrics(m,[['Injected faults',num(d.injected_count)],['Combined detected',num(d.metrics.multi_agent.tp)+' / '+num(d.injected_count)],['False positives',num(d.metrics.multi_agent.fp)]]);paired(chart,g,['Rules only','Combined agents'],score?100:Math.max(1,...g.flatMap(x=>x.values)),score?percent:num);note.textContent='Combined agents detect '+num(d.metrics.multi_agent.tp-d.metrics.rules_only.tp)+' additional injected faults; statistical outliers require review.';}
+  function render(){let g=agentRows(d,mode.value),score=mode.value==='scores';metrics(m,[['Injected faults',num(d.injected_count)],['Combined detected',num(d.metrics.multi_agent.tp)+' / '+num(d.injected_count)],['False positives',num(d.metrics.multi_agent.fp)]]);paired(chart,g,['Rules only','Combined agents'],score?100:Math.max(1,...g.flatMap(x=>x.values)),score?percent:num);note.textContent='Combined agents detect '+num(d.metrics.multi_agent.tp-d.metrics.rules_only.tp)+' additional injected faults; 100% recall is limited to injected faults; statistical outliers require review.';}
   render();
 }
 function maintenance(root,d){
@@ -85,9 +85,9 @@ function maintenance(root,d){
   let controls=el('div',undefined,'viz-controls'),m=el('div',undefined,'viz-metrics'),hist=el('div',undefined,'viz-hist'),note=el('p',undefined,'viz-note');note.setAttribute('aria-live','polite');root.append(controls,m);
   legend(root,[['Below alert threshold','secondary'],['At or above threshold','primary']]);root.append(hist,note);
   let type=filter(controls,'Equipment type',[['all','All equipment'],...unique(d.assets,'equipment').sort().map(x=>[x,x])],'all',render);
-  function render(){let rows=d.assets.filter(r=>type.value==='all'||r.equipment===type.value),bins=riskBins(rows),max=Math.max(1,...bins),model=confusion(rows,'alert'),rule=confusion(rows,'rule_alert');metrics(m,[['Assets',num(rows.length)],['Inspection alerts',num(sum(rows,'alert'))],['Model recall',model.recall===null?'—':percent(model.recall)]]);
+  function render(){let rows=d.assets.filter(r=>type.value==='all'||r.equipment===type.value),bins=riskBins(rows),max=Math.max(1,...bins),model=confusion(rows,'alert'),rule=confusion(rows,'rule_alert');metrics(m,[['Inspection alerts',num(sum(rows,'alert'))],['Model recall',model.recall===null?'—':percent(model.recall)],['Model precision',model.precision===null?'—':percent(model.precision)]]);
     hist.replaceChildren();bins.forEach((v,i)=>{let cell=el('div',undefined,'viz-hist-cell'),plot=el('div',undefined,'viz-hist-plot'),bar=el('div',undefined,'viz-hist-bar '+(i/10>=d.threshold?'primary':'secondary'));bar.style.height=(v/max*100)+'%';plot.append(bar);cell.append(el('span',String(v),'viz-hist-count'),plot,el('span',i===9?'90+':String(i*10),'viz-hist-label'));cell.setAttribute('aria-label',i*10+' to '+(i+1)*10+' percent risk: '+v+' assets');hist.append(cell);});
-    note.textContent='Risk score (%) · alert threshold '+percent(d.threshold*100)+'. Model detected '+model.tp+' of '+(model.tp+model.fn)+' failures; overdue rule detected '+rule.tp+'. Not calibrated for real equipment.';
+    note.textContent='Risk score (%) · alert threshold '+percent(d.threshold*100)+'. Model detected '+model.tp+' of '+(model.tp+model.fn)+' simulated failures; '+model.fp+' of '+(model.tp+model.fp)+' alerts were false positives. Overdue rule detected '+rule.tp+'. Scores are not calibrated for real equipment.';
   }
   render();
 }
@@ -99,15 +99,14 @@ function experiment(root,d){
   render();
 }
 function chest(root){
-  title(root,'Reported model evaluation','Source: ChestXRay repository README · academic project');
-  let controls=el('div',undefined,'viz-controls'),chart=el('div',undefined,'viz-chart'),note=el('p',undefined,'viz-note');root.append(controls,chart,note);
-  let mode=filter(controls,'Evaluation view',[['accuracy','Reported accuracy'],['counts','Reported test set']],'accuracy',render);
-  function render(){chart.replaceChildren();if(mode.value==='accuracy'){
-    for(let [label,low,high,display] of [['ResNet50',78,82,'~78–82%'],['Fine-tuned XGBoost',86,86,'~86%'],['Voting ensemble',87,87,'~87%']]){
-      const group=el('div',undefined,'viz-group'),line=el('div',undefined,'viz-bar-line'),track=el('div',undefined,'viz-track'),fill=el('div',undefined,'viz-fill secondary');fill.style.width=low+'%';track.append(fill);if(high>low){let range=el('div',undefined,'viz-range');range.style.left=low+'%';range.style.width=(high-low)+'%';track.append(range);}line.append(track,el('span',display,'viz-value'));group.append(el('div',label,'viz-group-name'),line);chart.append(group);
-    }note.textContent='Accuracy values are approximate as reported in the repository; the shaded segment indicates the stated ResNet50 range.';
-  }else{const group=[{name:'Test images',values:[234,390]}];paired(chart,group,['Normal','Pneumonia'],624,num);note.textContent='Reported test set: 234 normal, 390 pneumonia (624 total).';}}
-  render();
+  title(root,'Reported results on separate test splits','Source: saved academic notebook · not a head-to-head comparison');
+  const table=el('table',undefined,'ledger-table'),head=el('thead'),hr=el('tr');
+  for(const label of ['Model','Accuracy','Test images'])hr.append(el('th',label));head.append(hr);table.append(head);
+  const body=el('tbody');
+  for(const row of [['ResNet50','79%','624'],['Tuned XGBoost','86%','1,172'],['Voting ensemble','87%','1,172']]){
+    const tr=el('tr');row.forEach((v,i)=>tr.append(el(i?'td':'th',v)));body.append(tr);
+  }
+  table.append(body);root.append(table,el('p','Different splits prevent a fair comparison. Percentages are rounded notebook outputs; the ResNet50 split contains 234 normal and 390 pneumonia images.','viz-note'));
 }
 const charts={'financial-analytics':finance,'inventory-forecasting':inventory,'multi-agent-data-quality':agents,'predictive-maintenance':maintenance,'statistical-experimentation':experiment};
 for(const root of document.querySelectorAll('[data-project-viz]')){

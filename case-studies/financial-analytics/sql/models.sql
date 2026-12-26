@@ -15,10 +15,10 @@ FROM stg_actual GROUP BY project_id,cost_code,transaction_date;
 -- Revision is a project-wide snapshot, not the latest row for each cost code.
 -- Draft and rejected estimates are excluded. The demo report cut-off is Apr 30.
 CREATE VIEW latest_approved_revision AS
-SELECT project_id,revision,submitted_on FROM (
-  SELECT project_id,revision,submitted_on,
+SELECT project_id,revision,submitted_on,approved_on FROM (
+  SELECT project_id,revision,submitted_on,approved_on,
          ROW_NUMBER() OVER(PARTITION BY project_id ORDER BY submitted_on DESC,revision DESC) AS rn
-  FROM raw_revision WHERE status='approved' AND submitted_on <= '2026-04-30'
+  FROM raw_revision WHERE status='approved' AND approved_on <= '2026-04-30'
 ) WHERE rn=1;
 
 CREATE VIEW fact_budget AS

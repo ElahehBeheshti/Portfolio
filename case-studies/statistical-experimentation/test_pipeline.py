@@ -15,5 +15,9 @@ class ExperimentTests(unittest.TestCase):
     def test_go_no_go(self):
         self.assertEqual(decision({'p_value':.001,'lower':.03},{'upper_one_sided':.01}),'eligible_for_staged_rollout');self.assertEqual(decision({'p_value':.001,'lower':.03},{'upper_one_sided':.03}),'hold_and_investigate')
     def test_sample_size(self):self.assertLess(sample_size(),1600);self.assertGreater(sample_size(),1000)
+    def test_block_adjustment(self):
+        m=self.report['primary'];self.assertAlmostEqual(m['difference'],.07875)
+        self.assertNotAlmostEqual(m['lower'],effect(self.rows,'returned_on_time')['lower'])
+        self.assertGreater(self.report['guardrail']['upper_one_sided'],GUARDRAIL_MARGIN)
     def test_allocation(self):self.assertEqual(self.report['srm_p'],1);self.assertEqual(sum(self.report['allocation'].values()),3200)
 if __name__=='__main__':unittest.main()

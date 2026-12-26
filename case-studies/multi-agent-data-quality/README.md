@@ -1,6 +1,6 @@
-# Multi-Agent AI for Data Quality Assurance
+# Multi-Agent Data Quality Validation and Statistical Anomaly Detection
 
-Independent research-oriented prototype, using synthetic construction cost transactions. No company data or secrets. **Not an LLM, autonomous production agent, or multi-agent framework integration.** Four specialized Python agents produce structured evidence; a coordinator selects a disposition. The anomaly agent learns an unsupervised category-conditioned robust statistical model.
+Independent research-oriented prototype, using synthetic construction cost transactions. No company data or secrets. **Not an LLM, autonomous production agent, or multi-agent framework integration.** Four specialized Python validation components (role-based agents) run sequentially and produce structured evidence; a deterministic coordinator selects a recommended disposition. No agent-to-agent communication or autonomous planning. The anomaly agent learns an unsupervised category-conditioned robust statistical model.
 
 ## Reproduce
 Python 3.10+ standard library. Run `python -m unittest -v`, `python pipeline.py`, then `python -m http.server 8000` and open localhost:8000.

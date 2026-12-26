@@ -13,8 +13,8 @@
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23b8103c'/%3E%3Cpath d='M9 8h14M9 15h10M9 22h14M9 25h14' stroke='white' stroke-width='2.4'/%3E%3C/svg%3E">
 <link rel="preload" href="Assets/fonts/archivo.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="style.css?v=2">
-<link rel="stylesheet" href="project-viz.css?v=1">
-<script src="project-viz.js?v=2" defer></script>
+<link rel="stylesheet" href="project-viz.css?v=2">
+<script src="project-viz.js?v=3" defer></script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -26,6 +26,7 @@
     <a href="#projects">Projects</a>
     <a href="#skills">Skills</a>
     <a href="#contact">Contact</a>
+    <a href="assets/Elaheh_Beheshti_Resume.pdf" download>Resume</a>
   </nav>
 </header>
 
@@ -35,7 +36,8 @@
       <h1>I reported the numbers for years. Now I build the tools that explain them.</h1>
       <p class="lede">I’m Ela, a business intelligence developer and data analyst. I started in accounting, went back for a master’s in computer science, and most recently built Power BI dashboards and data models at COLAS.</p>
       <p class="actions">
-        <a class="button" href="mailto:Elahehbht@gmail.com">Email me</a>
+        <a class="button" href="assets/Elaheh_Beheshti_Resume.pdf" download>Download resume (PDF)</a>
+        <a href="mailto:Elahehbht@gmail.com">Email me</a>
         <a href="https://www.linkedin.com/in/bhtela/">LinkedIn</a>
         <a href="https://github.com/ElahehBeheshti">GitHub</a>
       </p>
@@ -63,24 +65,24 @@
   </section>
 
   <section id="work" class="wrap">
-    <h2>Work</h2>
+    <h2>Professional Experience</h2>
 
     <article id="colas" class="role">
-      <div class="role-head"><h3>Business Intelligence Developer</h3><p>COLAS, remote<br>June 2025 to November 2026</p></div>
+      <div class="role-head"><h3>Business Intelligence Developer</h3><p>Colas USA<br>June 2025 to November 2026</p></div>
       <ul>
-        <li>Built BI and analytics solutions for financial and operational reporting across several business units.</li>
-        <li>Wrote the SQL, Power BI dashboards and data models used to monitor KPIs and analyze performance.</li>
-        <li>Worked with cross-functional teams to turn business requirements into reports.</li>
-        <li>Contributed to data integration and ETL work that improved how data was prepared for reporting.</li>
+        <li>Developed enterprise SQL and Power BI reporting across 120+ business units, including leadership dashboards for production, equipment utilization, maintenance and safety KPIs.</li>
+        <li>Integrated JD Edwards ERP, HeavyBid estimates, OEM telematics and reported hours to support job-cost reconciliation, fleet utilization and operational reporting.</li>
+        <li>Partnered with operations leaders, project managers and technical teams to define KPIs and investigate discrepancies.</li>
+        <li>Built SQL and Power Query transformations, DAX measures, automated refreshes and validated semantic models, including regional data access through row-level security.</li>
       </ul>
     </article>
 
     <article id="alan" class="role">
       <div class="role-head"><h3>Data Analyst Intern</h3><p>Alan Wire, Sikeston, Missouri<br>May to August 2024</p></div>
       <ul>
-        <li>Designed KPI dashboards and data models to track shipping costs, using Power BI, Metabase and Excel.</li>
+        <li>Designed KPI dashboards and data models to track shipping costs, using Tableau and Metabase.</li>
         <li>Cleaned and extracted data with Python and SQL.</li>
-        <li>Cut the time needed to interpret data by 60% and expenses by 15% through better transformation and visualization.</li>
+        <li>Streamlined data interpretation and supported shipping cost analysis through data transformation and visualization.</li>
       </ul>
     </article>
 
@@ -104,30 +106,24 @@
     <article id="accounting" class="role">
       <div class="role-head"><h3>Accounting Analyst</h3><p>Tak Pardazesh Behine Pezhvak<br>January 2017 to January 2020</p></div>
       <ul>
-        <li>Delivered quarterly and annual performance reporting, 100% on time.</li>
+        <li>Delivered quarterly and annual performance reporting to management on time.</li>
         <li>Analyzed financial data to identify cost and revenue trends.</li>
       </ul>
     </article>
 
-    <div class="across">
-      <h3>Across both roles at Tak Pardazesh</h3>
-      <dl class="ledger">
-        <div><dt>Fewer reporting errors, after leading the move to a new financial data system with IT</dt><dd>30%</dd></div>
-        <div><dt>Fewer compliance errors, after training more than 30 employees on tax and accounting law</dt><dd>25%</dd></div>
-        <div><dt>Faster cross-department processing, leading a team of 10 on procure-to-pay</dt><dd>20%</dd></div>
-      </dl>
-    </div>
+    <div class="across"><h3>Across both roles at Tak Pardazesh</h3><ul><li>Partnered with IT on a financial data system transition; trained employees on tax and accounting procedures; coordinated procure-to-pay process improvements.</li></ul></div>
   </section>
 
   <section id="projects" class="band">
     <div class="wrap">
       <h2>Projects</h2>
-      <p class="hint">Explore the visual results using the controls. Independent case studies use synthetic data; academic results are identified separately.</p>
+      <p class="hint">Explore the interactive results and source code. Independent case studies are AI-assisted demonstrations using synthetic data, not employer results. Academic projects are presented separately.</p>
+      <h3 class="project-category">Independent Case Studies</h3>
 
       <article class="project">
         <div>
           <h3>Enterprise Financial Analytics Pipeline</h3>
-          <p>An independent case study using synthetic ERP transactions and versioned construction estimates. SQL converts JDE-style dates, selects the latest approved budget, reconciles actual costs and preserves unmatched records. Explore the reporting model, interactive dashboard and automated validation.</p>
+          <p>An independent case study using synthetic ERP transactions and versioned construction estimates. SQLite converts JDE-style dates, selects the latest revision approved by the reporting cutoff, reconciles actual costs and preserves unmatched records. Remaining budget is not realized savings. Explore the reporting model, interactive dashboard and automated validation.</p>
           <p class="links"><a href="case-studies/financial-analytics/">Explore the case study</a> <a href="https://github.com/ElahehBeheshti/Portfolio/tree/main/case-studies/financial-analytics">View source code</a></p>
         </div>
         <figure class="project-viz" data-project-viz="financial-analytics" aria-label="Synthetic project finance results">
@@ -146,7 +142,7 @@
       <article class="project">
         <div>
           <h3>Inventory and Demand Forecasting</h3>
-          <p>A time-series forecasting and replenishment case study across five products and five locations. Compare three models using chronological validation and held-out evaluation, then turn demand forecasts, lead times and inventory positions into order recommendations.</p>
+          <p>A time-series forecasting and replenishment case study across five products and five locations. Compare three models using chronological validation and held-out evaluation, then use forecasts, lead times and inventory positions for illustrative replenishment. Historical simulation (Jan–Mar 2026 forecast); ignores bakery shelf life. Validation-selected WAPE: 4.19%; seasonal trend: 4.14%.</p>
           <p class="links"><a href="case-studies/inventory-forecasting/">Explore the case study</a> <a href="https://github.com/ElahehBeheshti/Portfolio/tree/main/case-studies/inventory-forecasting">View source code</a></p>
         </div>
         <figure class="project-viz" data-project-viz="inventory-forecasting" aria-label="Synthetic forecasting results">
@@ -163,8 +159,8 @@
 
       <article class="project">
         <div>
-          <h3>Multi-Agent AI for Data Quality Assurance</h3>
-          <p>A research-oriented prototype combining schema, integrity and reconciliation agents with learned statistical anomaly detection. A coordinator produces auditable quarantine, review or pass decisions; a held-out synthetic experiment compares detection against a rule-only baseline.</p>
+          <h3>Multi-Agent Data Quality Validation and Statistical Anomaly Detection</h3>
+          <p>A research-oriented prototype using sequential Python validation components for field checks, integrity and reconciliation plus a median/MAD anomaly detector. A deterministic coordinator recommends quarantine, review or pass. No LLM or autonomous planning; results apply to the 24 injected faults.</p>
           <p class="links"><a href="case-studies/multi-agent-data-quality/">Explore the case study</a> <a href="https://github.com/ElahehBeheshti/Portfolio/tree/main/case-studies/multi-agent-data-quality">View source code</a></p>
         </div>
         <figure class="project-viz" data-project-viz="multi-agent-data-quality" aria-label="Synthetic data-quality evaluation">
@@ -182,7 +178,7 @@
       <article class="project">
         <div>
           <h3>Predictive Maintenance and Equipment Analytics</h3>
-          <p>A synthetic fleet case study using operating hours, idle time, vibration, temperature, preventive maintenance and equipment age to prioritize inspections. Trains logistic regression with gradient descent, selects a risk threshold on validation data, and compares the model against a preventive-maintenance rule on held-out assets.</p>
+          <p>A synthetic fleet case study using one snapshot per asset, operating hours, idle time, vibration, temperature, overdue preventive maintenance days and equipment age to prioritize inspections. Trains logistic regression with gradient descent, selects a risk threshold on validation data, and compares the model against a preventive-maintenance rule on held-out assets. Results are simulated; 35 of 65 alerts are false positives, and scores are not calibrated real-world probabilities.</p>
           <p class="links"><a href="case-studies/predictive-maintenance/">Explore the case study</a> <a href="https://github.com/ElahehBeheshti/Portfolio/tree/main/case-studies/predictive-maintenance">View source code</a></p>
         </div>
         <figure class="project-viz" data-project-viz="predictive-maintenance" aria-label="Synthetic held-out maintenance results">
@@ -191,7 +187,8 @@
           <tbody>
             <tr><th scope="row">Held-out equipment</th><td>144</td></tr>
             <tr><th scope="row">Overdue-PM rule recall</th><td>56.76%</td></tr>
-            <tr class="best"><th scope="row">Model recall / AUROC</th><td>81.08% / 0.795</td></tr>
+            <tr class="best"><th scope="row">Model recall / precision</th><td>81.08% / 46.15%</td></tr>
+            <tr><th scope="row">False alerts</th><td>35 of 65</td></tr>
           </tbody>
         </table>
         </figure>
@@ -200,7 +197,7 @@
       <article class="project">
         <div>
           <h3>Statistical Experimentation and Business Decision-Making</h3>
-          <p>A simulated, region-blocked A/B test of automated equipment-return reminders. Evaluates statistical significance, effect size, confidence intervals, sample planning and a support-contact guardrail against a predefined business decision rule.</p>
+          <p>A simulated, region-blocked A/B test of automated equipment-return reminders. Evaluates region-adjusted statistical inference, effect size, confidence intervals, sample planning and a support-contact guardrail against a predefined business decision rule.</p>
           <p class="links"><a href="case-studies/statistical-experimentation/">Explore the case study</a> <a href="https://github.com/ElahehBeheshti/Portfolio/tree/main/case-studies/statistical-experimentation">View source code</a></p>
         </div>
         <figure class="project-viz" data-project-viz="statistical-experimentation" aria-label="Synthetic randomized experiment">
@@ -215,19 +212,20 @@
         </figure>
       </article>
 
+      <h3 class="project-category">Academic Projects</h3>
       <article class="project">
         <div>
           <h3>Pneumonia detection from chest X-rays</h3>
-          <p>I compared classical machine learning with deep learning for telling normal X-rays from pneumonia. The work covered contrast enhancement, class imbalance, feature extraction and tuning. The classical ensemble came out ahead.</p>
-          <p class="links"><a href="https://github.com/ElahehBeheshti/ChestXRay">View the notebook</a></p>
+          <p>Investigated classical machine learning and transfer learning for pneumonia classification, including contrast enhancement, texture features, class imbalance and tuning. Models used different experimental test splits, so the results do not establish a fair performance ranking. Academic exploration, not a clinical tool.</p>
+          <p class="links"><a href="https://github.com/ElahehBeheshti/ChestXRay/blob/main/DMfinal_ChestXray.ipynb">View the notebook</a></p>
         </div>
-        <figure class="project-viz" data-project-viz="chest-xray" aria-label="Accuracy on held-out images">
+        <figure class="project-viz" data-project-viz="chest-xray" aria-label="Reported accuracy on separate test splits">
           <table class="ledger-table">
-          <caption>Accuracy on held-out images</caption>
+          <caption>Reported accuracy on separate test splits</caption>
           <tbody>
-            <tr><th scope="row">ResNet50, transfer learning</th><td>78–82%</td></tr>
-            <tr><th scope="row">XGBoost, tuned</th><td>86%</td></tr>
-            <tr class="best"><th scope="row">Voting ensemble</th><td>87%</td></tr>
+            <tr><th scope="row">ResNet50 (624 images)</th><td>79%</td></tr>
+            <tr><th scope="row">XGBoost, tuned (1,172 images)</th><td>86%</td></tr>
+            <tr><th scope="row">Voting ensemble (1,172 images)</th><td>87%</td></tr>
           </tbody>
         </table>
         </figure>
@@ -235,7 +233,7 @@
 
       <article class="project">
         <div>
-          <h3>Python interpreter</h3>
+          <h3>Custom Programming Language Interpreter in Python</h3>
           <p>A working interpreter for a small language, built by a team of four. I wrote the final stage, which walks the syntax tree, evaluates expressions and keeps track of variables.</p>
           <p class="links"><a href="https://github.com/ElahehBeheshti/Python-Interpreter">View the code</a></p>
         </div>
@@ -251,7 +249,7 @@ print(y);</code></pre>
       <article class="project">
         <div>
           <h3>Automated email service on AWS</h3>
-          <p>A serverless email system for customer communication, built as a graduate project. EventBridge and Lambda run the workflow, SES sends the messages, S3 holds the files and IAM controls access.</p>
+          <p>A graduate team project designing a serverless email automation service for business communication. EventBridge triggers workflow execution, Lambda handles logic, SES sends email, S3 stores files and IAM manages permissions. The diagram summarizes the intended service flow; deployment details and individual contributions are not independently documented.</p>
         </div>
         <figure class="project-viz" aria-label="AWS service roles in a serverless email workflow">
           <h4 class="viz-title">Serverless email workflow</h4>
@@ -264,7 +262,7 @@ print(y);</code></pre>
             <div class="viz-node"><strong>S3</strong>File storage</div>
             <div class="viz-node"><strong>IAM</strong>Access control</div>
           </div>
-          <p class="viz-note">Service roles in the graduate project.</p>
+          <p class="viz-note">Conceptual architecture: EventBridge → Lambda → SES. Lambda accesses S3 files through IAM-authorized permissions. Exact storage format, delivery configuration and deployment evidence are not available here.</p>
         </figure>
       </article>
     </div>
@@ -287,8 +285,9 @@ print(y);</code></pre>
   <div class="wrap">
     <h2>Have data that needs explaining?</h2>
     <p><a class="mail" href="mailto:Elahehbht@gmail.com">Elahehbht@gmail.com</a></p>
-    <p class="foot"><a href="https://www.linkedin.com/in/bhtela/">LinkedIn</a> <a href="https://github.com/ElahehBeheshti">GitHub</a> <a href="https://public.tableau.com/app/profile/elaheh.beheshti">Tableau Public</a></p>
+    <p class="foot"><a href="assets/Elaheh_Beheshti_Resume.pdf" download>Download resume (PDF)</a> <a href="https://www.linkedin.com/in/bhtela/">LinkedIn</a> <a href="https://github.com/ElahehBeheshti">GitHub</a> <a href="https://public.tableau.com/app/profile/elaheh.beheshti">Tableau Public</a></p>
   </div>
 </footer>
 </body>
 </html>
+
